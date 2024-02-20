@@ -377,20 +377,20 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 |---|---|---|
 |Missing|missing| no tags|
 |File|file| URI| 
-|Dam|dams| atlasname, longitude, latitude| 
-|Towns|towns| no tags|
-|Photo|photo| no tags|
-|News|news| no tags| 
-|Threedart|threedart| no tags|
-|Oral|oral| no tags| 
-|Official|official| no tags|
-|Personal|personal| no tags|
-|Locale|locale| no tags|
-|Birdseye|birdseye| no tags|
-|Aerial|aerial| no tags|
-|Maps|maps| no tags|
-|Narrative|narrative| no tags|
-|Community|community| no tags|
+|Dam|dams| atlasname, longitude, latitude, region, project, place| 
+|Towns|towns| atlasname, longitude, latitude, region, project, place|
+|Photo|photo| atlasname, longitude, latitude, region, project, place, uri|
+|News|news| atlasname, longitude, latitude, region, project, place, uri| 
+|Threedart| atlasname, longitude, latitude, region, project, place, uri|
+|Oral|oral| atlasname, longitude, latitude, region, project, place, uri| 
+|Official|official| atlasname, longitude, latitude, region, project, place, uri|
+|Personal|personal| atlasname, longitude, latitude, region, project, place, uri|
+|Locale|locale| atlasname, longitude, latitude, region, project, place, uri|
+|Birdseye|birdseye| atlasname, longitude, latitude, region, project, place, uri|
+|Aerial|aerial| atlasname, longitude, latitude, region, project, place, uri|
+|Maps|maps| atlasname, longitude, latitude, region, project, place, uri|
+|Narrative|narrative| atlasname, longitude, latitude, region, project, place, uri|
+|Community|community| atlasname, longitude, latitude, region, project, place, uri|
 |Deleted|deleted| no tags|
 
 
