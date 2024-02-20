@@ -344,7 +344,18 @@ While a user can upload any type of file or data into the system only the follow
 
 ### Supported Image Types
 
-The following file types have integrated support into the Atlas system.  
+The following image file types have integrated support into the Atlas system.
+
+|File Type| Extension | Viewer|
+|---|---|---|
+|JPEG Image | jpg,jpeg | Browser built in|
+|---|---|---|
+|PNG Image | png | Browser built in|
+|---|---|---|
+|GIF Image | gif | Browser built in|
+|---|---|---|
+|Tiff Image | tif,tiff | Google Embed Previewer|
+|---|---|---|
 
 ### Supported Preview Document Types
 
@@ -353,8 +364,15 @@ Both within the Portal and on the Map and Web site pages.
 Case is ignored for document type recognition.
 
 |File Type| Extension | Viewer|
----         ---         ---
-|Adobe PDF | pdf | Browser PDF viewer|
+|---|---|---|
+|Adobe PDF | pdf | Google Embed viewer|
+|---|---|---|
+|Text file | txt | Google Embed viewer|
+|---|---|---|
+|Spreadsheet | csv,xls,xlsx | Google Embed viewer|
+|---|---|---|
+|Article | rtf,doc,docx,odf | Google Embed viewer|
+|---|---|---|
 
 
 
