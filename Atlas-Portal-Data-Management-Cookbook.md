@@ -338,5 +338,26 @@ Save the asset.
 %Explorer sections and detailed instructions for each document type coming 2-20-2024.%
 %Wiki transfer expected evening of 2-20-2024.%
 
+## Atlas System File Types
+
+While a user can upload any type of file or data into the system only the following file types have integrated support within the Atlas System at this time:
+
+### Supported Image Types
+
+The following file types have integrated support into the Atlas system.  
+
+### Supported Preview Document Types
+
+The following document types have built in preview support in the system.
+Both within the Portal and on the Map and Web site pages.
+Case is ignored for document type recognition.
+
+|File Type| Extension | Viewer|
+---         ---         ---
+|Adobe PDF | pdf | Browser PDF viewer|
+
+
+
+
 
 
