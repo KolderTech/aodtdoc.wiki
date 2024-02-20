@@ -369,6 +369,29 @@ Case is ignored for document type recognition.
 
 
 
+## Document Types
+
+The Atlas classifies asset records into **Document Types**.  The following **Document Types** are currently supported:
+
+|Document type|keyword|Required tags|
+|---|---|---|
+|Missing|missing| no tags|
+|File|file| URI| 
+|Dam|dams| atlasname, longitude, latitude| 
+|Towns|towns| no tags|
+|Photo|photo| no tags|
+|News|news| no tags| 
+|Threedart|threedart| no tags|
+|Oral|oral| no tags| 
+|Official|official| no tags|
+|Personal|personal| no tags|
+|Locale|locale| no tags|
+|Birdseye|birdseye| no tags|
+|Aerial|aerial| no tags|
+|Maps|maps| no tags|
+|Narrative|narrative| no tags|
+|Community|community| no tags|
+|Deleted|deleted| no tags|
 
 
 
