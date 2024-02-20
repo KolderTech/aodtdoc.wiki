@@ -352,7 +352,6 @@ The following image file types have integrated support into the Atlas system.
 |PNG Image | png | Browser built in|
 |GIF Image | gif | Browser built in|
 |Tiff Image | tif,tiff | Google Embed Previewer|
-|---|---|---|
 
 ### Supported Preview Document Types
 
@@ -363,13 +362,9 @@ Case is ignored for document type recognition.
 |File Type| Extension | Viewer|
 |---|---|---|
 |Adobe PDF | pdf | Google Embed viewer|
-|---|---|---|
 |Text file | txt | Google Embed viewer|
-|---|---|---|
 |Spreadsheet | csv,xls,xlsx | Google Embed viewer|
-|---|---|---|
 |Article | rtf,doc,docx,odf | Google Embed viewer|
-|---|---|---|
 
 
 
