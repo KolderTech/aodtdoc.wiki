@@ -30,7 +30,7 @@ Operators log in using their existing Boise State credentials.
 
 ## Atlas Portal Pages:
 
-The Atlas Portal has four pages for managing data:
+### The Atlas Portal has four pages for managing data:
 
 * Sheet - a spread sheet like interface that allows operators to quickly search on asset tags and find a list of assets that can be edited directly.
 * AssetPage - a page for creating individual  assets, modifying the individual properties of assets, and attaching files and URLs to the asset record.  
@@ -38,7 +38,7 @@ The Atlas Portal has four pages for managing data:
 * Explorer - a file browser for organizing uploaded files, previewing the files, and editing tags for files directly.
 
 
-The Portal organizes Assets into specific document types.  The following document types are currently supported by the system:
+### The Portal organizes Assets into specific document types.  The following document types are currently supported by the system:
 
 * Missing - an asset with no designated document type.
 * File - an asset simply associated with an uploaded file in the Atlas system.
@@ -61,6 +61,7 @@ The Portal organizes Assets into specific document types.  The following documen
 ### The following document types are not directly visible on the Atlas Web Site:
 
 missing, file, locale, and deleted.
+
 
 ## How to upload files into the Portal.
 
