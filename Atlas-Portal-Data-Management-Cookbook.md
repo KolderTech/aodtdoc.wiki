@@ -1,6 +1,14 @@
 Portal Data Management Cookbook
 
 This document explains how to create, upload, archive, organize and edit data using the Atlas of  Drowned Towns Portal.
+
+Currently missing document sections:
+
+* Recognized file types.
+* Detailed explanation for each individual Document type.
+* File Explorer operation section.
+* Town and Dam variable data spreadsheet documentation.
+
 ## Access The Portal At:
 
 http://atlas-portal.s3-website-us-west-2.amazonaws.com
