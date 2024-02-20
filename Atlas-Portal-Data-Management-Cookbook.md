@@ -2,7 +2,7 @@ Portal Data Management Cookbook
 
 This document explains how to create, upload, archive, organize and edit data using the Atlas of  Drowned Towns Portal.
 
-[How does the portal organize data](#how does the portal organize data)
+## How does the portal organize data
 
 The Atlas Portal organizes data into three different types of objects:
 Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
