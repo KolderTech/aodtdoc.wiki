@@ -1,6 +1,9 @@
 Portal Data Management Cookbook
 
 This document explains how to create, upload, archive, organize and edit data using the Atlas of  Drowned Towns Portal.
+## Access The Portal At:
+
+http://atlas-portal.s3-website-us-west-2.amazonaws.com
 
 ## How does the portal organize data?
 
