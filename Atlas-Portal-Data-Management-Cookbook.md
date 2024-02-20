@@ -340,11 +340,12 @@ Save the asset.
 
 ## Atlas System File Types
 
-While a user can upload any type of file or data into the system only the following file types have integrated support within the Atlas System at this time:
+A user can upload any type of file into the system but only the following file types have integrated support within the Atlas System at this time:
 
 ### Supported Image Types
 
 The following image file types have integrated support into the Atlas system.
+Case is ignored for document type recognition.  Unrecognized file types will have the Atlas Logo displayed in their place.
 
 |File Type| Extension | Viewer|
 |---|---|---|
