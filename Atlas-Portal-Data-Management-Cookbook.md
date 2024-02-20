@@ -7,10 +7,11 @@ http://atlas-portal.s3-website-us-west-2.amazonaws.com
 
 ## How does the portal organize data?
 
-The Atlas Portal organizes data into three different types of objects:
-Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
-Assets - are individual records that have tags and values and can link to files and URLs.  Assets are the records that the Atlas Web Site uses to find data within the Atlas system.  Assets are organized into document types.
-Folders - are an organizational tool for grouping files together within the system to help operators keep track of the data.
+The Atlas Portal manages three different types of data:
+
+* Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
+* Assets - are individual records that have tags and values and can link to files and URLs.  Assets are the records that the Atlas Web Site uses to find data within the Atlas system.  Assets are organized into document types.
+* Folders - are an organizational tool for grouping files together within the system to help operators keep track of the data.
 
 ## How to access the Portal:
 
@@ -22,36 +23,38 @@ Operators log in using their existing Boise State credentials.
 ## Atlas Portal Pages:
 
 The Atlas Portal has four pages for managing data:
-Sheet - a spread sheet like interface that allows operators to quickly search on asset tags and find a list of assets that can be edited directly.
-AssetPage - a page for creating individual  assets, modifying the individual properties of assets, and attaching files and URLs to the asset record.  
-Uploader - a page for uploading files into the Portal system.  Uploading a file automatically creates an initial file asset in the system associated with that file.
-Explorer - a file browser for organizing uploaded files, previewing the files, and editing tags for files directly.
+
+* Sheet - a spread sheet like interface that allows operators to quickly search on asset tags and find a list of assets that can be edited directly.
+* AssetPage - a page for creating individual  assets, modifying the individual properties of assets, and attaching files and URLs to the asset record.  
+* Uploader - a page for uploading files into the Portal system.  Uploading a file automatically creates an initial file asset in the system associated with that file.
+* Explorer - a file browser for organizing uploaded files, previewing the files, and editing tags for files directly.
 
 
 The Portal organizes Assets into specific document types.  The following document types are currently supported by the system:
-Missing - an asset with no designated document type.
-File - an asset simply associated with an uploaded file in the Atlas system.
-dams - an asset record for a tracked dam in the system.
-Towns - an asset record for a tracked town in the system.
-Photo - an asset associated with a file in the system.
-News - an asset record for tracking newspaper articles to make available on the Atlas web site.
-Threedart - an asset record for tracking a 3D object for display on the Atlas web site.
-Oral - an asset for tracking details of a historical oral statement.
-Official - an asset record for tracking details related to official records.
-Personal - an asset record for tracking details about a personal object provided by someone.
-Locale - an internal asset object that specifies the details for a Locale that any other asset can be associated with.
-Birdseye - birdseye images available for viewing on the web site.
-Aerial - areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
-Maps - historical georeferenced maps that are visible on the Atlas Web Site.
-Narrative - an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
-Community - an asset associated with a story provided by the community.
-Deleted - an asset marked for removal from the system.  
 
-The following document types are not directly visible on the Atlas Web Site:
+* Missing - an asset with no designated document type.
+* File - an asset simply associated with an uploaded file in the Atlas system.
+* dams - an asset record for a tracked dam in the system.
+* Towns - an asset record for a tracked town in the system.
+* Photo - an asset associated with a file in the system.
+* News - an asset record for tracking newspaper articles to make available on the Atlas web site.
+* Threedart - an asset record for tracking a 3D object for display on the Atlas web site.
+* Oral - an asset for tracking details of a historical oral statement.
+* Official - an asset record for tracking details related to official records.
+* Personal - an asset record for tracking details about a personal object provided by someone.
+* Locale - an internal asset object that specifies the details for a Locale that any other asset can be associated with.
+* Birdseye - birdseye images available for viewing on the web site.
+* Aerial - areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
+* Maps - historical georeferenced maps that are visible on the Atlas Web Site.
+* Narrative - an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
+* Community - an asset associated with a story provided by the community.
+* Deleted - an asset marked for removal from the system.  
+
+### The following document types are not directly visible on the Atlas Web Site:
 
 missing, file, locale, and deleted.
 
-How to upload files into the Portal.
+## How to upload files into the Portal.
 
 Go to the Uploader page and select your local file to upload into the portal system.
 Upload the file.
@@ -59,15 +62,17 @@ Upload the file.
 ## How to find assets on the Portal.
 
 You can find assets in the Portal using three different pages:
-On the AssetPage you can use the Select Asset dropdown at the top of the page.
-On the Explorer page you can browse a file, select it and find the name of the asset in the ‘Edit Tags’ list on the right side of the page.
-On the Sheet page you can type in a value into a tag box across the top and see a collection of choices displayed below.  Click on the row to jump to the AssetPage for the individual asset you would like to edit.
+
+* On the AssetPage you can use the Select Asset dropdown at the top of the page.
+* On the Explorer page you can browse a file, select it and find the name of the asset in the ‘Edit Tags’ list on the right side of the page.
+* On the Sheet page you can type in a value into a tag box across the top and see a collection of choices displayed below.  Click on the row to jump to the AssetPage for the individual asset you would like to edit.
 
 ## How to create an initial asset:
 
-On the Portal go to the AssetPage.
-Click the Add button on the page.
-This will create a new asset record with the Document Type of missing.
+* On the Portal go to the AssetPage.
+* Click the Add button on the page.
+* This will create a new asset record with the Document Type of missing.
+
 You can then change the document type to one of the defined types an set values and associated files and links with the record.
 
 ### How to change the document type of an asset:
