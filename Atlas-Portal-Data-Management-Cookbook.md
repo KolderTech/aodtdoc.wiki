@@ -349,11 +349,8 @@ The following image file types have integrated support into the Atlas system.
 |File Type| Extension | Viewer|
 |---|---|---|
 |JPEG Image | jpg,jpeg | Browser built in|
-|---|---|---|
 |PNG Image | png | Browser built in|
-|---|---|---|
 |GIF Image | gif | Browser built in|
-|---|---|---|
 |Tiff Image | tif,tiff | Google Embed Previewer|
 |---|---|---|
 
