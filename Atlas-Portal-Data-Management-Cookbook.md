@@ -369,7 +369,7 @@ Case is ignored for document type recognition.
 
 
 
-## Document Types
+## Atlas Document Types
 
 The Atlas classifies asset records into **Document Types**.  The following **Document Types** are currently supported:
 
