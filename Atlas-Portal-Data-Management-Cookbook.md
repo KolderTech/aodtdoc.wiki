@@ -6,8 +6,8 @@ Shortcuts to major sections:
 
 * Recognized [file](#atlas-system-file-types) types.
 * Detailed explanation for each individual [Document type](#atlas-document-types).
-* File Explorer operation section.
-* Town and Dam variable data spreadsheet documentation.
+* [File Explorer](#file-explorer) operation section.
+* [Town and Dam variable](#town-and-dam-variable) data spreadsheet documentation.
 
 ## Access The Portal At:
 
@@ -332,6 +332,10 @@ The document type will be set to file and the uploaded object will already be at
 Change the document type to dams
 Fill in the required tag data into the asset.
 Save the asset.
+
+## Town And Dam Variable
+
+## File Explorer
 
 ### How to copy, move, and delete files using the Explorer Page:
 
