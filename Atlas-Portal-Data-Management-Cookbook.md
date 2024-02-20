@@ -4,8 +4,8 @@ This document explains how to create, upload, archive, organize and edit data us
 
 Shortcuts to major sections:
 
-* Recognized [file](#filetypes) types.
-* Detailed explanation for each individual Document type.
+* Recognized [file](#atlas-system-file-types) types.
+* Detailed explanation for each individual [Document type](#atlas-document-types).
 * File Explorer operation section.
 * Town and Dam variable data spreadsheet documentation.
 
