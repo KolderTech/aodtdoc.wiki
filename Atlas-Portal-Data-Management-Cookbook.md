@@ -109,7 +109,11 @@ Uploading a file into the Atlas System will create an asset record with document
 
 ### How to Create a Locale  document type asset.
 
-A Locale document type is used to specify a region on the map that dams, towns, and artifacts are associated with.  It is used by the Web Site for creating the drop downs of Region, Basin Project and place.  After creating a new asset on the asset page you change it’s document type to locale and then enter the appropriate tag names.
+A Locale document type is used to specify an geographic area on the map that dams, towns, and artifacts are associated with.  It is used by the Web Site for creating the drop downs of Region, Basin Project and place.  After creating a new asset on the asset page you change it’s document type to locale and then enter the appropriate tag names.
+
+#### Setting Locale **region**,**basin**,**project**, **place** tags
+
+Simply enter in a name into any of the region, basin, project, place or tag fields to use an existing or create a new Locale within the system.
 
 ## How to create assets of Dam or Displaced Community document types:
 
