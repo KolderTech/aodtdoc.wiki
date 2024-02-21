@@ -92,6 +92,7 @@ You can change the document type of an asset record at any time through the Port
 
 ## Examples of how to create an asset for each individual Document Type:
 
+## How to create assets with an **internal** Document Type:
 
 ### How to Create a Missing document type asset.
 
@@ -110,6 +111,8 @@ Uploading a file into the Atlas System will create an asset record with document
 
 A Locale document type is used to specify a region on the map that dams, towns, and artifacts are associated with.  It is used by the Web Site for creating the drop downs of Region, Basin Project and place.  After creating a new asset on the asset page you change it’s document type to locale and then enter the appropriate tag names.
 
+## How to create assets of Dam or Displaced Community document types:
+
 ### How to Create a dams  document type asset.
 
 Use the Add button to create a new asset.
@@ -124,6 +127,9 @@ Fill in the required values for a towns asset
 Attach the appropriate URL for an affiliated towns object as needed.
 Save the asset
 
+## How to create an asset of an Artifact asset type:
+
+Photo, birdseye,official,Newspaper,personal,oral,3dartifact
 
 ### How to Create a Photo  document type asset. 
 Use the Add button to create a new asset.
@@ -132,75 +138,16 @@ Fill in the required values for a photo asset
 Attach the appropriate URL for an affiliated photo object as needed.
 Save the asset
 
+## How to create an asset of Aerial or Map Document type:
 
-
-### How to Create a News  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to news with the DocType dropdown.
-Fill in the required values for a news asset
-Attach the appropriate URL for an affiliated news object as needed.
-Save the asset
-
-
-
-### How to Create a Threedart  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to threedart with the DocType dropdown.
-Fill in the required values for a threedart asset
-Attach the appropriate URL for an affiliated threedart object as needed.
-Save the asset
-
-
-
-### How to Create a Oral  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to oral with the DocType dropdown.
-Fill in the required values for a oral asset
-Attach the appropriate URL for an affiliated oral object as needed.
-Save the asset
-
-
-
-### How to Create a Official  document type asset.
-Use the Add button to create a new asset.
-Change the document type to official with the DocType dropdown.
-Fill in the required values for a official asset
-Attach the appropriate URL for an affiliated official object as needed.
-Save the asset
-
-
-
-### How to Create a Personal  document type asset.
-Use the Add button to create a new asset.
-Change the document type to personal with the DocType dropdown.
-Fill in the required values for a personal asset
-Attach the appropriate URL for an affiliated personal object as needed.
-Save the asset
-
-
-
-### How to Create a Birdseye  document type asset.
-Use the Add button to create a new asset.
-Change the document type to birdseye with the DocType dropdown.
-Fill in the required values for a birdseye asset
-Attach the appropriate URL for an affiliated birdseye object as needed.
-Save the asset
-
-
-### How to Create a Aerial  document type asset.
+### How to Create a Aerial  or Map document type asset.
 Use the Add button to create a new asset.
 Change the document type to aerial with the DocType dropdown.
 Fill in the required values for a aerial asset
 Attach the appropriate URL for an affiliated aerial object as needed.
 Save the asset
 
-### How to Create a Maps  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to maps with the DocType dropdown.
-Fill in the required values for a maps asset
-Attach the appropriate URL for an affiliated maps object as needed.
-Attach the appropriate WLD file URL to set the positioning details as an attached URL.
-Save the asset
+## How to create an asset for Narrative or Community asset type:
 
 ### How to Create a Narrative  document type asset. 
 Use the Add button to create a new asset.
@@ -217,9 +164,79 @@ Attach the appropriate URL for an affiliated community object as needed.
 Save the asset
 
 
-### How to Upload Document Type objects
+## How to Upload Document Type objects
 
 Below are the instructions for uploading various document type objects into the Portal system.
+## How to create assets with an **internal** Document Type:
+
+### How to Create a Missing document type asset.
+
+Adding a New Asset from the AssetPage will create a new Asset with document type missing.  This is a blank record that does not show up on the Web Site.
+It is expected operators will change this document type to the one they need after  creation.
+
+### How to Create a Deleted  document type asset
+
+Deleted document types can not be created.  They are used to mark an asset for removal at a later time.
+
+### How to Create a File  document type asset. 
+
+Uploading a file into the Atlas System will create an asset record with document type file.
+
+### How to Create a Locale  document type asset.
+
+A Locale document type is used to specify a region on the map that dams, towns, and artifacts are associated with.  It is used by the Web Site for creating the drop downs of Region, Basin Project and place.  After creating a new asset on the asset page you change it’s document type to locale and then enter the appropriate tag names.
+
+## How to create assets of Dam or Displaced Community document types:
+
+### How to Create a dams  document type asset.
+
+Use the Add button to create a new asset.
+Change the document type to dams with the DocType dropdown.
+Fill in the required values for a dams asset
+Save the asset
+
+### How to Create a Towns  document type asset.
+Use the Add button to create a new asset.
+Change the document type to towns with the DocType dropdown.
+Fill in the required values for a towns asset
+Attach the appropriate URL for an affiliated towns object as needed.
+Save the asset
+
+## How to create an asset of an Artifact asset type:
+
+Photo, birdseye,official,Newspaper,personal,oral,3dartifact
+
+### How to Create a Photo  document type asset. 
+Use the Add button to create a new asset.
+Change the document type to photo with the DocType dropdown.
+Fill in the required values for a photo asset
+Attach the appropriate URL for an affiliated photo object as needed.
+Save the asset
+
+## How to create an asset of Aerial or Map Document type:
+
+### How to Create a Aerial  or Map document type asset.
+Use the Add button to create a new asset.
+Change the document type to aerial with the DocType dropdown.
+Fill in the required values for a aerial asset
+Attach the appropriate URL for an affiliated aerial object as needed.
+Save the asset
+
+## How to create an asset for Narrative or Community asset type:
+
+### How to Create a Narrative  document type asset. 
+Use the Add button to create a new asset.
+Change the document type to narrative with the DocType dropdown.
+Fill in the required values for a narrative asset
+Attach the appropriate URL for an affiliated narrative object as needed.
+Save the asset
+
+### How to Create a Community  document type asset. 
+Use the Add button to create a new asset.
+Change the document type to community with the DocType dropdown.
+Fill in the required values for a community asset
+Attach the appropriate URL for an affiliated community object as needed.
+Save the asset
 
 ### How to Upload a dams  document type asset.
 
@@ -230,108 +247,6 @@ Change the document type to dams
 Fill in the required tag data into the asset.
 Save the asset.
 
-### How to Upload a Towns  document type asset.
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-
-### How to Upload a Photo  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a News  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Threedart  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Oral  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Official  document type asset.
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Personal  document type asset.
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Birdseye  document type asset.
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-
-
-### How to Upload an Aerial  document type asset.
-Use the uploader page to upload the file you want to affiliate with the aerial.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to aerial
-Fill in the required tag data into the asset.
-You must also attach the appropriate wld file using the Attach URL button.
-The Web uses projection EPSG:3857 for map overlays.
-Save the asset.
-
-### How to Upload a Maps  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to maps
-Fill in the required tag data into the asset.
-You must also attach the appropriate wld file using the Attach URL button.
-The Web uses projection EPSG:3857 for map overlays.
-Save the asset.
-
-### How to Upload a Narrative  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
-
-### How to Upload a Community  document type asset. 
-Use the uploader page to upload the file you want to affiliate with the Dam.
-After uploading go to the Asset page for the newly uploaded asset object.
-The document type will be set to file and the uploaded object will already be attached to the Asset.
-Change the document type to dams
-Fill in the required tag data into the asset.
-Save the asset.
 
 ## Town And Dam Variable
 
