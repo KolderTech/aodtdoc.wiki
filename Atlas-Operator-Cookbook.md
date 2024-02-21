@@ -1,8 +1,5 @@
-Date: Feb 13 2024
+Drowned Towns Operator Cookbook - instructions for Atlas Operators to perform common tasks
 
-Drowned Towns Cookbook - instructions for Atlas Operators to perform common tasks
-
-This document explains how to do things with the system as of the date at the top of this page.  
 How to be a Drowned Towns System Operator:
 
 Setting Up as an Operator
@@ -11,16 +8,16 @@ Operators are the people who manage, update, and modify the Atlas of Drowned Tow
 
 In order to act as an Operator a person has to have access to a small number of online systems.  All Operators should have accounts on the following platforms:
 
-Wordpress.com - for access to the wordpress pages.  Pages maintained on Wordpress include, Contact Messages, Blog Posts, Atlas User Web Site content pages and Narrative Descriptions written by AODT team members.
-Vercel.com - to be able to manage the deployed Web Site.
-Heroku.com - to be able to manage the deployed map pages.
-Amazon Web Services - to be able to adjust the S3 database, Gateway API, Lambda, and S3 bucket.
-Github - to have access to the source code and make changes to many of the main web pages you need to have an account on the github repository.
-MEC402 - to have direct access to the files uploaded into the system you have an account on MEC402.boisestate.edu 
+* Wordpress.com - for access to the wordpress pages.  Pages maintained on Wordpress include, Contact Messages, Blog Posts, Atlas User Web Site content pages and Narrative Descriptions written by AODT team members.
+* Vercel.com - to be able to manage the deployed Web Site.
+* Heroku.com - to be able to manage the deployed map pages.
+* Amazon Web Services - to be able to adjust the S3 database, Gateway API, Lambda, and S3 bucket.
+* Github - to have access to the source code and make changes to many of the main web pages you need to have an account on the github repository.
+* MEC402 - to have direct access to the files uploaded into the system you have an account on MEC402.boisestate.edu 
 
 Review the System Architecture document to see an explanation for what features each of these sites provides.
 
-Configuring your computer to support updating the Atlas User Web Site:
+## Configuring your computer to support updating the Atlas User Web Site:
 
 To make changes to Atlas Web Pages that are not changeable via Wordpress you need to modify the source code of the Web Site directly.  In order to make those changes you need to have the following:
 
@@ -34,71 +31,70 @@ After you make changes to the source you will need to push the changes to the re
 Changes made to the web site will automatically be deployed to the Vercel platform and appear on the web site after a short period of time.
 
 
-Deploying A Changed Web Page to the Atlas User Web Site:
+## Deploying A Changed Web Page to the Atlas User Web Site:
 
 After you have edited the content of web pages in the React Native source code you can deploy those changes to the Internet using the following steps:
 
-Add the pages for pushing by using %git add filename1 filename2 filename3.
-Commit the changes to be pushed using %git commit -m ‘Log message’
-Push the changes to the repository using: %git push
+* Add the pages for pushing by using %git add filename1 filename2 filename3.
+* Commit the changes to be pushed using %git commit -m ‘Log message’
+* Push the changes to the repository using: %git push
 
-How to check the Vercel site to see if an error has occurred in the deployment:
+## How to check the Vercel site to see if an error has occurred in the deployment:
 
-Log in to Vercel.com to check the status.
-Click on the atlasreact deployment site.
-You will see a error message if the deployment failed.
+* Log in to Vercel.com to check the status.
+* Click on the atlasreact deployment site.
+* You will see a error message if the deployment failed.
 
-Edit Atlas User Web Site Pages:
+## Edit Atlas User Web Site Pages:
 
 To edit the Atlas User Web Site on non-wordpress pages you need to directly edit the page files in the Atlas Source Code. 
 Make other basic changes to the “fixed” (non-WordPress) sections of the website (for example, to fix a text typo, replace an image, add a caption, etc.)
 
-Home page
+* Home page
+* About page
+* Directory page
+* Galleries
+* Archive page
+* Blog page
+* Learn more page
+* Share Your Story page
 
-About page
-Directory page
-Galleries
-Archive page
-Blog page
-Learn more page
-Share Your Story page
 
-
-WordPress edits:
+## WordPress edits:
 
 The wordpress site contains the following data that can be edited:
-Blog posts - edit via the wordpress blog tool.
-Interpretations - use the Pages tool to create interpretations.  Link Interpretations onto the site using the Portal.
-About page content.
-Learn more Page content.
-Contact Form
-Terms and Conditions - %to be added%
+* Blog posts - edit via the wordpress blog tool.
+* Interpretations - use the Pages tool to create interpretations.  Link Interpretations onto the site using the Portal.
+* About page content.
+* Learn more Page content.
+* Contact Form
+* Terms and Conditions - %to be added%
 
-Portal: How to use the Portal to Manage Your Data
+## Portal: How to use the Portal to Manage Your Data
 
-Asset management:
+## Asset management:
 
 Upload a document
 Add a data item and link to an asset.
 Link asset to a data item
 
-Document Management:
+##Document Management:
 
-Upload a document.
-Move a document
-Delete a document
+## Upload a document.
+## Move a document
+## Delete a document
  - documents and assets can not be deleted at this time.
 
 Archive a document:
 
-Add New Asset types:
+## Add New Asset types:
 This is a developer task and not an operator task.
 
-Add a New file type:
+## Add a New file type:
 This is a developer task and not an operator task.  This can be converted into a supported Operator task.
 
 
-Add a new tag to an asset:
+## Add a new tag to an asset:
 
 This is done via the portal asset page.  You can add new tags via the basic interface.
 
@@ -117,7 +113,7 @@ Map: Region / Basin / Project / Place: add, delete, and revise, with correspondi
 
 Write up instructions on maps and aerial overlay creation.
 
-Add New Map Overlays:
+## Add New Map Overlays:
 
 This is a developer task and not an operator task.
 
