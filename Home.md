@@ -18,7 +18,7 @@ List of Atlas of Drowned Towns Documentation:
 * Atlas Map Portal Manual
 * Atlas Wordpress Operators Manual
 * [[Atlas Portal Data Management Cookbook]]
-* [[Operator Cookbook]]
+* [[Atlas Operator Cookbook]]
 
 ### Developers Manuals
 * Atlas Of Drowned Towns System Architecture
