@@ -135,37 +135,37 @@ Save the asset
 
 Photo, birdseye,official,Newspaper,personal,oral,3dartifact
 
-### How to Create a Photo  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to photo with the DocType dropdown.
-Fill in the required values for a photo asset
-Attach the appropriate URL for an affiliated photo object as needed.
-Save the asset
+### How to Create an Artifact  document type asset. 
+* Use the Add button to create a new asset.
+* Change the document type to the artifact type with the DocType dropdown.
+* Fill in the required values for a photo asset
+* Attach the appropriate URL for an affiliated photo object as needed.
+* Save the asset
 
 ## How to create an asset of Aerial or Map Document type:
 
 ### How to Create a Aerial  or Map document type asset.
-Use the Add button to create a new asset.
-Change the document type to aerial with the DocType dropdown.
-Fill in the required values for a aerial asset
-Attach the appropriate URL for an affiliated aerial object as needed.
-Save the asset
+*Use the Add button to create a new asset.
+*Change the document type to aerial or map with the DocType dropdown.
+*Fill in the required values for a aerial asset
+*Attach the appropriate URL for an affiliated aerial or map object as needed.
+*Save the asset
 
 ## How to create an asset for Narrative or Community asset type:
 
 ### How to Create a Narrative  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to narrative with the DocType dropdown.
-Fill in the required values for a narrative asset
-Attach the appropriate URL for an affiliated narrative object as needed.
-Save the asset
+* Use the Add button to create a new asset.
+* Change the document type to narrative with the DocType dropdown.
+* Fill in the required values for a narrative asset
+* Attach the appropriate URL for an affiliated narrative object as needed.
+* Save the asset
 
 ### How to Create a Community  document type asset. 
-Use the Add button to create a new asset.
-Change the document type to community with the DocType dropdown.
-Fill in the required values for a community asset
-Attach the appropriate URL for an affiliated community object as needed.
-Save the asset
+* Use the Add button to create a new asset.
+* Change the document type to community with the DocType dropdown.
+* Fill in the required values for a community asset
+* Attach the appropriate URL for an affiliated community object as needed.
+* Save the asset
 
 
 # How to Upload Document Type objects
