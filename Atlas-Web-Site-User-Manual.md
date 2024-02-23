@@ -16,8 +16,8 @@
 
  
 ## 1. Home : 
-Navigation Header contains the website menu allowing redirection to different pages in the Atlas website.
-Contains buttons in hero section which navigate to the highlighted section of the website 
+A. Navigation Header contains the website menu allowing redirection to different pages in the Atlas website.
+B. Contains buttons in hero section which navigate to the highlighted section of the website 
 
 
 
@@ -25,8 +25,8 @@ Contains buttons in hero section which navigate to the highlighted section of th
 
 
 
-Newsletter email input and subscribe button 
-Bottom of website contains the footer that highlights sections of the website and displays contact information
+C. Newsletter email input and subscribe button 
+D. Bottom of website contains the footer that highlights sections of the website and displays contact information
 
 
 
@@ -38,9 +38,10 @@ Bottom of website contains the footer that highlights sections of the website an
 
 
 ## 2. About
-Contains introduction description in About 
-The project core values in the body of the page 
-Biography and people involved in the project 
+
+A. Contains introduction description in About 
+B. The project core values in the body of the page 
+C. Biography and people involved in the project 
           
 
 
