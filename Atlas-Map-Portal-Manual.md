@@ -14,7 +14,7 @@ https://drive.google.com/file/d/1z929D1aFBy4z625rerClVbn9cGMgHx-s/view?usp=drive
 
 ## Spreadsheet
 
-![Spreadsheet Interface](https://drive.google.com/thumbnail?id=14gp310-Ipa_0GDAhBjFy51kwTpcrEPm6&sz=2000w)
+![Spreadsheet Interface](https://drive.google.com/uc?id=14gp310-Ipa_0GDAhBjFy51kwTpcrEPm6&sz=2000w)
 
 
 ## Asset View
