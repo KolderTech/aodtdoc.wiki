@@ -1,0 +1,34 @@
+Atlas Of Drowned Towns Portal User Manual
+
+The Atlas of Drowned Towns Data Portal (Portal) is used to add, edit, and arrange the data that appears on the Atlas Web Site.  Operators can use it to upload files, create assets, add metadata tags to assets, control how data appears on the web site, generate new data to be displayed on the web site.
+
+The Portal consists of four pages for managing Atlas Data.   These four pages are:
+
+Spreadsheet - a searchable data spreadsheet for quickly exploring and making minor adjustments to asset data stored in the portal.
+Asset View - a data management page that allows an operator to access and edit all data associated with an individual data asset.  This is the primary page for interacting with Atlas Data through the Portal.
+Uploader - a page for uploading files and folders into the data portal.  Files uploaded create new assets within the data portal.
+Explorer - a simple file explorer type interface for providing operators with the ability to manage asset files in a manner similar to a desktop tree based file explorer tools such as Microsoft File Explorer.
+
+
+
+Spreadsheet
+
+
+
+
+
+
+Asset View
+
+
+
+
+
+Uploader
+
+
+
+
+Explorer
+
+
