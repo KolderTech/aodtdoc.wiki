@@ -4,31 +4,17 @@ The Atlas of Drowned Towns Data Portal (Portal) is used to add, edit, and arrang
 
 The Portal consists of four pages for managing Atlas Data.   These four pages are:
 
-Spreadsheet - a searchable data spreadsheet for quickly exploring and making minor adjustments to asset data stored in the portal.
-Asset View - a data management page that allows an operator to access and edit all data associated with an individual data asset.  This is the primary page for interacting with Atlas Data through the Portal.
-Uploader - a page for uploading files and folders into the data portal.  Files uploaded create new assets within the data portal.
-Explorer - a simple file explorer type interface for providing operators with the ability to manage asset files in a manner similar to a desktop tree based file explorer tools such as Microsoft File Explorer.
+* Spreadsheet - a searchable data spreadsheet for quickly exploring and making minor adjustments to asset data stored in the portal.
+* Asset View - a data management page that allows an operator to access and edit all data associated with an individual data asset.  This is the primary page for interacting with Atlas Data through the Portal.
+* Uploader - a page for uploading files and folders into the data portal.  Files uploaded create new assets within the data portal.
+* Explorer - a simple file explorer type interface for providing operators with the ability to manage asset files in a manner similar to a desktop tree based file explorer tools such as Microsoft File Explorer.
 
 
 
-Spreadsheet
+## Spreadsheet
 
+## Asset View
 
+## Uploader
 
-
-
-
-Asset View
-
-
-
-
-
-Uploader
-
-
-
-
-Explorer
-
-
+## Explorer
