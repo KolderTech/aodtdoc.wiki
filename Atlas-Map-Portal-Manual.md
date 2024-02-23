@@ -12,7 +12,7 @@ The Portal consists of four pages for managing Atlas Data.   These four pages ar
 
 
 ## Spreadsheet
-![](https://drive.google.com/uc?id=1z929D1aFBy4z625rerClVbn9cGMgHx-s&confirm=t)
+![](https://drive.google.com/uc?export=download&id=1z929D1aFBy4z625rerClVbn9cGMgHx-s)
 ## Asset View
 
 ## Uploader
