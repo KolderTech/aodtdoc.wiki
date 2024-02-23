@@ -245,6 +245,13 @@ To upload a community object:
 
 A user can upload any type of file into the system but only the following file types have integrated support within the Atlas System at this time:
 
+### Supported Video Types
+|File Type| Extension | Viewer|
+|---|---|---|
+|Video| mp4, mpg | Browser |
+|Audio| ogg,wav, mp3| Browser|
+
+
 ### Supported Image Types
 
 The following image file types have integrated support into the Atlas system.
