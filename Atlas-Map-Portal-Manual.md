@@ -14,10 +14,14 @@ https://drive.google.com/file/d/1z929D1aFBy4z625rerClVbn9cGMgHx-s/view?usp=drive
 
 ## Spreadsheet
 
-![SpreadSheet Interface](https://drive.google.com/thumbnail?id=1z929D1aFBy4z625rerClVbn9cGMgHx-s&sz=1000w)
-
+![Spreadsheet Interface](https://drive.google.com/thumbnail?id=14gp310-Ipa_0GDAhBjFy51kwTpcrEPm6&sz=1000w)
+https://drive.google.com/file/d/14gp310-Ipa_0GDAhBjFy51kwTpcrEPm6/view?usp=drive_link
 ## Asset View
+![Asset Page Interface](https://drive.google.com/thumbnail?id=1z929D1aFBy4z625rerClVbn9cGMgHx-s&sz=1000w)
 
 ## Uploader
-
+![Uploader Interface](https://drive.google.com/thumbnail?id=1DtAk__Rkvpjyev66ZGkSoxMDj784T5kD&sz=1000w)
+https://drive.google.com/file/d/1DtAk__Rkvpjyev66ZGkSoxMDj784T5kD/view?usp=drive_link
 ## Explorer
+![Explorer Interface](https://drive.google.com/thumbnail?id=1wn9hXu-V3FKsUj76f8dvfm9wEg9iu-5c&sz=1000w)
+https://drive.google.com/file/d/1wn9hXu-V3FKsUj76f8dvfm9wEg9iu-5c/view?usp=drive_link
