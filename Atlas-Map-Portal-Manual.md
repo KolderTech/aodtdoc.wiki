@@ -13,9 +13,11 @@ https://drive.google.com/file/d/1z929D1aFBy4z625rerClVbn9cGMgHx-s/view?usp=drive
 
 
 ## Spreadsheet
-![SpreadSheet Interface](https://drive.google.com/uc?export=download&id=1z929D1aFBy4z625rerClVbn9cGMgHx-s)
+
+![SpreadSheet Interface](https://drive.google.com/thumbnail?id=1z929D1aFBy4z625rerClVbn9cGMgHx-s&sz=1000w)
+
 ## Asset View
-![some text](https://test)
+
 ## Uploader
 
 ## Explorer
