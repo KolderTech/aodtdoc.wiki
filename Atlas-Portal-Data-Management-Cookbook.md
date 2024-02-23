@@ -305,3 +305,17 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 
 
 
+## Working With Large Media Files
+
+There should really be no problem with large Audio and Video files for playback.
+The Browser players are designed to stream this files and buffer for playback.
+You can download these files via the playback menus.
+For extremely large files add an image as the first attached URL and the actual file as the second attached URL.
+
+For very large 3D Object files in the 100s of MBs and above can cause a problem for display.
+This is a browser limitation.
+The only approach to address this is to use a smaller file as the first attached URL.  An image would work.
+And then add the full file as the second attached URL.
+
+The functionality to download the second attached URL is not yet added to the system.
+**This is a work in progress.**
