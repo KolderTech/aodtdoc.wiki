@@ -283,13 +283,11 @@ Case is ignored for document type recognition.
 
 The Atlas classifies asset records into **Document Types**.  The following **Document Types** are currently supported:
 
-Required tags are always shown in the Tombstone on the map page.
-
-|Document type|system name|User Visible|Required tags|
-|---|---|---|---|
-|Missing|missing|No | no tags|
-|File|file|No | URI| 
-|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| 
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Missing|missing|No | no tags| |
+|File|file|No | URI|  |
+|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
 |Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place|
 |Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri|
 |News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| 
