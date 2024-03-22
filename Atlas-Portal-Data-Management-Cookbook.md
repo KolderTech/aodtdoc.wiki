@@ -303,6 +303,11 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 |Community|community| atlasname, longitude, latitude, region, project, place, uri|
 |Deleted|deleted| no tags|
 
+## What Data Displays on which page
+ 
+* [[Tombstone Data]]
+* [[Archive Data]]
+* [[Directory Data]]
 
 
 ## Working With Large Media Files
