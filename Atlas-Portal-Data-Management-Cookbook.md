@@ -286,7 +286,7 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Missing|missing|No | no tags| No tombstone|
-|File|file|No | URI|  | No tombstone |
+|File|file|No | URI| No tombstone |
 |Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
 |Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
 |Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
@@ -295,7 +295,7 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 |Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, approximate|
 |Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
 |Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
-|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| | No tombstone |
+|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 |Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
 |Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 |Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
