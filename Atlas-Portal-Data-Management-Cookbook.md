@@ -285,8 +285,8 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 
 Required tags are always shown in the Tombstone on the map page.
 
-|Document type|system name|User Visible?|Required tags|
-|---|---|---|
+|Document type|system name|User Visible|Required tags|
+|---|---|---|---|
 |Missing|missing|No | no tags|
 |File|file|No | URI| 
 |Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| 
