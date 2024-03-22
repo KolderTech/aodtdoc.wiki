@@ -288,20 +288,20 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 |Missing|missing|No | no tags| |
 |File|file|No | URI|  |
 |Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
-|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place|
-|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| 
-|Threedart|Yes|  threedart | atlasname, longitude, latitude, region, project, place, uri|
-|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| 
-|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri|
-|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Aerial|aerial|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Maps|maps|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Narrative|narrative|Yes|  atlasname, longitude, latitude, region, project, place, uri|
-|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri|
-|Deleted|deleted|No| no tags|
+|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
+|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
+|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, newspaper, year, sources, approximate |
+|Threedart|Yes|  threedart | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
+|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, approximate|
+|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
+|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
+|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| |
+|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
+|Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Deleted|deleted|No| no tags| No tombstone | 
 
 
 ## Working With Large Media Files
