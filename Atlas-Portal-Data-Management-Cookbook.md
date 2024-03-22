@@ -285,7 +285,7 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 
 Required tags are always shown in the Tombstone on the map page.
 
-|Document type|keyword|Required tags|
+|Document type|system name|Required tags|
 |---|---|---|
 |Missing|missing| no tags|
 |File|file| URI| 
@@ -293,7 +293,7 @@ Required tags are always shown in the Tombstone on the map page.
 |Towns|towns| atlasname, longitude, latitude, region, project, place|
 |Photo|photo| atlasname, longitude, latitude, region, project, place, uri|
 |News|news| atlasname, longitude, latitude, region, project, place, uri| 
-|Threedart| atlasname, longitude, latitude, region, project, place, uri|
+|Threedart| threedart | atlasname, longitude, latitude, region, project, place, uri|
 |Oral|oral| atlasname, longitude, latitude, region, project, place, uri| 
 |Official|official| atlasname, longitude, latitude, region, project, place, uri|
 |Personal|personal| atlasname, longitude, latitude, region, project, place, uri|
