@@ -285,25 +285,25 @@ The Atlas classifies asset records into **Document Types**.  The following **Doc
 
 Required tags are always shown in the Tombstone on the map page.
 
-|Document type|system name|Required tags|
+|Document type|system name|User Visible?|Required tags|
 |---|---|---|
-|Missing|missing| no tags|
-|File|file| URI| 
-|Dam|dams| atlasname, longitude, latitude, region, project, place| 
-|Towns|towns| atlasname, longitude, latitude, region, project, place|
-|Photo|photo| atlasname, longitude, latitude, region, project, place, uri|
-|News|news| atlasname, longitude, latitude, region, project, place, uri| 
-|Threedart| threedart | atlasname, longitude, latitude, region, project, place, uri|
-|Oral|oral| atlasname, longitude, latitude, region, project, place, uri| 
-|Official|official| atlasname, longitude, latitude, region, project, place, uri|
-|Personal|personal| atlasname, longitude, latitude, region, project, place, uri|
-|Locale|locale| atlasname, longitude, latitude, region, project, place, uri|
-|Birdseye|birdseye| atlasname, longitude, latitude, region, project, place, uri|
-|Aerial|aerial| atlasname, longitude, latitude, region, project, place, uri|
-|Maps|maps| atlasname, longitude, latitude, region, project, place, uri|
-|Narrative|narrative| atlasname, longitude, latitude, region, project, place, uri|
-|Community|community| atlasname, longitude, latitude, region, project, place, uri|
-|Deleted|deleted| no tags|
+|Missing|missing|No | no tags|
+|File|file|No | URI| 
+|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| 
+|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place|
+|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| 
+|Threedart|Yes|  threedart | atlasname, longitude, latitude, region, project, place, uri|
+|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| 
+|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri|
+|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Aerial|aerial|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Maps|maps|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Narrative|narrative|Yes|  atlasname, longitude, latitude, region, project, place, uri|
+|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri|
+|Deleted|deleted|No| no tags|
 
 
 ## Working With Large Media Files
