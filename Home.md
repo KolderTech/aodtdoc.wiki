@@ -21,7 +21,6 @@ List of Atlas of Drowned Towns Documentation:
 * [[Atlas Operator Cookbook]]
 
 ### Developers Manuals
-* [[Developer Notes]] these items are all in development and have no fixed structure.
 * Atlas Of Drowned Towns System Architecture
 * Atlas Web Site Developer Manual
 * Atlas Map Developer Manual
