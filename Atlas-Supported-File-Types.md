@@ -21,6 +21,13 @@ Case is ignored for document type recognition.  Unrecognized file types will hav
 |GIF Image | gif | Browser built in|
 |Tiff Image | tif,tiff | Google Embed Previewer|
 
+### Supported 3D Model Formats
+
+|File Type| Extension | Viewer |
+|---|---|---|
+|TBD | TBD | TBD|
+
+
 ### Supported Preview Document Types
 
 The following document types have built in preview support in the system.
