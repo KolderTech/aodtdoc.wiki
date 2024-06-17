@@ -33,21 +33,21 @@ The following table lists the preferred method (upload or create) for adding a d
 
 The following document types are items that can be viewed directly on the Atlas Web Site:
 
-|Document Type|System Name|How To Add|
+|Document Type|System Name|Description|
 |---|---|---|
-|Dam|dams| create a new asset via AssetPage |
-|Towns|towns| create a new asset via asset page |
-|Photo|photo| upload an image via explorer |
-|News|news| upload a file via explorer |
-|Threedart|threedart | upload a file via explorer |
-|Oral|oral| upload a file via explorer |
-|Official|official| upload a file via explorer |
-|Personal|personal| upload a file via explorer |
-|Birdseye|birdseye| upload a file via explorer |
-|Aerial|aerial| To Be Defined |
-|Maps|maps| to be defined |
-|Narrative|narrative| create an asset and link to external page |
-|Community|community| create an asset and link to external page |
+|Dam|dams| Details and description about a Dam.
+|Towns|towns| Details for a lost town.|
+|Photo|photo| Details for a photo related to a town, dam, or other item. |
+|News|news| A news article. |
+|Threedart|threedart | A 3D artifact. |
+|Oral|oral| A recording, such as an interview, related to a town or dam. |
+|Official|official| An official document of record.|
+|Personal|personal| Personal information related to a town or dam. |
+|Birdseye|birdseye| A photograph in a birdseye style. |
+|Aerial|aerial| A high resolution aerial photograph of satellite image. |
+|Maps|maps| A high resolution map overlay onto the map.|
+|Narrative|narrative| A detailed descriptive narrative created by a member of the AODT team. |
+|Community|community| A story submitted by a member of the community at large prepared for display. |
 
 ### Dam
 
