@@ -69,7 +69,7 @@ The following document types are items that can be viewed directly on the Atlas 
 
 ### Aerial
 
-### Maps|maps
+### Maps
 
 ### Narrative
 
@@ -80,9 +80,65 @@ The following document types are items that can be viewed directly on the Atlas 
 
 The following document types can be used to organize groupings of data objects that are displayed on the Atlas Web Site:
 
-|Document Type|System Name|How To Add|
+|Document Type|System Name|Description|
 |---|---|---|
-|Locale|locale| create a new asset via asset page |
+|Locale|locale| A locale defines a region of interest on the web map. |
+
+Locales should be created via the Add button on the AssetPage map.
+As defined by the Atlas Schema they require the following MetaData details.
+
+A **shape** attached as the URI for the locales object sets the displayable boundaries of the object.
+
+Every displayable asset in the Atlas System can be associated with one or more locales via a set of standard Locale Types.  All assets are associated with the default **\**.  which acts as a wildcard for any.
+
+|Locale Type|Description|
+|---|---|
+| region | The geographical region an object is associated with. |
+| basin | The geographical basin an object is associated with. |
+| project | The project an object can be associated with. |
+| place | The place an object can be associated with. |
+
+When adding a new Locale in the system the Operator defines the **region**, **basin**, **project**, **place** names for that new locale within the system.
+
+The Shape file for the newly created locale is displayed on the map when a specific locale is display.
+
+Locales by grouping are defined in the following way:
+
+A region locale
+|Locale Type|Description|
+|---|---|
+| region | new region name |
+| basin | * |
+| project | * |
+| place | * |
+
+A basin locale
+|Locale Type|Description|
+|---|---|
+| region | containing region |
+| basin | region name |
+| project | * |
+| place | * |
+
+
+A project locale
+|Locale Type|Description|
+|---|---|
+| region | containing region | * if none|
+| basin | region name | * if none |
+| project | project name |
+| place | * |
+
+
+A place locale
+|Locale Type|Description|
+|---|---|
+| region | containing region | * if none|
+| basin | region name | * if none |
+| project | project name | * if none |
+| place | place name |
+
+All town asset records are also automatically considered place locales for display on the Atlas Web Site.
 
 ## Non Web Site Atlas Records
 
@@ -94,7 +150,7 @@ The following objects are internal records for managing atlas data but are not s
 |Missing|missing| a marker used internally.|
 |Deleted|deleted| this marks an asset as ready for deletion. | 
 
-Missing and deleted documents are not to be added or uploaded into the system.
+**Missing** and **deleted** documents are not to be added or uploaded into the system.
 Do not do that.
 
 **File** documents are created when an file is uploaded into the system using the File Explorer page in the portal.
