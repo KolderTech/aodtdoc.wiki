@@ -49,8 +49,14 @@ The following document types are items that can be viewed directly on the Atlas 
 |Narrative|narrative| A detailed descriptive narrative created by a member of the AODT team. |
 |Community|community| A story submitted by a member of the community at large prepared for display. |
 
+Atlas data items can be created in one of two ways:
+* A file can be uploaded and then it's asset recorded can be edited directly with that file already attached to the record.  Most data objects are typically added in this manner.
+* A fresh asset record is added via the **assetpage** and then metadata is entered and files are attached to the data record as needed.  **Dams** and **towns** are typically added in this fashion.
+
+The following sections provide details for adding an asset of the defined document type.
 
 ### Dams
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
