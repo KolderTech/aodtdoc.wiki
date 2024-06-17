@@ -90,10 +90,15 @@ The following objects are internal records for managing atlas data but are not s
 
 |Document Type|System Name|How To Add|
 |---|---|---|
-|File|file| upload via explorer |
-|Missing|missing| do not add|
-|Deleted|deleted| used to mark assets and files for removal | 
+|File|file| any file uploaded into the system is defaulted to type **file** |
+|Missing|missing| a marker used internally.|
+|Deleted|deleted| this marks an asset as ready for deletion. | 
 
+Missing and deleted documents are not to be added or uploaded into the system.
+Do not do that.
+
+**File** documents are created when an file is uploaded into the system using the File Explorer page in the portal.
+This is the initial default value for a recorded uploaded via the Explorer page.  It may be changed into another document type if an Operator wants that file to be visible via the Atlas Web Site.
 
 
 
