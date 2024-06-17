@@ -6,23 +6,23 @@ This document explains how operators can create new assets and upload new data i
 
 The following table lists the preferred method for adding a data item into the atlas of drowned towns system.
 
-|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
-|---|---|---|---|---|
-|Missing|missing|No | no tags| No tombstone|
-|File|file|No | URI| No tombstone |
-|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
-|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
-|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
-|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, newspaper, year, sources, approximate |
-|Threedart|threedart | Yes | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
-|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, approximate|
-|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
-|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
-|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| No tombstone |
-|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
-|Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
-|Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
-|Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
-|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
-|Deleted|deleted|No| no tags| No tombstone | 
+|Document Type|System Name|How To Add|
+|---|---|---|
+|Missing|missing| do not add|
+|File|file| upload via explorer |
+|Dam|dams| create a new asset via AssetPage |
+|Towns|towns| create a new asset via asset page |
+|Photo|photo| upload an image via explorer |
+|News|news| upload a file via explorer |
+|Threedart|threedart | upload a file via explorer |
+|Oral|oral| upload a file via explorer |
+|Official|official| upload a file via explorer |
+|Personal|personal| upload a file via explorer |
+|Locale|locale| create a new asset via asset page |
+|Birdseye|birdseye| upload a file via explorer |
+|Aerial|aerial| To Be Defined |
+|Maps|maps| to be defined |
+|Narrative|narrative| create an asset and link to external page |
+|Community|community| create an asset and link to external page |
+|Deleted|deleted| used to mark assets and files for removal | 
 
