@@ -1,5 +1,3 @@
-# How To Add Data To The Atlas Of Drowned Towns
-
 This document explains how operators can create new assets and upload new data into the Atlas of Drowned Towns system.
 
 ## Adding Assets By Asset Type
