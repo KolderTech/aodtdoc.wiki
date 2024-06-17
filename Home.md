@@ -6,12 +6,10 @@ This wiki provides an online knowledge base for browsing the documentation in Wi
 
 List of Atlas of Drowned Towns Documentation:
 
-### User Manuals:
-* Atlas Of Drowned Towns System Introduction
-* [[Atlas Web Site User Manual]]
-* Atlas Map User Manual
 
 ### Operator Manuals:
+
+* [[Atlas HowTo Add Data]]
 * [[Atlas HOWTO document]]
 * Atlas Web Site Operator Manual
 * Atlas Map Operator Manual
@@ -20,6 +18,11 @@ List of Atlas of Drowned Towns Documentation:
 * [[Atlas Portal Data Management Cookbook]]
 * [[Atlas Operator Cookbook]]
 * [[Supported File Types]]
+
+### User Manuals:
+* Atlas Of Drowned Towns System Introduction
+* [[Atlas Web Site User Manual]]
+* Atlas Map User Manual
 
 ### Developers Manuals
 * Atlas Of Drowned Towns System Architecture
