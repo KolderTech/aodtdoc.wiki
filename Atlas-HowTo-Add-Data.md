@@ -29,3 +29,44 @@ The following table lists the preferred method (upload or create) for adding a d
 |Community|community| create an asset and link to external page |
 |Deleted|deleted| used to mark assets and files for removal | 
 
+## Creating Atlas Documents for the Web Site
+
+The following document types are items that can be viewed directly on the Atlas Web Site:
+
+|Document Type|System Name|How To Add|
+|---|---|---|
+|Dam|dams| create a new asset via AssetPage |
+|Towns|towns| create a new asset via asset page |
+|Photo|photo| upload an image via explorer |
+|News|news| upload a file via explorer |
+|Threedart|threedart | upload a file via explorer |
+|Oral|oral| upload a file via explorer |
+|Official|official| upload a file via explorer |
+|Personal|personal| upload a file via explorer |
+|Birdseye|birdseye| upload a file via explorer |
+|Aerial|aerial| To Be Defined |
+|Maps|maps| to be defined |
+|Narrative|narrative| create an asset and link to external page |
+|Community|community| create an asset and link to external page |
+
+## Atlas Location Control Records
+
+The following document types can be used to organize groupings of data objects that are displayed on the Atlas Web Site:
+
+|Document Type|System Name|How To Add|
+|---|---|---|
+|Locale|locale| create a new asset via asset page |
+
+## Non Web Site Atlas Records
+
+The following objects are internal records for managing atlas data but are not shown on the Atlas Web Site.
+
+|Document Type|System Name|How To Add|
+|---|---|---|
+|File|file| upload via explorer |
+|Missing|missing| do not add|
+|Deleted|deleted| used to mark assets and files for removal | 
+
+
+
+
