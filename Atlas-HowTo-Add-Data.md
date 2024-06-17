@@ -49,6 +49,33 @@ The following document types are items that can be viewed directly on the Atlas 
 |Narrative|narrative| create an asset and link to external page |
 |Community|community| create an asset and link to external page |
 
+### Dam
+
+### Towns
+
+### Photo
+
+### News
+
+### Threedart
+
+### Oral
+
+### Official
+
+### Personal
+
+### Birdseye
+
+### Aerial
+
+### Maps|maps
+
+### Narrative
+
+### Community
+
+
 ## Atlas Location Control Records
 
 The following document types can be used to organize groupings of data objects that are displayed on the Atlas Web Site:
