@@ -205,6 +205,7 @@ Do not do that.
 **File** documents are created when an file is uploaded into the system using the File Explorer page in the portal.
 This is the initial default value for a recorded uploaded via the Explorer page.  It may be changed into another document type if an Operator wants that file to be visible via the Atlas Web Site.
 
+# Appendix
 
 ## Defined Meta Data Schema for all Document Types
 
