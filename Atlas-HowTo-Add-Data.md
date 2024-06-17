@@ -7,7 +7,7 @@ Assets my be added to the Atlas system in one of two ways:
 
 ## Adding Assets By Asset Type
 
-The following table lists the preferred method (upload/create) for adding a data item into the atlas of drowned towns system.
+The following table lists the preferred method (upload or create) for adding a data item into the atlas of drowned towns system.
 
 |Document Type|System Name|How To Add|
 |---|---|---|
