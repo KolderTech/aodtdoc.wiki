@@ -49,31 +49,76 @@ The following document types are items that can be viewed directly on the Atlas 
 |Narrative|narrative| A detailed descriptive narrative created by a member of the AODT team. |
 |Community|community| A story submitted by a member of the community at large prepared for display. |
 
-### Dam
+
+### Dams
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
 
 ### Towns
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
 
 ### Photo
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
 
 ### News
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, newspaper, year, sources, approximate |
 
 ### Threedart
 
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Threedart|threedart | Yes | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
+
 ### Oral
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, 
+approximate|
 
 ### Official
 
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
+
 ### Personal
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
 
 ### Birdseye
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
 
 ### Aerial
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
 ### Maps
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
 ### Narrative
 
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+
 ### Community
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+
 
 
 ## Atlas Location Control Records
@@ -86,6 +131,10 @@ The following document types can be used to organize groupings of data objects t
 
 Locales should be created via the Add button on the AssetPage map.
 As defined by the Atlas Schema they require the following MetaData details.
+
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
 A **shape** attached as the URI for the locales object sets the displayable boundaries of the object.
 
@@ -156,5 +205,27 @@ Do not do that.
 **File** documents are created when an file is uploaded into the system using the File Explorer page in the portal.
 This is the initial default value for a recorded uploaded via the Explorer page.  It may be changed into another document type if an Operator wants that file to be visible via the Atlas Web Site.
 
+
+## Defined Meta Data Schema for all Document Types
+
+|Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
+|---|---|---|---|---|
+|Missing|missing|No | no tags| No tombstone|
+|File|file|No | URI| No tombstone |
+|Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
+|Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
+|Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
+|News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, newspaper, year, sources, approximate |
+|Threedart|threedart | Yes | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
+|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, approximate|
+|Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
+|Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
+|Locale|locale|No| atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
+|Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+|Deleted|deleted|No| no tags| No tombstone | 
 
 
