@@ -1,7 +1,7 @@
 # HOWTO For the Atlas Of Drowned Towns
 
 
-##Where is this document kept:
+## Where is this document kept:
 *https://github.com/KolderTech/aodtdoc/wiki/Atlas-HOWTO-document/
 
 ## How to access system components:
