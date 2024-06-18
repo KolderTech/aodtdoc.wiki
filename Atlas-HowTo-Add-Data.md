@@ -57,24 +57,58 @@ The following sections provide details for adding an asset of the defined docume
 
 ### Dams
 
+Dams are predominately meta data records with asset files attached.
+The best way to create them is to to Add a new asset on the AssetPage and then change the assets document type to 'dams' with the dropdwon.
+
+After doing that you should fill in values in the Tag entries for the following required information for Dams.
+
+After you save the item it will then be available on the web site the next time you visit the web page.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Dam|dams|Yes |  atlasname, longitude, latitude, region, project, place| name, agency, year, construction, cost, size, power, storage, purpose |
 
 ### Towns
+
+Towns are predominately meta data records with asset files attached.
+The best way to create them is to to Add a new asset on the AssetPage and then change the assets document type to 'towns' with the drop down.
+
+After doing that you should fill in values in the Tag entries for the following required information for Towns.
+
+After you save the item it will then be available on the web site the next time you visit the web page.
+
+Towns also have an additional time series page that can be accessed and yearly entries can be entered into the spreadsheet for that town.
+
+If you attach a spreadsheet to that Town asset you can generate it's time series spreadsheet using the generate button in the portal panel.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Towns|towns|Yes|  atlasname, longitude, latitude, region, project, place| name, year, established, inundated, population, dam, river |
 
 ### Photo
+
+A Photo is a image file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the photo you can click on the link to take you to the AssetPage editor for that photo.
+Change it's document type to photo and fill in the required information below:
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Photo|photo|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
 
+You delete photos by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
 ### News
+
+A News document is a file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the news document you can click on the link to take you to the AssetPage editor for that News asset.
+Change it's document type to news and fill in the required information below:
+
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |News|news|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, newspaper, year, sources, approximate |
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Threedart
 
@@ -82,11 +116,15 @@ The following sections provide details for adding an asset of the defined docume
 |---|---|---|---|---|
 |Threedart|threedart | Yes | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
 
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
 ### Oral
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, 
 approximate|
+
+You delete photos by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Official
 
@@ -94,25 +132,41 @@ approximate|
 |---|---|---|---|---|
 |Official|official|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, creator, year, sources, approximate |
 
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
 ### Personal
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Birdseye
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
 
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
 ### Aerial
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
+
 ### Maps
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
+
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
 
 ### Narrative
 
@@ -120,11 +174,17 @@ approximate|
 |---|---|---|---|---|
 |Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
+
+
 ### Community
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
 
+
+You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 
 ## Atlas Location Control Records
