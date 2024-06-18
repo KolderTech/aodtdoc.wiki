@@ -112,6 +112,10 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 ### Threedart
 
+A Threedart document is a file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the threed document you can click on the link to take you to the AssetPage editor for that threedart asset.
+Change it's document type to threedart and fill in the required information below:
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Threedart|threedart | Yes | atlasname, longitude, latitude, region, project, place, uri| name, year, sources, approximate |
@@ -119,14 +123,21 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Oral
+
+A Oral asset is a sound file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the oral document you can click on the link to take you to the AssetPage editor for that oral asset.
+Change it's document type to oral and fill in the required information below:
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
-|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, 
-approximate|
+|Oral|oral|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, date, narrator, interviewer, year, sources, approximate|
 
 You delete photos by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Official
+A Official document is a file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the official document you can click on the link to take you to the AssetPage editor for that official asset.
+Change it's document type to official and fill in the required information below:
 
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
@@ -134,9 +145,13 @@ You delete photos by marking them as deleted.  To truly remove files from the sy
 
 You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
-You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
-
 ### Personal
+
+A Personal document is a file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the personal document you can click on the link to take you to the AssetPage editor for that personal asset.
+Change it's document type to personal and fill in the required information below:
+
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Personal|personal|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, title, creator, year, sources, approximate |
@@ -144,6 +159,12 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Birdseye
+
+A Birdseye document is an image file that you should upload into the atlas system using the file explorer page.
+After you have uploaded the Birdseye photo document you can click on the link to take you to the AssetPage editor for that birds eye asset.
+Change it's document type to birdseye and fill in the required information below:
+
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Birdseye|birdseye|Yes|  atlasname, longitude, latitude, region, project, place, uri| name, caption, year, photographer, sources, approximate |
@@ -151,6 +172,11 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 You delete assets by marking them as deleted.  To truly remove files from the system you have to use the Delete Page.
 
 ### Aerial
+
+Arial assets are aerial images that are overlaid on the map.  They are tileset objects and should be uploaded using the tileset upload tool.
+
+After uploading you can take the link to the assetpage and fill in the following required information.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Aerial|aerial|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
@@ -160,6 +186,11 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 
 ### Maps
+
+Map assets are tiled map images that are overlaid on the map.  They are tileset objects and should be uploaded using the tileset upload tool.
+
+After uploading you can take the link to the assetpage and fill in the following required information.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Maps|maps|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
@@ -170,6 +201,13 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 ### Narrative
 
+narrative assets are considered HTML objects that become available for display as overlays in the Map page via the right hand popout panel.
+
+You can create them by adding them to the assetpage and adding a URI to a Wordpress page that contains the content to display.
+You can see example wordpress files in the Atlas Wordpress account.
+
+You can also upload and HTML file into the system via the upload page but this method is not recommended.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Narrative|narrative|Yes* |  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
@@ -179,6 +217,16 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 
 ### Community
+
+Community assets are considered HTML objects that become available for display on the show story page of the web site.
+
+You can create them by adding them to the assetpage and adding a URI to a Wordpress page that contains the content to display.
+You can see example wordpress files in the Atlas Wordpress account.
+
+You can also upload and HTML file into the system via the upload page but this method is not recommended.
+
+Operators create community assets by creating wordpress pages from Community submitted stories.
+
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
 |Community|community|Yes*|  atlasname, longitude, latitude, region, project, place, uri| No tombstone |
