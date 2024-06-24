@@ -17,10 +17,10 @@ The Atlas backend consists of the following major components:
 * An AWS API gateway for access to data over the Web.
 * An AWS S3 bucket that hosts the Atlas Portal pages.
 * A collection of github repositories for:
-**   Map source code.
- *   Web site source code.
- *   Portal source code.
- *   This documentation.
+  * Map source code.
+  * Web site source code.
+  * Portal source code.
+  * This documentation.
 
 
 System Users are classified into three different groups:
