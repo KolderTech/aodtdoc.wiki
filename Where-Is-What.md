@@ -10,20 +10,23 @@ The following diagram gives a detailed presentation of how all the different ser
 
 ### Atlas System Online Servers
 
-* Heroku for map
-* Vercel for web site.
-* github for source code:
+The Atlas System consists of a collection of various servers that provide the full functionality of the Atlas System and allow for the viewing, sharing, and management of the Atlas of Drowned Towns data collection.  These servers are defined below.
+
+<dl>
+<dt> Heroku for map</dt>
+<dt> Vercel for web site.</dt>
+<dt> github for source code:</dt>
  * map repository.
  * web site repository
  * portal repository
  * documentation wiki
-* AWS for Relational database
-* MEC402 BSU for file storage
-* AWS API Gateway for data access.
-* AWS Python Lambdas for full dynamic data access.
-* AWS S3 for hosting the Atlas Web Portal
-* Wordpress.com hosts forms and Atlas created narratives and stories.
-
+<dt> AWS</dt> for Relational database
+<dt> MEC402 BSU</dt> for file storage
+<dt> AWS API Gateway</dt> for data access.
+<dt> AWS Python Lambdas</dt> for full dynamic data access.
+<dt> AWS S3</dt> for hosting the Atlas Web Portal
+<dt> Wordpress.com</dt> hosts forms and Atlas created narratives and stories.
+</dl>
 
 ### Atlas System needed maintenance accounts
 
