@@ -3,6 +3,8 @@ This section explains where everything is located within the Atlas of Drowned To
 
 ### Atlas System Architecture
 
+![AtlasDevDiagram](https://github.com/KolderTech/aodtdoc/assets/134355583/322991e7-dff8-4842-b0b5-d4ef99e8920a)
+
 ### Atlas System Online Servers
 
 * Heroku for map
