@@ -1,6 +1,6 @@
 Welcome To The Atlas Of Drowned Towns Documentation wiki!
 
-The Atlas of Drowned Towns System is a collection of web sites, servers, and databases that together provide support for the Atlas of Drowned Towns Project led by Dr. Bob H. Reindhart Associate Professor of History and Project Director at Boise State University.
+The Atlas of Drowned Towns System is a set of web sites, servers, services, and databases that together provide support for the Atlas of Drowned Towns Project led by Dr. Bob H. Reindhart Associate Professor of History and Project Director at Boise State University.
 
 The Atlas frontend consists of the following major components:
 * An Atlas of Drowned Towns Web Sites for the general public that gives users access to the Atlas of Drowned Towns collection.
@@ -17,10 +17,10 @@ The Atlas backend consists of the following major components:
 * An AWS API gateway for access to data over the Web.
 * An AWS S3 bucket that hosts the Atlas Portal pages.
 * A collection of github repositories for:
- * Map source code.
- * Web site source code.
- * Portal source code.
- * This documentation.
+ *   Map source code.
+ *   Web site source code.
+ *   Portal source code.
+ *   This documentation.
 
 
 System Users are classified into three different groups:
@@ -33,21 +33,21 @@ Documentation is provided specifically for members of each of these groups.
 
 ### Operator Manuals
 
-* [[Where Is What]]
-* [[Atlas HowTo Add Data]]
-* [[Atlas HOWTO document]]
-* Atlas Web Site Operator Manual
-* Atlas Map Operator Manual
+* [[Where Is What]] - specify the location of all important components.
+* [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
+* [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the operator.
 * [[Atlas Map Portal Manual]]
-* Atlas Wordpress Operators Manual
+* [[Atlas Wordpress Manual]] - instructions on how to create content and manage data in the Wordpress site.
+* [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
+* [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas Collection.
 * [[Atlas Portal Data Management Cookbook]]
 * [[Atlas Operator Cookbook]]
-* [[Supported File Types]]
+* [[Atlas HOWTO document]]
 
 ### User Manuals
 * Atlas Of Drowned Towns System Introduction
 * [[Atlas Web Site User Manual]]
-* Atlas Map User Manual
+* [[Atlas Map User Manual]]
 
 ### Developer Manuals
 * Atlas Of Drowned Towns System Architecture
@@ -56,4 +56,6 @@ Documentation is provided specifically for members of each of these groups.
 * Atlas Portal Developer Manual
 * Atlas Wordpress Developer Manual
 * Atlas Data Management Developer Manual
+* Atlas AWS API details
+* Atlas Codebase Documentation.
 
