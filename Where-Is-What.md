@@ -1,6 +1,5 @@
-## Where is What
 
-This documentation explains where everything is located within the Atlas of Drowned Towns System:
+This section explains where everything is located within the Atlas of Drowned Towns System:
 
 ### Atlas System Architecture
 
