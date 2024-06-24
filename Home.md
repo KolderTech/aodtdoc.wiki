@@ -17,10 +17,10 @@ Additionally the Atlas backend system consists of the following major components
 * An AWS API gateway for access to data over the Web.
 * An AWS S3 bucket that hosts the Atlas Web portal pages.
 * A collection of github repositories for:
-* * Map source code.
-* * Web site source code.
-* * Portal source code.
-* * This documentation.
+ * Map source code.
+ * Web site source code.
+ * Portal source code.
+ * This documentation.
 
 
 This repository contains the documentation for the Atlas of Drowned Towns System.
