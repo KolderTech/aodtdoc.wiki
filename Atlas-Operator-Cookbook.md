@@ -151,5 +151,10 @@ If you want to change the e-mail addresses that receive the Contact submissions 
 
 
 
+## Notes regarding Testing submissions and pages from wordpress
+
+If you are logged into Wordpress it is best to test out the site from a different browser that you are not logged in to.
+Being logged into Wordpress changes the behavior of some of the pages you work with.
+Do you editing of Wordpress.com settings in a browser such as Firefox and test the changes in Safari or Chrome.
 
 
