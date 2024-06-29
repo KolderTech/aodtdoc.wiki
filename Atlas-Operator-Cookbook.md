@@ -120,3 +120,17 @@ This is a developer task and not an operator task.
 Map overlays: how to add new types of overlays. Two examples:
 Another website that we’d want to import, similar to native-land.ca. For example: https://disappearingwest.org/rivers/map/index.html 
 
+## Add an e-mail to received submitted Story articles
+
+If you want to change the e-mails that receive Story Submissions you need to do that in Wordpress.
+* You log into wordpress.com
+* Click on wpforms in the side bar.
+* Click the 'Edit' link under the 'Share Your Story (ID #533)' form.
+* Click on Settings on the left sidebar.
+* Click on Notifications
+* Then add or remove the e-mail addresses you want in the 'Send To Email Address' text box.
+* Submit a story through the web site to confirm it is working.
+
+
+
+
