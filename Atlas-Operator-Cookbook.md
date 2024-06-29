@@ -143,6 +143,7 @@ If you want to change the e-mail addresses that receive the Contact submissions 
 * Click on the Block button in the upper right to access the form settings.
 * You should see a text entry labeled 'EMAIL ADDRESS TO SEND TO'.
 * You may edit and enter multiple comma separated e-mail addresses.
+* Test and confirm the change worked by submitting a contact request through the web site.
 
 ## Snapshot of form for editing e-mail address
 
