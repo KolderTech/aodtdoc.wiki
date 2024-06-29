@@ -131,6 +131,22 @@ If you want to change the e-mails that receive Story Submissions you need to do 
 * Then add or remove the e-mail addresses you want in the 'Send To Email Address' text box.
 * Submit a story through the web site to confirm it is working.
 
+## Change the e-mail address destination for the Contact page
+
+If you want to change the e-mail addresses that receive the Contact submissions you need to do that in Wordpress.
+
+* You log into wordpress.com
+* Click on Pages in the sidebar.
+* Click on Contact to edit the contact form.
+* Click on the Block bar in the upper right to access the form settings.
+* You should see a text entry labeled 'EMAIL ADDRESS TO SEND TO'.
+* You may edit and enter multiple comma separated e-mail addresses.
+
+** Snapshot of form for editing e-mail address
+
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/45372c86-0c05-495c-8bf4-ea0dce4918e3)
+
+
 
 
 
