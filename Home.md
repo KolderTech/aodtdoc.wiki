@@ -58,4 +58,5 @@ Documentation is provided specifically for members of each of these groups.
 * Atlas Data Management Developer Manual
 * Atlas AWS API details
 * Atlas Codebase Documentation.
+* [[Atlas Developer Cookbook]]
 
