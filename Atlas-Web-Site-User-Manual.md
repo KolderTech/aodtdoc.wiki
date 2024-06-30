@@ -9,7 +9,8 @@ The Atlas of Drowned Towns Web Site is located at https://www.drownedtowns.com
 Every web site page is organized into a navigation header across the top, a main body section for the currently active page and a contact footer at the bottom of the page.
 
 ## Navigation header
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/3c6a697a-c95c-4582-8639-c1deb0fdba18)
+
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
 
 ## Contact footer
 
@@ -50,6 +51,8 @@ The navigation header appears on every Atlas web page and can be used to switch 
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/92606cef-45fc-40a1-8327-7ec2e958394c)
 
+The About page describes the project, presents the projects core values and introduces the members of the Atlas of Drowned Towns team.
+
 
 ## Map
 
@@ -59,12 +62,18 @@ For an explanation of the Map page please visit the Map User Manual: https://git
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/8dd0d39f-fe6f-497a-af22-0ed59f2f20bc)
 
+The Directory page lets you browse and examine information about individual towns.  By selecting a town in the left panel you can browse it's demographics details, read articles related to it and browse documents and images connected to the Town.
+
+
 ## Archive 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d8b5dc6f-200c-49ca-95d1-a883c1e654e6)
 
+The Archive page lets you directly search, access, and download details for every document that makes up the Atlas of Drowned Towns collection.
 
 ## Learn More
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/37d945b1-d094-47c6-ab56-1e9a8b89ce13)
+
+The Learn More page provides a set of web links and bibliographic references to articles, reports, and web sites with related material to the Atlas of Drowned Towns Collection.
 
 
 
@@ -72,17 +81,23 @@ For an explanation of the Map page please visit the Map User Manual: https://git
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0684bcbb-79fa-4cb4-97c6-85a022fc70d6)
 
+Everyone is invited to share stories, anecdotes, and material related to drowned towns through the Share Your Story page.
+Click on the Get Started button to go to the form to upload your artifacts and stories.
+
+You can also see other community submitted artifacts and stories on this page as well.
 
 
 ### Submit your story
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/91c77e74-a06c-4318-a083-b5f17e9e8994)
 
-
+On the Submit your story page is a form you can use to submit information related to drowned towns.
+You have the option of attaching files for uploading and for submitting anonymously.
 
 
 ## Footer
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
+
 
 ### Contact page
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d7e95223-488f-4f21-ba7c-222df0fe20bd)
