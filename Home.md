@@ -25,9 +25,9 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 
 ## System Users are classified into three different groups:
 
-* Users are typical users who simply want to use the web site and map to explore the Atlas collection.
-* Operators are trained team members who want to manage the data contained within the Atlas collection.
-* Developers are software engineers who want to modify and update the code in the system itself.
+* **Users** are typical users who simply want to use the web site and map to explore the Atlas collection.
+* **Operators** are trained team members who want to manage the data contained within the Atlas collection.
+* **Developers** are software engineers who want to modify and update the code in the system itself.
 
 ## Documentation is provided specifically for members of each of these groups.
 
@@ -45,7 +45,6 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 * [[Atlas HOWTO document]]
 
 ### User Manuals
-* Atlas Of Drowned Towns System Introduction
 * [[Atlas Web Site User Manual]]
 * [[Atlas Map User Manual]]
 
