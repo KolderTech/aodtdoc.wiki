@@ -1,13 +1,13 @@
-Welcome To The Atlas Of Drowned Towns Documentation wiki!
+## Welcome To The Atlas Of Drowned Towns Documentation wiki!
 
 The Atlas of Drowned Towns System is a set of web sites, servers, services, and databases that together provide support for the Atlas of Drowned Towns Project led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director at Boise State University.
 
-The Atlas frontend consists of the following major components:
+## The Atlas frontend consists of the following major components:
 * An Atlas of Drowned Towns Web Site for the general public that gives users access to the Atlas of Drowned Towns Collection.
 * An Atlas of Drowned Towns interactive map that allows users to explore and discover the Atlas of Drowned Towns Collection.
 * An Atlas of Drowned Towns Data management portal that allows Operators to manage the data that makes up the Atlas of Drowned Towns Collection.
 
-The Atlas backend consists of the following major components:
+## The Atlas backend consists of the following major components:
 * An AWS database that keeps all Atlas collection meta data.
 * An online file storage system at Boise State that hosts all Atlas Collection data.
 * An online Heroku site that hosts the explorable map.
@@ -23,13 +23,13 @@ The Atlas backend consists of the following major components:
   * This documentation.
 
 
-System Users are classified into three different groups:
+## System Users are classified into three different groups:
 
 * Users are typical users who simply want to use the web site and map to explore the Atlas collection.
 * Operators are trained team members who want to manage the data contained within the Atlas collection.
 * Developers are software engineers who want to modify and update the code in the system itself.
 
-Documentation is provided specifically for members of each of these groups.
+## Documentation is provided specifically for members of each of these groups.
 
 ### Operator Manuals
 
