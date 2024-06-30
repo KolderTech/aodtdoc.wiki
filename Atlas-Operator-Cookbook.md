@@ -158,3 +158,10 @@ Being logged into Wordpress changes the behavior of some of the pages you work w
 Do you editing of Wordpress.com settings in a browser such as Firefox and test the changes in Safari or Chrome.
 
 
+## Managing Web Site items
+
+* Navigation header configuration
+* Footer links and configration
+  * Facebook
+  * Instagram
+  * contact
