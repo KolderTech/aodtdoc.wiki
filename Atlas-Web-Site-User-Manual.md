@@ -51,26 +51,50 @@ The navigation header appears on every Atlas web page and can be used to switch 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/92606cef-45fc-40a1-8327-7ec2e958394c)
 
 
-
-
 ## Map
 
 For an explanation of the Map page please visit the Map User Manual: https://github.com/KolderTech/aodtdoc/wiki/Atlas-Map-User-Manual
 
 ## Directory 
 
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/8dd0d39f-fe6f-497a-af22-0ed59f2f20bc)
+
 ## Archive 
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d8b5dc6f-200c-49ca-95d1-a883c1e654e6)
+
 
 ## Learn More
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/37d945b1-d094-47c6-ab56-1e9a8b89ce13)
+
+
 
 ## Share Your Story
 
-## Submit your story
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0684bcbb-79fa-4cb4-97c6-85a022fc70d6)
+
+
+
+### Submit your story
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/91c77e74-a06c-4318-a083-b5f17e9e8994)
+
+
+
 
 ## Footer
 
-## Contact page
-## Terms and conditions.
-## Privacy policy.
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
+
+### Contact page
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d7e95223-488f-4f21-ba7c-222df0fe20bd)
+
+
+
+### Terms and conditions.
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/23c7e63b-31d7-4e81-9786-f2cf9138af96)
+
+
+### Privacy policy.
+
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/2cf87a3c-a402-4a55-9d53-9e6a7e3a4e4c)
 
  
