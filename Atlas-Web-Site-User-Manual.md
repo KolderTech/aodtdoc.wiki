@@ -26,7 +26,6 @@ The web site is organized into the following pages:
 2. About 
 3. Map
 4. Directory 
-5. Galleries 
 6. Archive 
 7. Learn More
 9. Share Your Story
@@ -84,38 +83,6 @@ C. Biography and people involved in the project
 
 ## 4. Directory
 Depending on the community, chosen from the list on the left, the right side panels will be populated with information about that displaced community. 
-
-
-
-
-
-
-
-
-
-
-
-## 5. Galleries
-Introduction with contact us button 
-Search bar to access the database results 
-Collection of galleries that the user clicks on to expand 
-Inside the collections are photographs organized by a motif 
-
-
-
-
-
-
-
-
-
-When inside the gallery, the user can still use the search bar (refer to above image)
-Photos inside of gallery can be expanded and are connected back to Archive 
-
-
-
-
-
  
 ## 6. Archive
 Introduction
@@ -145,56 +112,9 @@ Learn more information and contact us button
 
 
 
-
-
-
-
-
-## 8. Blog
-In the introduction to blogs, there are two buttons for a newsletter subscription and to jump forward to the blogs.
-Social media credentials are also shown in small format. 
-
-
-
-Social media credentials are also shown in small format. 
-The blogs appear in a grid format. When clicked they open into their own new page. 
-
-
-
-Expanded blog page with the option to return to main blogs using light gray arrow. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 9. Share Your Story
 Introduction to share your story 
 The button redirects to share your story initiatives and then the submit form 
-
-
-
-
 
 
 Rotating curated artifacts which expand when clicked 
@@ -202,26 +122,10 @@ Rotating curated artifacts which expand when clicked
 
 
 At the bottom of the page are community stories which can be searched. 
- 
-
-
-
-
-
 
 Expanded community stories. 
 
-
-
 Expanded submit form. 
-
-
-
-
-
-
-
-
 
 
 
@@ -230,18 +134,3 @@ Expanded submit form.
 Can be viewed in the footer
 ## Privacy Policy 
 Can be viewed in the footer
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
