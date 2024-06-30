@@ -1,6 +1,24 @@
-# Atlas Documentation 
+# Atlas Web Site User Documentation 
 
-## Overview : 
+This document provides simple instructions on how general users navigate and use the Atlas Web Site.
+
+The Atlas of Drowned Towns Web Site is located at https://www.drownedtowns.com
+
+## Web Site basic layout
+
+The web site is organized into a navigation header across the top, a main body section for the currently active page and a contact footer at the bottom of the page.
+
+## navigation header
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/3c6a697a-c95c-4582-8639-c1deb0fdba18)
+
+## contact footer
+
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
+
+
+## Web Site pages
+
+The web site consists of the following pages.
 
 1. Home  Introduction to project  
 2. About  About the Atlas team 
