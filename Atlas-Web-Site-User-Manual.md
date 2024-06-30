@@ -98,18 +98,23 @@ You have the option of attaching files for uploading and for submitting anonymou
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
 
+Use the Footer to access the Contact link, read the projects terms and conditions, or privacy policies.
+You can also visit the projects Facebook and Instagram pages as well.
 
 ### Contact page
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d7e95223-488f-4f21-ba7c-222df0fe20bd)
 
+If you want to send a message directly to the Atlas team please feel free to use the Contact page.
 
 
 ### Terms and conditions.
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/23c7e63b-31d7-4e81-9786-f2cf9138af96)
 
+This page provides a link to the Boise State University terms and conditions documentation.
 
 ### Privacy policy.
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/2cf87a3c-a402-4a55-9d53-9e6a7e3a4e4c)
 
- 
+This page provides a link to the Boise State University privacy policy document.
+
