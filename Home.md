@@ -51,13 +51,23 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 * [[Atlas Map User Manual]]
 
 ### Developer Manuals
-* Atlas Of Drowned Towns System Architecture
-* Atlas Web Site Developer Manual
-* Atlas Map Developer Manual
-* Atlas Portal Developer Manual
-* Atlas Wordpress Developer Manual
-* Atlas Data Management Developer Manual
-* Atlas AWS API details
-* Atlas Codebase Documentation.
+* Atlas System Architecture explained
+* Atlas Static Architecture explained
+* How do I change and deploy code on the Web Site pages.
+* How do I change and deploy code on the Map pages.
+* How do I change and deploy code on the Portal pages.
+* How do I manage the pages in the Wordpress system.
+* How do I add a Wordpress page using fetch into the map and web.
+* How do I manage the domain names
+* Data model documentation.
+* AWS API explained.
+* Account and password documentation.
+
+### Refine and improved these developer document organizations.
+
+* Vercel system management
+* Heroku system management.
+* Dynamic forced fetch for all fetch calls.
+* source code class hierarchy diagrams.
 * [[Atlas Developer Cookbook]]
 
