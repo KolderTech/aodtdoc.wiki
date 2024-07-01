@@ -35,11 +35,13 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 
 * [[Where Is What]] - specify the location of all important components.
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
+* [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
+* [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas 
 * [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the operator.
 * [[Atlas Map Portal Manual]]
 * [[Atlas Wordpress Manual]] - instructions on how to create content and manage data in the Wordpress site.
-* [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
-* [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas Collection.
+
+### Additional Operator Manuals 
 * [[Atlas Portal Data Management Cookbook]]
 * [[Atlas Operator Cookbook]]
 * [[Atlas HOWTO document]]
