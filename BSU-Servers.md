@@ -24,3 +24,17 @@ In order for the Atlas of Drowned Towns to function properly a developer needs t
 In July of 2024 the old file server mec402-lxd-01.boisestate.edu was converted to mec402-lxd-01.boisestate.edu
 sudo dnf install mysql
 
+sudo yum install python3-devel mysql-devel pkgconfig
+pip install mysqlclient 
+pip install mysql-connector
+sudo /usr/local/bin/pip install mysql-connector
+sudo /usr/local/bin/pip install sqlalchemy
+sudo /usr/local/bin/pip install marshmallow_sqlalchemy
+
+In Python code need:
+print("Access-Control-Allow-Origin: *")
+print("Content-Type: text/json\n")
+
+
+
+
