@@ -51,6 +51,8 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 * [[Atlas Map User Manual]]
 
 ### Developer Manuals
+
+* [[BSU Servers]] explained
 * Atlas System Architecture explained
 * Atlas Static Architecture explained
 * How do I change and deploy code on the Web Site pages.
