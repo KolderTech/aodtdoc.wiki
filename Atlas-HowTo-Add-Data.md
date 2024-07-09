@@ -173,8 +173,21 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 ### Aerial
 
-Arial assets are aerial images that are overlaid on the map.  They are tileset objects and should be uploaded using the tileset upload tool.
+Arial assets are aerial images that are overlaid on the map.  They can either be Georectified PNG images or tilesets.
 
+### Georectified PNG images 
+
+Georectified PNG images can be used but are discouraged as they are large and can quickly slow down a web browsers.
+Tilesets are a much better solution for historical maps.
+
+To use Georectified PNG images you need to upload the Georectified PNG image and it's appropriate WLD file.
+Your JPG Image and it's WLD file should be in Spherical Mercator Projection - EPSG3857, also called WSG84.
+This is the projected coordinate system utilized by Leaflet and Google Maps.
+
+Instructions will be coming on how to use QGIS to do some conversion from tiff files.
+
+
+### tilesets
 After uploading you can take the link to the assetpage and fill in the following required information.
 
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
@@ -186,6 +199,19 @@ You delete assets by marking them as deleted.  To truly remove files from the sy
 
 
 ### Maps
+
+Maps assets are historical map images that are overlaid on the map.  They can either be  Georectified PNG images or tilesets.
+
+### Georectified PNG images 
+
+Georectified PNG images can be used but are discouraged as they are large and can quickly slow down a web browsers.
+Tilesets are a much better solution for historical maps.
+
+To use Georectified PNG images you need to upload the Georectified PNG image and it's appropriate WLD file.
+Your PNG Image and it's WLD file should be in Spherical Mercator Projection - EPSG3857, also called WSG84.
+This is the projected coordinate system utilized by Leaflet and Google Maps.
+
+Instructions will be coming on how to use QGIS to do some conversion from tiff files.
 
 Map assets are tiled map images that are overlaid on the map.  They are tileset objects and should be uploaded using the tileset upload tool.
 
