@@ -10,7 +10,8 @@ However the actual Files that make up the Atlas of Drowned Towns collection are 
 * for mec402.boisestate.edu to be accessed from off campus the Firewall on the machine must be configured properly.
 * Apache needs to be installed and running on the machine.
 * Python needs to be installed and running on the machine. 
-* proper python packages need to be installed - need list here.
+* proper python packages need to be installed
+* * mysql module needs to be installed
 * A proper web certificate needs to be configured for mec402.boisestate.edu so that URIs can be accessed with **https:**.  This is important or conflicts in security issues will break many things.
 * OIT has to set up the web certificate.
 
@@ -21,3 +22,5 @@ In order for the Atlas of Drowned Towns to function properly a developer needs t
 ## Old Notes
 
 In July of 2024 the old file server mec402-lxd-01.boisestate.edu was converted to mec402-lxd-01.boisestate.edu
+sudo dnf install mysql
+
