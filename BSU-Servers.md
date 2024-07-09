@@ -35,6 +35,10 @@ In Python code need:
 print("Access-Control-Allow-Origin: *")
 print("Content-Type: text/json\n")
 
+sudo /usr/local/bin/pip3 install marshmallow-sqlalchemy==0.24.0 mysql-connector-python==8.0.19 mysql-connector-repackaged==0.3.1 SQLAlchemy==1.3.9 Flask-SQLAlchemy==2.4.4
+
+
+
 
 
 
