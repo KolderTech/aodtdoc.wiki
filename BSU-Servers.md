@@ -7,11 +7,12 @@ However the actual Files that make up the Atlas of Drowned Towns collection are 
 
 * On campus the virtual machine is named: mec402-lxd-02.boisestate.edu
 * The domain name mec402.boisestate.edu is configured to point to mec402-lxd-02.boisestate.edu by OIT.
-* for mec402.boisestate.edu to be accessed from office campus the Firewall on the machine must be configured properly.
+* for mec402.boisestate.edu to be accessed from off campus the Firewall on the machine must be configured properly.
 * Apache needs to be installed and running on the machine.
 * Python needs to be installed and running on the machine. 
 * proper python packages need to be installed - need list here.
 * A proper web certificate needs to be configured for mec402.boisestate.edu so that URIs can be accessed with **https:**.  This is important or conflicts in security issues will break many things.
+* OIT has to set up the web certificate.
 
 
 In order for the Atlas of Drowned Towns to function properly a developer needs to ensure all of the above is setup and functioning.
