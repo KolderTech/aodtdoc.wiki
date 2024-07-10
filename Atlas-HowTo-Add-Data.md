@@ -208,7 +208,7 @@ Georectified PNG images can be used but are discouraged as they are large and ca
 Tilesets are a much better solution for historical maps.
 
 To use Georectified PNG images you need to upload the Georectified PNG image and it's appropriate WLD file.
-Your PNG Image and it's WLD file should be in <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target="_blank">[Spherical Mercator Projection]</a>- EPSG3857, also called WSG84.
+Your PNG Image and it's WLD file should be in <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target=_blank>Spherical Mercator Projection</a>- EPSG3857, also called WSG84.
 
 This is the projected coordinate system utilized by Leaflet and Google Maps.
 
