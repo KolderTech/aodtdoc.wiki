@@ -208,7 +208,8 @@ Georectified PNG images can be used but are discouraged as they are large and ca
 Tilesets are a much better solution for historical maps.
 
 To use Georectified PNG images you need to upload the Georectified PNG image and it's appropriate WLD file.
-Your PNG Image and it's WLD file should be in Spherical Mercator Projection - EPSG3857, also called WSG84.
+Your PNG Image and it's WLD file should be in [Spherical Mercator Projection](https://en.wikipedia.org/wiki/Web_Mercator_projection)- EPSG3857, also called WSG84.
+
 This is the projected coordinate system utilized by Leaflet and Google Maps.
 
 Instructions will be coming on how to use QGIS to do some conversion from tiff files.
