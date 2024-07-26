@@ -326,9 +326,10 @@ What is the difference between AtlasName, Name, and title:
 Name is no longer present.  Only atlasname and title are in use.
 atlasname is meant to be a brief one or two word name for the specific asset.
 It is a name given by the Atlas team.
-title is mean to be the full official title of the asset.  It is typically given by the source.
+title is meant to be the full official title of the asset.  It is typically given by the source.
 Atlasname and title can be the same.
 
+### Example: 
 In computer science there is a book with the official title:
 Compilers: Principles, Techniques, and Tools
 
