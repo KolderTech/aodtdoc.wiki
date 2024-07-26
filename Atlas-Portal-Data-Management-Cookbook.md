@@ -318,3 +318,22 @@ And then add the full file as the second attached URL.
 
 The functionality to download the second attached URL is not yet added to the system.
 **This is a work in progress.**
+
+## A collection of meaningful notes
+
+What is the difference between AtlasName, Name, and title:
+
+Name is no longer present.  Only atlasname and title are in use.
+atlasname is meant to be a brief one or two word name for the specific asset.
+It is a name given by the Atlas team.
+title is mean to be the full official title of the asset.  It is typically given by the source.
+Atlasname and title can be the same.
+
+In computer science there is a book with the official title:
+Compilers: Principles, Techniques, and Tools
+
+However everyone in Computer Science calls it the Dragon Book.
+So it's atlasname would be 'The Dragon Book'
+It is globally famous in computing.
+
+
