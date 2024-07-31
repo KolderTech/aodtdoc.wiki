@@ -165,3 +165,21 @@ Do you editing of Wordpress.com settings in a browser such as Firefox and test t
   * Facebook
   * Instagram
   * contact
+
+
+## Misc Notes
+
+### Maps and Aerial image notes 
+
+this material belongs in the Asset Data management document 
+
+As of July 30th 2024 tilesets are not working properly.  They do not handle bounds properly.
+So don't use them.
+
+Raster files work correctly.
+Raster files will check bounds against the visible map and hide from the overlay list if not overlapping the amp.
+Maps and Aerials also are shown or disabled based on what Locale you choose.
+So maps in the Pacific Northwest dissapear if you choose a different region.
+
+Maps and Aerials are affected by the currently selected locale.
+
