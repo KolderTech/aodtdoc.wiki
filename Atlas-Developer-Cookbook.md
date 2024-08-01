@@ -14,7 +14,7 @@ To add time varying data to a locale or a town you do these steps:
 
 * create an excel spreadsheet with the needed data for a locale or a town
 * upload the spreadsheet into the Atlas - a good location is the timefiles directory.
-* Go to the locale or town you want to create time varying data for on the *Asset Page*
+* Go to the locale or town you want to create time varying data for on the **Asset Page**
 * Use the *Attach* panel to attach the uploaded file to the *localedata* tag.
 * Save the asset
 * Click on the *Generate Time Series* button and wait for the data to be generated.
