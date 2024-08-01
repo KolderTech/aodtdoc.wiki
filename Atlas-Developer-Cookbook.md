@@ -9,25 +9,27 @@ What types of assets can have time series data:
 * locale - project - has no time varying data.
 * place -generate from town assets.
 * towns
-* dams
 
 ### needed column headers by type
 
 ##### region
 
 |year | population | urban | rural|
+| -- | -- | -- | -- |
 |1952 | 228 | 125 | 87|
 
 ##### basin
 
 |year | population | urban | rural|
+| -- | -- | -- | -- |
 |1952 | 228 | 125 | 65 |
 
 
 ##### place
 
 |year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
-|1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | 
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
 
 ### Format for all types
 | Name | Type | Description |
