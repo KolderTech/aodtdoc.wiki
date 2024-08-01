@@ -28,7 +28,7 @@ What types of assets can have time series data:
 ##### place
 
 |year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
 
 ### Format for all types
