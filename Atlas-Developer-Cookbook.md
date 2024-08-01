@@ -2,13 +2,45 @@
 
 What types of assets can have time series data:
 
-* global view - calculate from items visible?
 * locale
 * locale - region
 * locale - basin
 * locale - project - has no time varying data.
-* place -generate from town assets.
 * towns
+
+## How to work with time varying data.
+
+To add time varying data to a locale or a town you do these steps:
+
+* create an excel spreadsheet with the needed data for a locale or a town
+* upload the spreadsheet into the Atlas - a good location is the timefiles directory.
+* Go to the locale or town you want to create time varying data for on the *Asset Page*
+* Use the *Attach* panel to attach the uploaded file to the *localedata* tag.
+* Save the asset
+* Click on the *Generate Time Series* button and wait for the data to be generated.
+* The page will reload on success.
+* click on Time Data to look at the generate time data.  You can edit time data here as well.
+* Done
+
+
+### properly formatted excel sheet
+
+A time file excel sheet consists of a header row and a series of columns.  One column for each year.
+This is an example sheet for a town
+
+|year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
+
+This is an example sheet for a locale - region, or basin - projects don't have time varying data.
+
+|year | population | urban | rural|
+| -- | -- | -- | -- |
+|1952 | 228 | 125 | 87|
+
+You must include the header row and it needs the appropriate names.
+Names should be lower case.
+
 
 ### needed column headers by type
 
