@@ -30,7 +30,8 @@ What types of assets can have time series data:
 |1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | 
 
 ### Format for all types
-
+| Name | Type | Description |
+| --- | --- | --- |
 | year | integer | the year of the data |
 | population | integer | the population of the locale |
 | men | integer | the population of men in the locale |
