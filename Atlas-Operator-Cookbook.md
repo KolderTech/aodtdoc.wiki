@@ -183,3 +183,18 @@ So maps in the Pacific Northwest dissapear if you choose a different region.
 
 Maps and Aerials are affected by the currently selected locale.
 
+### Changing the Zoom speed for the users.
+
+The operators can adjust the zooming speed for the web site.
+This is done by editing the zoomspeed tag in the global settings document.
+
+In the Sheets page on the portal search for type 'settings'.
+Click on the record named 'global'.
+
+This takes you to the settings page used to control configuration details.
+
+Set the zoomspeed tag to the value that you want.
+
+60 is a good value.  1 is the fastest.  760 would be very slow.
+
+Remember to hit save.
