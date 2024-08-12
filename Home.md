@@ -39,9 +39,6 @@ The instructions for Atlas System Operators on how to manage the Atlas Collectio
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
 * [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
 * [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas 
-* [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the operator.
-* [[Atlas Portal Manual]] how to manage the data collection through the Operator Portal
-* [[Atlas Wordpress Manual]] - instructions on how to create content and manage data in the Wordpress site.
 
 ### Additional Operator Manuals 
 * [[Atlas Portal Data Management Cookbook]]
@@ -72,8 +69,12 @@ The instructions to software developers explaining the Atlas System Architecture
 * AWS API explained.
 * Account and password documentation.
 
-### Refine and improve these developer document organizations.
+### Manual pages in alpha stage
 
+
+* [[Atlas Portal Manual]] how to manage the data collection through the Operator Portal
+* [[Atlas Wordpress Manual]] - instructions on how to create content and manage data in the Wordpress site.
+* [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the operator.
 * Vercel system management
 * Heroku system management.
 * Dynamic forced fetch for all fetch calls.
