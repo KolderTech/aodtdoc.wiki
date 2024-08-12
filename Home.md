@@ -5,7 +5,7 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 ## The Atlas frontend consists of the following major components:
 * An Atlas of Drowned Towns Web Site for the general public that gives users access to the Atlas of Drowned Towns Collection.
 * An Atlas of Drowned Towns interactive map that allows users to explore and discover the Atlas of Drowned Towns Collection.
-* An Atlas of Drowned Towns Data management portal that allows Operators to manage the data that makes up the Atlas of Drowned Towns Collection.
+* An Atlas of Drowned Towns Data management portal that allows Atlas Operators to manage the data that makes up the Atlas of Drowned Towns Collection.
 
 ## The Atlas backend consists of the following major components:
 * An AWS database that keeps all Atlas collection meta data.
@@ -23,15 +23,17 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
   * This documentation.
 
 
-## System Users are classified into three different groups:
+## Atlas System Users are classified into three different groups:
 
-* **Users** are typical users who simply want to use the web site and map to explore the Atlas collection.
+* **Users** are general users who simply want to use the web site and map to explore the Atlas collection.
 * **Operators** are trained team members who want to manage the data contained within the Atlas collection.
 * **Developers** are software engineers who want to modify and update the code in the system itself.
 
 ## Documentation is provided specifically for members of each of these groups.
 
 ### Operator Manuals
+
+The instructions for Atlas System Operators on how to manage the Atlas Collection, Frontend and Backend tools.
 
 * [[Where Is What]] - specify the location of all important components.
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
@@ -47,10 +49,15 @@ The Atlas of Drowned Towns System is a set of web sites, servers, services, and 
 * [[Atlas HOWTO document]]
 
 ### User Manuals
+
+The instructions to general users on how to use the Atlas Web Site and Atlas Explorable Map.
+
 * [[Atlas Web Site User Manual]]
 * [[Atlas Map User Manual]]
 
 ### Developer Manuals
+
+The instructions to software developers explaining the Atlas System Architecture, how to add and modify system software, and the API and REST endpoints for accessing data within the system.
 
 * [[BSU Servers]] explained
 * Atlas System Architecture explained
