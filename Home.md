@@ -72,7 +72,7 @@ The instructions to software developers explaining the Atlas System Architecture
 * AWS API explained.
 * Account and password documentation.
 
-### Refine and improved these developer document organizations.
+### Refine and improve these developer document organizations.
 
 * Vercel system management
 * Heroku system management.
