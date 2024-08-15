@@ -1,12 +1,31 @@
-# Atlas Web Site User Documentation 
-
-This document provides simple instructions on how general users navigate and use the Atlas Web Site.
 
 The Atlas of Drowned Towns Web Site is located at https://www.drownedtowns.com
 
-## Web Site basic layout
+Users can use the Web Site to explore the data collection, learn about the project and share their own material with the Atlas Project.
+The following is a list of the actions the users can do on the Web Site
 
-Every web site page is organized into a navigation header across the top, a main body section for the currently active page and a contact footer at the bottom of the page.
+## User Functions
+
+  *  On the Atlas Web site users can learn more about the Atlas Project.
+  *  Users can submit stories and artifacts of their own and sign up for the Atlas Newsletter.
+  *  Users can export the town directory and compare towns as well.
+  *  Users can browse stories prepared by the Atlas Team for sharing.
+  *  Users can access the Map through the Web Site.
+  *  Users can use the Archive page to download artifact information and examine detailed metadata for each available artifact in the collection.
+
+## Basic Web Site Layout
+
+The web site is organized into a navigation bar across the top, the specific content material below and a links and resources page at the bottom of the page.  
+
+The following major pages are accessible via the navigation bar at the top of the page and provide the majority of the functionality of the Atlas Web site.
+
+* Home  
+* About 
+* Map
+* Directory 
+* Archive 
+* Learn More
+* Share Your Story
 
 ## Navigation header
 
@@ -21,19 +40,6 @@ Every web site page is organized into a navigation header across the top, a main
 
 The web site consists of the following pages:
 
-1. Home  
-1. Navigation Header 
-2. About 
-3. Map
-4. Directory 
-6. Archive 
-7. Learn More
-9. Share Your Story
-10. Submit your story
-1. Footer
-11. Contact page
-12. Terms and conditions.
-13. Privacy policy.
 
 ## Home  
 
