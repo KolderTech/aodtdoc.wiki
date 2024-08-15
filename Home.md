@@ -1,16 +1,16 @@
 ## Welcome To The Atlas Of Drowned Towns Documentation wiki!
 
-The *Atlas of Drowned Towns System* is a set of web sites, servers, services, and databases that together provide support for the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about)
+The **Atlas of Drowned Towns System** is a set of web sites, servers, services, and databases that together provide support for the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about)
 led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director at Boise State University.
 
-The Atlas of Drowned Towns Systems provides access to the *Atlas of Drowned Towns Collection*.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about Drowned Towns throughout the United States.
+The Atlas of Drowned Towns Systems provides access to the **Atlas of Drowned Towns Collection**.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about Drowned Towns throughout the United States.
 
 
-## The Atlas provides the following major tools for interacting with and managing the *Atlas of Drowned Towns Collection*
+## The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
 * An [Atlas of Drowned Towns Web Site](https://www.drownedtowns.com) for the general public that gives
  users access to the Atlas of Drowned Towns Collection.
-* An [Atlas of Drowned Towns interactive map](https://map.drownedtowns.com/map2) that allows users to explore and discover the *Atlas of Drowned Towns Collection* using an interactive map.
-* An [Atlas of Drowned Towns Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows *Atlas Operators* to manage the data that makes up the *Atlas of Drowned Towns Collection*.
+* An [Atlas of Drowned Towns interactive map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
+* An [Atlas of Drowned Towns Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
 
 ## Atlas System Users are classified into three different groups:
 
@@ -22,6 +22,11 @@ The Atlas of Drowned Towns Systems provides access to the *Atlas of Drowned Town
 
 
 ## Documentation is provided specifically for members of each of these groups.
+
+* User Manuals are available to explain how Users can use the system.
+* Operator Manuals are available to explain to Operators how to manage the system and the collection.
+* Developer Manuals are available to explain how the system works and allow developers to perform maintenance and add new features to the Atlas System.
+
 
 ### Operator Manuals
 
