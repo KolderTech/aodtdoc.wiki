@@ -7,6 +7,11 @@ led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director 
 
 The Atlas of Drowned Towns System provides access to the **Atlas of Drowned Towns Collection**.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about historical Drowned Towns throughout the United States.
 
+## Atlas of Drowned Towns Collection
+
+The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
+
+Detailed explanations of the Atlas of Drowned Towns Collection can be find in it's documentation pages.
 
 ## Atlas Major Tools
 
@@ -33,6 +38,7 @@ Documentation is provided for members of each of these groups.
 * [[User Manuals]] are available to explain how **Users** can use the system.
 * [[Operator Manuals]] are available to explain to **Operators** how to manage the system and the collection.
 * [[Developer Manuals]] are available to explain how the system works and allow **Developers** to perform maintenance and add new features to the Atlas System.
+* [[Atlas Collection]] is documented and explained with a list of all artifacts, narratives, schemes, and metadata available in the collection.
 * [[Reference Manuals]] a collection of useful reference material.
 
 
