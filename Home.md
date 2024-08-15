@@ -38,8 +38,8 @@ Documentation is provided for members of each of these groups.
 * [[User Manuals]] are available to explain how **Users** can use the system.
 * [[Operator Manuals]] are available to explain to **Operators** how to manage the system and the collection.
 * [[Developer Manuals]] are available to explain how the system works and allow **Developers** to perform maintenance and add new features to the Atlas System.
-* [[Atlas Collection]] is documented and explained with a list of all artifacts, narratives, schemes, and metadata available in the collection.
-* [[Reference Manuals]] a collection of useful reference material.
+* [[Atlas Collection]] is documentation of the collection with a list of all artifacts, narratives, schemes, and metadata available in the collection.
+* [[Reference Manuals]] is a collection of useful reference material.
 
 
 
