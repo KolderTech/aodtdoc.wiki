@@ -22,5 +22,10 @@ The Atlas provides the following user tools for users to explore and contribute 
 Two manuals are provided for users to learn how to access and interact with the **Atlas Collection**
 
 * [[Atlas Web Site User Manual]] explains how to use the Atlas Web Site to access the **Atlas Collection**
-* [[Atlas Map User Manual]] explains how to use the Atlas Map to explore the content of the **Atlas Collection* in a Google Maps like manner.
+* [[Atlas Map User Manual]] explains how to use the Atlas Map to explore the **Atlas Collection**.
+* * On the User Map Users can explore view all Data Collection Artifacts use various filtering tools to select different components of the collection.  Users can filter by Artifact type, keyword, and Region,Basin, Project, or Place.
+* * On the Map users can browse Narratives prepared by the Atlas of Drowned Towns Team.
+* * On the Map users can use a time slider to review time series data for various Regions, Basins, Projects, and Places.
+* * On the Map users can select Artifacts, review data about them and visit the Artifact Archive for more detailed exploration.
+
 
