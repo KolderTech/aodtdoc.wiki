@@ -32,9 +32,9 @@ Atlas System Users are classified into three different groups:
 
 Documentation is provided specifically for members of each of these groups.
 
-* User Manuals are available to explain how Users can use the system.
-* Operator Manuals are available to explain to Operators how to manage the system and the collection.
-* Developer Manuals are available to explain how the system works and allow developers to perform maintenance and add new features to the Atlas System.
+* [[User Manuals]] are available to explain how Users can use the system.
+* [[Operator Manuals]] are available to explain to Operators how to manage the system and the collection.
+* [[Developer Manuals]] are available to explain how the system works and allow developers to perform maintenance and add new features to the Atlas System.
 
 
 ### Operator Manuals
