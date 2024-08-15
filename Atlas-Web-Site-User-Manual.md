@@ -17,6 +17,10 @@ The following is a list of the actions the users can do on the Web Site
 
 The web site is organized into a navigation bar across the top, the specific content material below and a links and resources page at the bottom of the page.  
 
+### Navigation bar
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
+
+
 The following major pages are accessible via the navigation bar at the top of the page and provide the majority of the functionality of the Atlas Web site.
 
 * Home  
@@ -26,10 +30,6 @@ The following major pages are accessible via the navigation bar at the top of th
 * Archive 
 * Learn More
 * Share Your Story
-
-## Navigation header
-
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
 
 ## Contact footer
 
