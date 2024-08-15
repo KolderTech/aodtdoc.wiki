@@ -12,10 +12,10 @@ The Atlas of Drowned Towns Systems provides access to the **Atlas of Drowned Tow
 
 The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
 
-* An [Atlas of Drowned Towns Web Site](https://www.drownedtowns.com) for the general public that gives
+* An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
  users access to the Atlas of Drowned Towns Collection.
-* An [Atlas of Drowned Towns interactive map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
-* An [Atlas of Drowned Towns Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
+* An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
+* An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
 
 ## Atlas Users
 
@@ -26,15 +26,14 @@ Atlas System Users are classified into three different groups:
 * **Developers** are software engineers who want to modify and update the code in the system itself.
 
 
-
-
 ## Available Documentation
 
-Documentation is provided specifically for members of each of these groups.
+Documentation is provided for members of each of these groups.
 
-* [[User Manuals]] are available to explain how Users can use the system.
-* [[Operator Manuals]] are available to explain to Operators how to manage the system and the collection.
-* [[Developer Manuals]] are available to explain how the system works and allow developers to perform maintenance and add new features to the Atlas System.
+* [[User Manuals]] are available to explain how **Users** can use the system.
+* [[Operator Manuals]] are available to explain to **Operators** how to manage the system and the collection.
+* [[Developer Manuals]] are available to explain how the system works and allow **Developers** to perform maintenance and add new features to the Atlas System.
+* [[Reference Manuals]] a collection of useful reference material.
 
 
 
