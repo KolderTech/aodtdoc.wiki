@@ -1,6 +1,26 @@
-### User Manuals
+**Welcome To The Atlas Of Drowned Towns User Documentation**
 
-The instructions to general users on how to use the Atlas Web Site and Atlas Explorable Map.
+The **Atlas of Drowned Towns System** is a set of web sites, servers, services, and databases that together provide support for the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about)
+led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director at Boise State University.
 
-* [[Atlas Web Site User Manual]]
-* [[Atlas Map User Manual]]
+The Atlas of Drowned Towns System provides access to the **Atlas of Drowned Towns Collection**.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about historical Drowned Towns throughout the United States.
+
+## Atlas of Drowned Towns Collection
+
+The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
+
+Detailed explanations of the Atlas of Drowned Towns Collection can be find in it's documentation pages.
+
+## Atlas User Tools
+
+The Atlas provides the following user tools for users to explore and contribute to the **Atlas of Drowned Towns Collection**
+
+* An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
+ users access to the Atlas of Drowned Towns Collection.
+* An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
+
+Two manuals are provided for users to learn how to access and interact with the **Atlas Collection**
+
+* [[Atlas Web User Manual]] explains how to use the Atlas Web Site to access the **Atlas Collection**
+* [[Atlas Map User Manual]] explains how to use the Atlas Map to explore the content of the **Atlas Collection* in a Google Maps like manner.
+
