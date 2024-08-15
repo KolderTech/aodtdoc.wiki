@@ -1,7 +1,7 @@
-### Operator Manuals
 
 The instructions for Atlas System Operators on how to manage the Atlas Collection, Frontend and Backend tools.
 
+* [[Quick Start] - if you just want to get started adding and managing items in the Collection go here.
 * [[Where Is What]] - specify the location of all important components.
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
 * [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
