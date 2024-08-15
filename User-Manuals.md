@@ -21,6 +21,6 @@ The Atlas provides the following user tools for users to explore and contribute 
 
 Two manuals are provided for users to learn how to access and interact with the **Atlas Collection**
 
-* [[Atlas Web User Manual]] explains how to use the Atlas Web Site to access the **Atlas Collection**
+* [[Atlas Web Site User Manual]] explains how to use the Atlas Web Site to access the **Atlas Collection**
 * [[Atlas Map User Manual]] explains how to use the Atlas Map to explore the content of the **Atlas Collection* in a Google Maps like manner.
 
