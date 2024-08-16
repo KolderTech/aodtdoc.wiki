@@ -17,7 +17,12 @@ You use the Atlas Portal to add data into the Atlas Data Collection.  Their are 
 
 ### Add a File
 
+In order to add a file into the collection to be used as an artifact and shown on the Web Site and Map you do the following:
+
+
 ### Add an Asset
+
+In order to create a fresh asset in the collection you do the following:
 
 
 ## Removing data
@@ -25,18 +30,25 @@ You use the Atlas Portal to add data into the Atlas Data Collection.  Their are 
 Removing data from the Atlas Data Collection
 
 * At this time their is no mechanism for truly removing data from the Atlas Collection.  This is a safety precaution.
-* You mark assets as **deleted** by simply changing their document type to **deleted*.
+* You mark assets as **deleted** by simply changing their document type to **deleted**.
 * Changing the document type of an asset does not alter any of it's saved metadata.
 * You can also change an asset's document type to **file** if you don't want it to be available on the Atlas Site or Atlas Map.
 * Assets marked as **file** can be attached to other assets in the Portal.
 * Assets marked as **deleted** can not be attached to other assets in the portal.
 
-If you want to remove an asset from the collection the appropriate thing to do is to simply mark it as **deleted* by changing it's document type through the portal.
+If you want to remove an asset from the collection the appropriate thing to do is to simply mark it as **deleted** by changing it's document type through the portal.
 
 
 ## Modifying data
 
 Modify Data in the Atlas Data Collection
+
+In order to modify data in the Atlas Collection you use the Atlas Portal.  The portal allows you to upload files, rearrange them, and edit the associated tags for any asset within the system.
+
+If you want to rearrange files you use the **File Explorer** page on the portal.
+If you want to modify the metadata associated with an Atlas Collection asset you use the **AssetPage** in the portal.
+
+
 
 ## Reference
 
