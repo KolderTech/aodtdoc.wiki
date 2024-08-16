@@ -11,7 +11,7 @@ The following collection document types are currently supported by the system:
 
 | One    | Two | Three | Four    | Five  | Six 
 | - | - | -|-|-| -
-| Span <td colspan=3>triple</td>  <td colspan=2>double</td></tr>
+| Span <td colspan=3>triple <td colspan=2>double
 
 
 
