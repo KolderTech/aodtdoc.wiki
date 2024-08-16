@@ -72,13 +72,13 @@ The following manuals focus on how to administer the Atlas Data Collection
 
 ## Other Operator Manuals
 
-The instructions for Atlas System Operators on how to manage the Atlas Collection, Frontend and Backend tools.
+Additional Manuals for Operators
 
 * [[Where Is What]] - specify the location of all important components.
-* [[Atlas Operator Cookbook]]
-* [[Atlas HOWTO document]]
 * Atlas Web Site Configuration 
 * Atlas Map Configuration
+* [[Atlas Operator Cookbook]]
+* [[Atlas HOWTO document]]
 * Wordpress Manual
 * Backend Hosting Manuals
   * Necessary Administrative Tasks
