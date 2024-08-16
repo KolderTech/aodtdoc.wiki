@@ -7,9 +7,6 @@ The following is a list of the actions the users can do on the Web Site
 
 
 ![image](https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847 )
-<p align="center">
-<img src="https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847" width="33%">
-</p>
 
 
 ## User Functions
@@ -21,13 +18,8 @@ The following is a list of the actions the users can do on the Web Site
   *  Users can access the Map through the Web Site.
   *  Users can use the Archive page to download artifact information and examine detailed metadata for each available artifact in the collection.
 
-## Basic Web Site Layout
 
-The web site is organized into a navigation bar across the top, the specific content material below and a links and resources page at the bottom of the page.  
-
-### Navigation bar
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
-
+## Web Site pages
 
 The following major pages are accessible via the navigation bar at the top of the page and provide the majority of the functionality of the Atlas Web site.
 
@@ -39,27 +31,30 @@ The following major pages are accessible via the navigation bar at the top of th
 * Learn More - see other places to learn more about Drowned Towns.
 * Share Your Story - see other peoples stories and artifacts or submit your own.
 
+## Basic Web Site Layout
+
+The web site is organized into a navigation bar across the top, the specific content material below and a links and resources page at the bottom of the page.  
+
+### Navigation bar
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
+
+The Navigation bar at the top allows you to move between major pages within the atlas web site.
+The navigation header appears on every Atlas web page and can be used to switch between every web page.
+Clicking on the Atlas Logo in the upper left hand corner will take you to the Home page.
+
 ## Contact footer
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
 
 
-## Web Site pages
 
-The web site consists of the following pages:
-
-
-## Home  
+## Home Page
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/3c6a697a-c95c-4582-8639-c1deb0fdba18)
 
 The home page presents a brief introduction to the Atlas of Drowned Towns project and introductions and links to other pages in the Atlas Web Site.  Come to this page to get started exploring the Atlas system.
 
-## Navigation Header 
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
-
-The navigation header appears on every Atlas web page and can be used to switch between every web page.  Clicking on the Atlas in the upper left hand corner will take you to the Home page.
 
 ## About 
 
