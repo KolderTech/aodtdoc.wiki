@@ -42,6 +42,7 @@ In order to create a fresh asset in the collection you do the following:
 * Attach any needed files to the Asset using the Attached Files Panel.
 * Save the asset.
 
+For a detailed explanation of adding each document type to the collection go to the [[Atlas Portal Data Management Cookbook]]
 
 ## Removing data
 
