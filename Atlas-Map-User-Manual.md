@@ -55,6 +55,24 @@ Show artifacts filtered by keyword search and show Map and Aerial image overlays
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 ## Map
 
@@ -71,6 +89,33 @@ The information panel shows time varying demographic data on the top associated 
 Below that is the list of curated narratives available created by the Atlas team.
 Under that is the thumbnail of media archives available for viewing within the given location.
 
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
 
 ## Time Slider
 
