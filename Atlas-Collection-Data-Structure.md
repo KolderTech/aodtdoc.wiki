@@ -11,11 +11,11 @@ The following document types are currently supported by the system:
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | ----- | -------| -------- | --------| ---- |
-| Geography |
-| Locale |locale| -------- | --------| an internal asset object that specifies the details for a Locale that any other asset can be 
+| Geography | Assets that are used to arrange and organize artifacts |
+| Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | 
 | dams |dams| -------- | --------| an asset record for a tracked dam in the system.
 | Towns |towns| -------- | --------| an asset record for a tracked town in the system.
-| Archives | |
+| Artifacts | digital assets uploaded into the Atlas Collection|
 | Photo |photo| -------- | --------| an asset associated with a file in the system.
 | News |news| -------- | --------| an asset record for tracking newspaper articles to make available on the Atlas web site.
 | Threedart |threedart| -------- | --------| an asset record for tracking a 3D object for display on the Atlas web site.
