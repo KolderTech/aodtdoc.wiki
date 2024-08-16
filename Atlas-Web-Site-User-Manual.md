@@ -46,7 +46,7 @@ Clicking on the Atlas Logo in the upper left hand corner will take you to the Ho
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
 
-
+At the bottom of the web site is the Contact Footer that provides links to Contact the team, access terms of use and visit the team's social media pages.
 
 ## Home Page
 
@@ -65,6 +65,9 @@ The About page describes the project, presents the projects core values and intr
 
 ## Map
 
+![image](https://github.com/user-attachments/assets/136e331b-edb3-4b1b-af04-323af71fe0c7)
+
+
 For an explanation of the Map page please visit the Map User Manual: https://github.com/KolderTech/aodtdoc/wiki/Atlas-Map-User-Manual
 
 ## Directory 
@@ -77,13 +80,13 @@ The Directory page lets you browse and examine information about individual town
 ## Archive 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d8b5dc6f-200c-49ca-95d1-a883c1e654e6)
 
-The Archive page lets you directly search, access, and download details for every document that makes up the Atlas of Drowned Towns collection.
+The Archive page lets you directly search, access, and download details for every artifact that makes up the Atlas of Drowned Towns collection.
 
 ## Learn More
+
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/37d945b1-d094-47c6-ab56-1e9a8b89ce13)
 
 The Learn More page provides a set of web links and bibliographic references to articles, reports, and web sites with related material to the Atlas of Drowned Towns Collection.
-
 
 
 ## Share Your Story
@@ -94,36 +97,4 @@ Everyone is invited to share stories, anecdotes, and material related to drowned
 Click on the Get Started button to go to the form to upload your artifacts and stories.
 
 You can also see other community submitted artifacts and stories on this page as well.
-
-
-### Submit your story
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/91c77e74-a06c-4318-a083-b5f17e9e8994)
-
-On the Submit your story page is a form you can use to submit information related to drowned towns.
-You have the option of attaching files for uploading and for submitting anonymously.
-
-
-## Footer
-
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
-
-Use the Footer to access the Contact link, read the projects terms and conditions, or privacy policies.
-You can also visit the projects Facebook and Instagram pages as well.
-
-### Contact page
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d7e95223-488f-4f21-ba7c-222df0fe20bd)
-
-If you want to send a message directly to the Atlas team please feel free to use the Contact page.
-
-
-### Terms and conditions.
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/23c7e63b-31d7-4e81-9786-f2cf9138af96)
-
-This page provides a link to the Boise State University terms and conditions documentation.
-
-### Privacy policy.
-
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/2cf87a3c-a402-4a55-9d53-9e6a7e3a4e4c)
-
-This page provides a link to the Boise State University privacy policy document.
 
