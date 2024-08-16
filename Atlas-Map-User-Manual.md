@@ -1,16 +1,3 @@
-## Location Dropdown
-
-![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
-
-<img align="right" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" >
-
-The location drop downs allow you to select a specific location and filter the map by that location.
-The image here is of the Place dropdown that shows all the available towns in the collection.
-Click on a town to filter by that town.  The current active Location shows above the dropdown button.
-To restore the global view simply select the same town again.
-At the top of the drop down is a searchable text box you can use to filter the list of items.
-
-All location drop downs work in the same manner.
 
 
 The Atlas Map page lets users explore the Atlas Data Collection by browsing and searching artifacts in an exploring geographic map.
@@ -53,18 +40,43 @@ The Region, Basin, Project, and Place buttons bring up drop down menus that you 
 
 ## Search Panel
 
-![image](https://github.com/user-attachments/assets/2b4a5c94-919f-4c61-a6c1-e6a259eab668)
+<img align="left" src="https://github.com/user-attachments/assets/2b4a5c94-919f-4c61-a6c1-e6a259eab668">
+
+With the search panel you can select what artifact types to display.
+Show the geographic boundaries of regions, basin's and places.
+Show artifacts filtered by keyword search and show Map and Aerial image overlays.
+
 
 ## Map
 
 ![image](https://github.com/user-attachments/assets/6ae15383-11c8-43e4-a190-513dfe12019f)
 
+The map is a standard pan and zoom type online map showing artifacts to interact with. click on an artifact to bring up more details about it in a popup panel.
+
+
 ## Information Panel
 
-![image](https://github.com/user-attachments/assets/5ca4f6fd-cf7a-4768-b10f-106289b2033e)
+<img align="right" src="https://github.com/user-attachments/assets/5ca4f6fd-cf7a-4768-b10f-106289b2033e" >
+
+The information panel shows time varying demographic data on the top associated with the currently selected location.
+Below that is the list of curated narratives available created by the Atlas team.
+Under that is the thumbnail of media archives available for viewing within the given location.
+
 
 ## Time Slider
 
 ![image](https://github.com/user-attachments/assets/955e23fb-9ab0-49a3-a299-3dfaf36bf039)
 
+The time slider allows you to adjust the artifacts displayed on the map and included in the information panel by clicking and dragging the slider to the year you are interested in.  Artifacts whose associated year comes after the selected slider year are not displayed.
 
+## Location Dropdown
+
+<img align="right" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" >
+
+The location drop downs allow you to select a specific location and filter the map by that location.
+The image here is of the Place dropdown that shows all the available towns in the collection.
+Click on a town to filter by that town.  The current active Location shows above the dropdown button.
+To restore the global view simply select the same town again.
+At the top of the drop down is a searchable text box you can use to filter the list of items.
+
+All location drop downs work in the same manner.
