@@ -56,7 +56,7 @@ The Region, Basin, Project, and Place buttons bring up drop down menus that you 
 
 ![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
 
-<img style="float: right" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" />
+<img style="float: right;" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" />
 
 The location drop downs allow you to select a specific location and filter the map by that location.
 The image here is of the Place dropdown that shows all the available towns in the collection.
