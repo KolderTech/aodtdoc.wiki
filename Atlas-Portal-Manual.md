@@ -18,10 +18,11 @@ The Atlas Portal has three pages for managing data:
 * Explorer - a file browser for uploading, organizing, and previewing files.
 
 ## Sheet
-![Spreadsheet Interface](https://drive.google.com/uc?id=14gp310-Ipa_0GDAhBjFy51kwTpcrEPm6)
+![image](https://github.com/user-attachments/assets/a46152f5-60b4-4fcb-86b3-5c3fedfa5d03)
+
 
 ## Asset Page
-![Asset Page Interface](https://drive.google.com/uc?id=1z929D1aFBy4z625rerClVbn9cGMgHx-s)
+![image](https://github.com/user-attachments/assets/4a4da2c7-a3e2-4177-a949-2bd0772ccb54)
 
 ## Explorer
-![Explorer Interface](https://drive.google.com/uc?id=1wn9hXu-V3FKsUj76f8dvfm9wEg9iu-5c)
+![image](https://github.com/user-attachments/assets/ac8f22f6-686d-4bb9-be1b-6a538a926c49)
