@@ -1,3 +1,18 @@
+## Location Dropdown
+
+![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
+
+<img align="right" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" />
+
+The location drop downs allow you to select a specific location and filter the map by that location.
+The image here is of the Place dropdown that shows all the available towns in the collection.
+Click on a town to filter by that town.  The current active Location shows above the dropdown button.
+To restore the global view simply select the same town again.
+At the top of the drop down is a searchable text box you can use to filter the list of items.
+
+All location drop downs work in the same manner.
+
+
 The Atlas Map page lets users explore the Atlas Data Collection by browsing and searching artifacts in an exploring geographic map.
 
 The map page is made up of the following exploration components:
@@ -52,17 +67,4 @@ The Region, Basin, Project, and Place buttons bring up drop down menus that you 
 
 ![image](https://github.com/user-attachments/assets/955e23fb-9ab0-49a3-a299-3dfaf36bf039)
 
-## Location Dropdown
-
-![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
-
-<img style="float: right;" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e" />
-
-The location drop downs allow you to select a specific location and filter the map by that location.
-The image here is of the Place dropdown that shows all the available towns in the collection.
-Click on a town to filter by that town.  The current active Location shows above the dropdown button.
-To restore the global view simply select the same town again.
-At the top of the drop down is a searchable text box you can use to filter the list of items.
-
-All location drop downs work in the same manner.
 
