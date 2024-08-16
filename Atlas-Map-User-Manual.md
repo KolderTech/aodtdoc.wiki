@@ -57,10 +57,9 @@ The Region, Basin, Project, and Place buttons bring up drop down menus that you 
 ![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
 
 <p align="left">
-<img src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e">
+<img style="float: left" src="https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e">
 </p>
 
-<p align="right">
 The location drop downs allow you to select a specific location and filter the map by that location.
 The image here is of the Place dropdown that shows all the available towns in the collection.
 Click on a town to filter by that town.  The current active Location shows above the dropdown button.
@@ -68,5 +67,4 @@ To restore the global view simply select the same town again.
 At the top of the drop down is a searchable text box you can use to filter the list of items.
 
 All location drop downs work in the same manner.
-</p>
 
