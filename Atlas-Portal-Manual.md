@@ -1,8 +1,8 @@
 Atlas Of Drowned Towns Portal User Manual
 
-The Atlas of Drowned Towns Data Portal (Portal) is used to add, edit, and arrange the data that appears on the Atlas Web Site.  Operators can use it to upload files, create assets, add metadata tags to assets, control how data appears on the web site, generate new data to be displayed on the web site.
+The Atlas Portal is used to add, edit, and arrange the data that appears on the Atlas Web Site.  Operators can use it to upload files, create assets, add metadata tags to assets, control how data appears on the web site, and generate new data to be displayed on the web site.
 
-## How to access the Portal:
+## How to Access:
 
 Operators access the portal via the following URL address:
 http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
