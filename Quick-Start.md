@@ -5,6 +5,9 @@ It simply provides a quick shortcut to adding and managing data in the Atlas Dat
 
 For full Operator Documentation go to [[Operator Manuals]]
 
+Operators use the [Atlas Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
+Please refer to the [[Atlas Portal Manual]] for more instruction.
+
 ## Adding Data
 Adding Data to the Atlas Data Collection
 
