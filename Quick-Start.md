@@ -11,9 +11,28 @@ Please refer to the [[Atlas Portal Manual]] for more instruction.
 ## Adding Data
 Adding Data to the Atlas Data Collection
 
+You use the Atlas Portal to add data into the Atlas Data Collection.  Their are two ways to add data into the Atlas Data Collection:
+* You can upload a new file into the system and create a new artifact from the uploaded file.  This is the normal way to add a photo, oral interview, birdseye image, newspaper clipping or any basic document you would like to add into the Atlas Collection.
+* You can create a new **Asset* in the Atlas Collection directly within the Atlas Portal.  This is the normal way to add more complex data collections.  You do this to add a new Dam, Town, or Locale into the Atlas Collection.
+
+### Add a File
+
+### Add an Asset
+
+
 ## Removing data
 
 Removing data from the Atlas Data Collection
+
+* At this time their is no mechanism for truly removing data from the Atlas Collection.  This is a safety precaution.
+* You mark assets as **deleted** by simply changing their document type to **deleted*.
+* Changing the document type of an asset does not alter any of it's saved metadata.
+* You can also change an asset's document type to **file** if you don't want it to be available on the Atlas Site or Atlas Map.
+* Assets marked as **file** can be attached to other assets in the Portal.
+* Assets marked as **deleted** can not be attached to other assets in the portal.
+
+If you want to remove an asset from the collection the appropriate thing to do is to simply mark it as **deleted* by changing it's document type through the portal.
+
 
 ## Modifying data
 
