@@ -30,7 +30,7 @@ The Atlas System
 
 The Atlas of Drowned Towns System is divided into two major components.  A set of **Frontend** tools that Users and Operators interact with and a collection of **Backend** tools and services that Operators and Developers interact with. 
 
-###Frontend Tools
+### Frontend Tools
 
 The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
 
@@ -40,7 +40,7 @@ The Atlas provides the following major tools for interacting with and managing t
 * An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
 
 
-###Backend Components
+### Backend Components
 
 The Atlas System backend runs on the following components:
 
