@@ -5,13 +5,20 @@ It simply provides a quick shortcut to adding and managing data in the Atlas Dat
 
 For full Operator Documentation go to [[Operator Manuals]]
 
-## Adding Data to the Atlas Data Collection
+## Adding Data
+Adding Data to the Atlas Data Collection
 
-## Removing data from the Atlas Data Collection
+## Removing data
 
-## Modifying data in the Atlas Data Collection
+Removing data from the Atlas Data Collection
 
-## Relevant Atlas Data Collection Manuals
+## Modifying data
+
+Modify Data in the Atlas Data Collection
+
+## Reference
+
+Atlas Data Collection Reference Documents
 
 To understand the structure of the Atlas Data Collection you should know it's organizational schema and the file types that are supported by the system.  You can look this information up in these manuals
 
