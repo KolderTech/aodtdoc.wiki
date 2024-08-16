@@ -27,3 +27,5 @@ The Atlas Collection holds two different types of data:
 ### The following document types are not directly visible on the Atlas Web Site:
 
 missing, file, locale, and deleted.
+
+For each document type define the tags, and also the attached configuration components for each record.
