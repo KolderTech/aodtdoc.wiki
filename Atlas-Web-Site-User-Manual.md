@@ -8,10 +8,13 @@ The following is a list of the actions the users can do on the Web Site
 
   *  On the Atlas Web site users can learn more about the Atlas Project.
   *  Users can submit stories and artifacts of their own and sign up for the Atlas Newsletter.
-  *  Users can export the town directory and compare towns as well.
+  *  Users can explore the town directory and compare towns as well.
   *  Users can browse stories prepared by the Atlas Team for sharing.
   *  Users can access the Map through the Web Site.
   *  Users can use the Archive page to download artifact information and examine detailed metadata for each available artifact in the collection.
+
+![image](https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847 | width=320)
+
 
 ## Basic Web Site Layout
 
