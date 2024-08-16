@@ -12,39 +12,39 @@ The following collection document types are currently supported by the system:
 
 ### Geography
 
-| Document Type | Internal Name | Site Visible | Map visible| Description |
+| Document Type | Internal Name | Archive Visible | Map visible| Description |
 | - | - | - | - | - |
-| Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | excess |
-| dams |dams| -------- | --------| an asset record for a tracked dam in the system.
-| Towns |towns| -------- | --------| an asset record for a tracked town in the system.
+| Locale |locale| no | yes | used to define Regions, Basins, Projects, and Places. | excess |
+| Dams |dams| no | yes| an asset record for a tracked dam in the system.
+| Towns |towns| no | yes | an asset record for a tracked town in the system.
 
 ### Artifacts 
 
-| Document Type | Internal Name | Site Visible | Map visible| Description |
+| Document Type | Internal Name | Archive Visible | Map visible| Description |
 | - | - | - | - | - |
-| Photo |photo| -------- | --------| an asset associated with a file in the system.
-| News |news| -------- | --------| an asset record for tracking newspaper articles to make available on the Atlas web site.
-| Threedart |threedart| -------- | --------| an asset record for tracking a 3D object for display on the Atlas web site.
-| Oral |oral| -------- | --------| an asset for tracking details of a historical oral statement.
-| Official |official| -------- | --------| an asset record for tracking details related to official records.
-| Personal |personal| -------- | --------| an asset record for tracking details about a personal object provided by someone.
-| Birdseye |birdseye| -------- | --------| birdseye images available for viewing on the web site.
-| Aerial | aerial| -------- | --------|areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
-| Maps | maps| -------- | --------|historical georeferenced maps that are visible on the Atlas Web Site.
+| Photo |photo| yes | yes | an asset associated with a file in the system.
+| News |news| yes | yes | an asset record for tracking newspaper articles to make available on the Atlas web site.
+| Threedart |threedart| yes | yes | an asset record for tracking a 3D object for display on the Atlas web site.
+| Oral |oral| yes | yes | an asset for tracking details of a historical oral statement.
+| Official |official| yes | yes | an asset record for tracking details related to official records.
+| Personal |personal| yes | yes | an asset record for tracking details about a personal object provided by someone.
+| Birdseye |birdseye| yes | yes | birdseye images available for viewing on the web site.
+| Aerial | aerial| yes | yes |aerial photographs that are georeferenced and visible as overlays on the Atlas Web Site.
+| Maps | maps| yes | yes |historical georeferenced maps that are visible on the Atlas Web Site.
 
 ### Stories and Articles 
 
-| Document Type | Internal Name | Site Visible | Map visible| Description |
+| Document Type | Internal Name | Archive Visible | Map visible| Description |
 | - | - | - | - | - |
-| Narrative |narrative| -------- | --------| an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
-| Community |community| -------- | --------| an asset associated with a story provided by the community.
+| Narrative |narrative| no | yes | an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
+| Community |community| no | yes | an asset associated with a story provided by the community.
 
 ### Internal
-| Document Type | Internal Name | Site Visible | Map visible| Description |
+| Document Type | Internal Name | Archive Visible | Map visible| Description |
 | - | - | - | - | - |
-| File |file| -------- | --------| an asset simply associated with an uploaded file in the Atlas system.
-| Deleted |deleted| -------- | --------|  an asset marked for removal from the system.  
-| Missing |missing| -------- | --------| an asset with no designated document type.
+| File |file| no | no | an asset simply associated with an uploaded file in the Atlas system.
+| Deleted |deleted| no | no |  an asset marked for removal from the system.  
+| Missing |missing| no | no | an asset with no designated document type.
 
 ### The following document types are not directly visible on the Atlas Web Site:
 
