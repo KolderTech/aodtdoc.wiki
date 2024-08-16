@@ -30,10 +30,26 @@ You use the Atlas Portal to add data into the Atlas Data Collection.  Their are 
 
 In order to add a file into the collection to be used as an artifact and shown on the Web Site and Map you do the following:
 
+* Go to the File Explore page on the portal.
+* Navigate to the folder you want to upload the file into.
+* Use the Choose file buttons to select the files you want to upload.
+* Click Upload All to begin the upload process.
+* After the upload is complete you will see the link for the uploaded Record.
+* Click on that link to go to the Asset Page.
+* Set the document type for the uploaded file
+* Edit the tags to the values that you want for the file.
+* Save the asset.
 
 ### Add an Asset
 
 In order to create a fresh asset in the collection you do the following:
+
+* Got to the Asset Page in the Portal.
+* Click the Add Button and wait. This will create a new asset record.
+* Set the record to the document type that you want.  Typical locale, dams, or towns.
+* Adjust the tag values to the values you want.
+* Attach any needed files to the Asset using the Attached Files Panel.
+* Save the asset.
 
 
 ## Removing data
