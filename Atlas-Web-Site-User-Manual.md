@@ -4,6 +4,14 @@ The Atlas of Drowned Towns Web Site is located at https://www.drownedtowns.com
 Users can use the Web Site to explore the data collection, learn about the project and share their own material with the Atlas Project.
 The following is a list of the actions the users can do on the Web Site
 
+
+
+![image](https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847 )
+<p align="center">
+<img src="https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847" width="33%">
+</p>
+
+
 ## User Functions
 
   *  On the Atlas Web site users can learn more about the Atlas Project.
@@ -12,11 +20,6 @@ The following is a list of the actions the users can do on the Web Site
   *  Users can browse stories prepared by the Atlas Team for sharing.
   *  Users can access the Map through the Web Site.
   *  Users can use the Archive page to download artifact information and examine detailed metadata for each available artifact in the collection.
-
-![image](https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847 )
-<p align="center">
-<img src="https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847" width="33%">
-</p>
 
 ## Basic Web Site Layout
 
@@ -28,13 +31,13 @@ The web site is organized into a navigation bar across the top, the specific con
 
 The following major pages are accessible via the navigation bar at the top of the page and provide the majority of the functionality of the Atlas Web site.
 
-* Home  
-* About 
-* Map
-* Directory 
-* Archive 
-* Learn More
-* Share Your Story
+* Home - read about the project and sign up for the Newsletter. 
+* About - learn about the team building and deploying the Atlas Collection.
+* Map - browse the Atlas Collection through an interactive online map.
+* Directory - examine and compare towns.
+* Archive - look at the details and download Atlas Collection Artifacts.
+* Learn More - see other places to learn more about Drowned Towns.
+* Share Your Story - see other peoples stories and artifacts or submit your own.
 
 ## Contact footer
 
