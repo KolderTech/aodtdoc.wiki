@@ -10,7 +10,7 @@ The Collection organizes Assets into specific document types.
 The following collection document types are currently supported by the system:
 
 | One    | Two | Three | Four    | Five  | Six |
-| - | - | -|-|-| - |
+| === | - | -|-|-| - |
 | Span | triple ^ double |||||
 
 
