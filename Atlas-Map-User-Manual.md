@@ -21,3 +21,7 @@ The map page is made up of the following exploration components:
 ![image](https://github.com/user-attachments/assets/5ca4f6fd-cf7a-4768-b10f-106289b2033e)
 
 ![image](https://github.com/user-attachments/assets/955e23fb-9ab0-49a3-a299-3dfaf36bf039)
+
+![image](https://github.com/user-attachments/assets/7b5c0e28-f2b0-4bac-8537-683eadef1e0e)
+
+
