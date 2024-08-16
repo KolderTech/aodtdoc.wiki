@@ -10,14 +10,16 @@ The Collection organizes Assets into specific document types.
 The following collection document types are currently supported by the system:
 
 
-| - | - | - | - | - |
-| Geography | 
+### Geography
+
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | - | - | - | - | - |
 | Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | excess |
 | dams |dams| -------- | --------| an asset record for a tracked dam in the system.
 | Towns |towns| -------- | --------| an asset record for a tracked town in the system.
-| Artifacts | |
+
+### Artifacts 
+
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | - | - | - | - | - |
 | Photo |photo| -------- | --------| an asset associated with a file in the system.
@@ -29,12 +31,15 @@ The following collection document types are currently supported by the system:
 | Birdseye |birdseye| -------- | --------| birdseye images available for viewing on the web site.
 | Aerial | aerial| -------- | --------|areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
 | Maps | maps| -------- | --------|historical georeferenced maps that are visible on the Atlas Web Site.
-|Stories and Articles |
+
+### Stories and Articles 
+
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | - | - | - | - | - |
 | Narrative |narrative| -------- | --------| an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
 | Community |community| -------- | --------| an asset associated with a story provided by the community.
-| Internal | |
+
+### Internal
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | - | - | - | - | - |
 | File |file| -------- | --------| an asset simply associated with an uploaded file in the Atlas system.
