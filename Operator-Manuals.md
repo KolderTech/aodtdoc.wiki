@@ -63,8 +63,8 @@ The Atlas System backend runs on the following components:
 
 The following manuals focus on how to administer the Atlas Data Collection
 
-* [[Atlas Portal Data Management Cookbook]]
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
+* [[Atlas Portal Data Management Cookbook]]
 * [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
 * [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas 
 
