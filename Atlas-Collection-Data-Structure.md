@@ -13,7 +13,9 @@ The following collection document types are currently supported by the system:
 | - | - | -|-|-| -
 | Span <td colspan=3>triple <td colspan=2>double
 
-
+| Header ||
+|--------------|
+| 0 | 1 |
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | --- | --- | --- | --- | --- |
