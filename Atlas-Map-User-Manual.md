@@ -46,7 +46,7 @@ With the search panel you can select what artifact types to display.
 Show the geographic boundaries of regions, basin's and places.
 Show artifacts filtered by keyword search and show Map and Aerial image overlays.
 
-<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+<br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
 
 ## Map
 
