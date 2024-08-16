@@ -10,12 +10,9 @@ The Collection organizes Assets into specific document types.
 The following collection document types are currently supported by the system:
 
 | One    | Two | Three | Four    | Five  | Six |
-| - | - | -|-|-| -
-| Span <td colspan=3>triple <td colspan=2>double
+| - | - | -|-|-| - |
+| Span <td colspan=3>triple <td colspan=2>double |
 
-| Header ||
-|--------------| --- |
-| 0 | 1 |
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | --- | --- | --- | --- | --- |
