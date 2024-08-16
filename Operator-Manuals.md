@@ -59,7 +59,7 @@ The Atlas System backend runs on the following components:
   * This documentation.
 
 
-## Data Collection Manuals
+## Atlas Data Collection Manuals
 
 The following manuals focus on how to administer the Atlas Data Collection
 
@@ -74,5 +74,19 @@ The instructions for Atlas System Operators on how to manage the Atlas Collectio
 * [[Where Is What]] - specify the location of all important components.
 * [[Atlas Operator Cookbook]]
 * [[Atlas HOWTO document]]
+* Wordpress Manual
+* Backend Hosting Manuals
+  * Vercel.com - hosts the Atlas Web Site.
+  * Heroku.com - hosts the Atlas Online Map.
+  * Mec402.boisestate.edu - web server that hosts the Atlas Collection files.
+  * AWS Lambdas - Amazon web services for accessing Atlas collection metadata.
+  * AWS MySQL - Amazon Web Services sql database that holds all Atlas Collection Metadata.
+  * AWS API Gateway - REST based API for retrieving metadata for display on map or web site.
+  * AWS S3 Portal Bucket - holds the Atlas Portal Angular system.
+  * Github - holds the source code for all Atlas components and this documentation.
+    * Map source code.
+    * Web site source code.
+    * Portal source code.
+    * This documentation.
 
 
