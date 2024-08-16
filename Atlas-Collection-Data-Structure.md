@@ -11,7 +11,7 @@ The following collection document types are currently supported by the system:
 
 | One    | Two | Three | Four    | Five  | Six |
 | - | - | -|-|-| - |
-| Span | triple ^ double |
+| Span | triple ^ double |||||
 
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
