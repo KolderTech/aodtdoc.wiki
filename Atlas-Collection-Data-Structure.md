@@ -13,7 +13,7 @@ The following collection document types are currently supported by the system:
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | - | - | - | - | - |
 | Geography <td colspan=4>Assets that are used to arrange and organize artifacts</td>
-| Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | 
+| Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | excess |
 | dams |dams| -------- | --------| an asset record for a tracked dam in the system.
 | Towns |towns| -------- | --------| an asset record for a tracked town in the system.
 | Artifacts | digital assets uploaded into the Atlas Collection|
