@@ -64,6 +64,7 @@ The Atlas System backend runs on the following components:
 The following manuals focus on how to administer the Atlas Data Collection
 
 * [[Atlas Portal Manual]] - An explanation of the organization of the Atlas Portal and how to use it.
+* [[Atlas Collection Data Structure]] - how is the collection organized in the system.
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
 * [[Atlas Portal Data Management Cookbook]] specific instructions for working with every document type.
 * [[Data Collection Schema]] - the defined organizational schema for all data records in the Atlas Collection.
