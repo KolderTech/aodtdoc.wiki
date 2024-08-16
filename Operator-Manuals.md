@@ -15,14 +15,6 @@ The Atlas of Drowned Towns collection consists of a operator curated collection 
 
 Detailed explanations of the Atlas of Drowned Towns Collection can be find in it's documentation pages.
 
-## Atlas Major Tools
-
-The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
-
-* An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
- users access to the Atlas of Drowned Towns Collection.
-* An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
-* An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
 
 ## Atlas Users
 
@@ -36,7 +28,35 @@ Atlas System Users are classified into three different groups:
 Atlas Operators are responsible for managing the Atlas Data Collection and Managing the various active Atlas System Components.
 The Atlas System 
 
+The Atlas of Drowned Towns System is divided into two major components.  A set of **Frontend** tools that Users and Operators interact with and a collection of **Backend** tools and services that Operators and Developers interact with. 
+
+###Frontend Tools
+
+The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
+
+* An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
+ users access to the Atlas of Drowned Towns Collection.
+* An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
+* An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
+
+
+###Backend Components
+
+The Atlas System backend runs on the following components:
+
+* Wordpress.com - used for posting stories and various narratives to show on the Atlas Site and Atlas map.
+* Vercel.com - hosts the Atlas Web Site.
+* Heroku.com - hosts the Atlas Online Map.
+* Mec402.boisestate.edu - web server that hosts the Atlas Collection files.
+* AWS Lambdas - Amazon web services for accessing Atlas collection metadata.
+* AWS MySQL - Amazon Web Services sql database that holds all Atlas Collection Metadata.
+* AWS API Gateway - REST based API for retrieving metadata for display on map or web site.
+* AWS S3 Portal Bucket - holds the Atlas Portal Angular system.
+* Github - holds the source code for all Atlas components and this documentation.
+
 ## Data Collection Manuals
+
+The following manuals focus on how to administer the Atlas Data Collection
 
 * [[Atlas Portal Data Management Cookbook]]
 * [[Atlas HowTo Add Data]] - how to create and manage data in the Atlas Collection.
