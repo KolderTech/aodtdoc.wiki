@@ -2,15 +2,18 @@ The Atlas Map page lets users explore the Atlas Data Collection by browsing and 
 
 The map page is made up of the following exploration components:
 
-* Navbar
-* Search Panel
-* Map
-* Information Panel
-* Time slider
+* Navbar - The navigation panel at the top always you to filter the archives in the map by Region, Basin, Project or Place/Town.
+* Search Panel - the Search Panel allows you to control the types of artifacts display, do keyword search, show overlay maps, and display location boundaries.
+* Map - the central map element allows you to pan and zoom across the globe and select and display individual collection artifacts.
+* Information Panel - The information panel on the right allows you to view demographic time based data about the locale that you are viewing in the map.  It updates dynamically based on the time slider and the items visible in the portal.
+* Time slider - by moving the time slider you can reveal what artifacts were present in what year.
+
+
+![image](https://github.com/KolderTech/aodtdoc/assets/10590011/a66fb168-75bd-410c-86bc-3b7ed27246ad)
+
 
 ![image](https://github.com/KolderTech/aodtdoc/assets/10590011/dedc80fb-a6f9-41f3-bf84-4cbc2795cbeb)
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/a66fb168-75bd-410c-86bc-3b7ed27246ad)
 
 ![image](https://github.com/user-attachments/assets/13188c32-163d-4798-905e-9441d513ef4e)
 
