@@ -13,6 +13,8 @@ The following collection document types are currently supported by the system:
 | - | - | -|-|-| -
 | Span <td colspan=3>triple</td>  <td colspan=2>double</td></tr>
 
+
+
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | --- | --- | --- | --- | --- |
 | Geography <td colspan=3>Assets that are used to arrange and organize artifacts
