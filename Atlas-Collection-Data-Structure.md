@@ -11,23 +11,27 @@ The following document types are currently supported by the system:
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | ----- | -------| -------- | --------| ---- |
-| Missing |-------| -------- | --------| an asset with no designated document type.
-| File |-------| -------- | --------| an asset simply associated with an uploaded file in the Atlas system.
-| dams |-------| -------- | --------| an asset record for a tracked dam in the system.
-| Towns |-------| -------- | --------| an asset record for a tracked town in the system.
-| Photo |-------| -------- | --------| an asset associated with a file in the system.
-| News |-------| -------- | --------| an asset record for tracking newspaper articles to make available on the Atlas web site.
-| Threedart |-------| -------- | --------| an asset record for tracking a 3D object for display on the Atlas web site.
-| Oral |-------| -------- | --------| an asset for tracking details of a historical oral statement.
-| Official |-------| -------- | --------| an asset record for tracking details related to official records.
-| Personal |-------| -------- | --------| an asset record for tracking details about a personal object provided by someone.
-| Locale |-------| -------- | --------| an internal asset object that specifies the details for a Locale that any other asset can be associated with.
-| Birdseye |-------| -------- | --------| birdseye images available for viewing on the web site.
-| Aerial | -------| -------- | --------|areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
-| Maps | -------| -------- | --------|historical georeferenced maps that are visible on the Atlas Web Site.
-| Narrative |-------| -------- | --------| an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
-| Community |-------| -------- | --------| an asset associated with a story provided by the community.
-| Deleted |-------| -------- | --------|  an asset marked for removal from the system.  
+| Geography |
+| Locale |locale| -------- | --------| an internal asset object that specifies the details for a Locale that any other asset can be 
+| dams |dams| -------- | --------| an asset record for a tracked dam in the system.
+| Towns |towns| -------- | --------| an asset record for a tracked town in the system.
+| Archives | |
+| Photo |photo| -------- | --------| an asset associated with a file in the system.
+| News |news| -------- | --------| an asset record for tracking newspaper articles to make available on the Atlas web site.
+| Threedart |threedart| -------- | --------| an asset record for tracking a 3D object for display on the Atlas web site.
+| Oral |oral| -------- | --------| an asset for tracking details of a historical oral statement.
+| Official |official| -------- | --------| an asset record for tracking details related to official records.
+| Personal |personal| -------- | --------| an asset record for tracking details about a personal object provided by someone.
+associated with.
+| Birdseye |birdseye| -------- | --------| birdseye images available for viewing on the web site.
+| Aerial | aerial| -------- | --------|areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
+| Maps | maps| -------- | --------|historical georeferenced maps that are visible on the Atlas Web Site.
+| Narrative |narrative| -------- | --------| an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
+| Community |community| -------- | --------| an asset associated with a story provided by the community.
+| Missing |missing| -------- | --------| an asset with no designated document type.
+| Internal | |
+| File |file| -------- | --------| an asset simply associated with an uploaded file in the Atlas system.
+| Deleted |deleted| -------- | --------|  an asset marked for removal from the system.  
 
 ### The following document types are not directly visible on the Atlas Web Site:
 
