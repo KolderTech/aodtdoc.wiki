@@ -22,16 +22,16 @@ The following document types are currently supported by the system:
 | Oral |oral| -------- | --------| an asset for tracking details of a historical oral statement.
 | Official |official| -------- | --------| an asset record for tracking details related to official records.
 | Personal |personal| -------- | --------| an asset record for tracking details about a personal object provided by someone.
-associated with.
 | Birdseye |birdseye| -------- | --------| birdseye images available for viewing on the web site.
 | Aerial | aerial| -------- | --------|areal photographs that are georeferenced and visible as overlays on the Atlas Web Site.
 | Maps | maps| -------- | --------|historical georeferenced maps that are visible on the Atlas Web Site.
+|Stories and Articles |
 | Narrative |narrative| -------- | --------| an asset associated with a written historical narrative provided by a Historian affiliated with the Atlas of Drowned Towns project.
 | Community |community| -------- | --------| an asset associated with a story provided by the community.
-| Missing |missing| -------- | --------| an asset with no designated document type.
 | Internal | |
 | File |file| -------- | --------| an asset simply associated with an uploaded file in the Atlas system.
 | Deleted |deleted| -------- | --------|  an asset marked for removal from the system.  
+| Missing |missing| -------- | --------| an asset with no designated document type.
 
 ### The following document types are not directly visible on the Atlas Web Site:
 
