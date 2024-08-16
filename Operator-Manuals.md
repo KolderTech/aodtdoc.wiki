@@ -74,8 +74,12 @@ The instructions for Atlas System Operators on how to manage the Atlas Collectio
 * [[Where Is What]] - specify the location of all important components.
 * [[Atlas Operator Cookbook]]
 * [[Atlas HOWTO document]]
+* Atlas Web Site Configuration 
+* Atlas Map Configuration
 * Wordpress Manual
 * Backend Hosting Manuals
+  * Necessary Administrative Tasks
+  * Accounts needed for system maintenance.
   * Vercel.com - hosts the Atlas Web Site.
   * Heroku.com - hosts the Atlas Online Map.
   * Mec402.boisestate.edu - web server that hosts the Atlas Collection files.
