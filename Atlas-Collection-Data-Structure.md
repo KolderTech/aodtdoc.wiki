@@ -6,12 +6,12 @@ The Atlas Collection holds two different types of data:
 
 ## Document Types
 
-The Portal organizes Assets into specific document types.
-The following document types are currently supported by the system:
+The Collection organizes Assets into specific document types.
+The following collection document types are currently supported by the system:
 
 | Document Type | Internal Name | Site Visible | Map visible| Description |
 | ----- | -------| -------- | --------| ---- |
-| Geography | Assets that are used to arrange and organize artifacts |
+| Geography | <td colspan=4>Assets that are used to arrange and organize artifacts |
 | Locale |locale| -------- | --------| used to define Regions, Basins, Projects, and Places. | 
 | dams |dams| -------- | --------| an asset record for a tracked dam in the system.
 | Towns |towns| -------- | --------| an asset record for a tracked town in the system.
