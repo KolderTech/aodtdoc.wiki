@@ -4,3 +4,16 @@ It does not explain the organization or operation of the system.
 It simply provides a quick shortcut to adding and managing data in the Atlas Data Collection.
 
 For full Operator Documentation go to [[Operator Manuals]]
+
+## Adding Data to the Atlas Data Collection
+
+## Removing data from the Atlas Data Collection
+
+## Modifying data in the Atlas Data Collection
+
+## Relevant Atlas Data Collection Manuals
+
+To understand the structure of the Atlas Data Collection you should know it's organizational schema and the file types that are supported by the system.  You can look this information up in these manuals
+
+* [[Supported File Types]] - the list of File Types that can be viewed directly on the Atlas Web Site.
+* [[Data Collection Schema]] - the defined organizational scheme for all data records in the Atlas 
