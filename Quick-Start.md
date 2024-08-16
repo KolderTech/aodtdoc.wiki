@@ -8,6 +8,17 @@ For full Operator Documentation go to [[Operator Manuals]]
 Operators use the [Atlas Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
 Please refer to the [[Atlas Portal Manual]] for more instruction.
 
+## Finding Data
+
+To modify data in the Atlas Collection you of course have to be able to find it.  The Atlas Portal provides a few different methods of finding assets in the Atlas Collection.
+
+* You can use the File Explorer to locate files in the Portal.  You can move the files in the File Explorer or follow their link to the AssetPage for editing the files metadata.
+* You can use the Sheet Page to look at lists of records and use the search boxes at the top to search for your item.
+* You can use the AssetPage Select Asset dropdown to search for an individual asset by name.
+* The sheet page search bar will be added to the Assetpage.
+
+Typically you would use the Sheet page to search for a record to edit it's meta data and you would use the File Explorer to find an asset you want to move.
+
 ## Adding Data
 Adding Data to the Atlas Data Collection
 
