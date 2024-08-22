@@ -28,6 +28,7 @@ When bringing on a new Operator training them on these tasks will prepare them t
 * submit a new story
 * Submit a story with an artifact
 * Submit a contact message
+* Change text on page: home, about, directory, archive, learn more, share your story
 
 
 ## Atlas Map Actions
