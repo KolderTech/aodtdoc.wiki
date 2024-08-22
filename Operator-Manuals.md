@@ -75,6 +75,7 @@ The following manuals focus on how to administer the Atlas Data Collection
 Additional Manuals for Operators
 
 * [[Where Is What]] - specify the location of all important components.
+* [[Operator Training]] - actions that a new Operator should know how to do.
 * Atlas Web Site Configuration 
 * Atlas Map Configuration
 * [[Atlas Operator Cookbook]]
