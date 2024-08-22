@@ -1,13 +1,13 @@
 ## Atlas of Drowned Towns Documentation
 
-**Welcome To The Atlas Of Drowned Towns Documentation wiki!**
+** Documentation
 
 The **Atlas of Drowned Towns System** is a set of web sites, servers, services, and databases that together provide support for the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about)
 led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director at Boise State University.
 
 The Atlas of Drowned Towns System provides access to the **Atlas of Drowned Towns Collection**.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about historical Drowned Towns throughout the United States.
 
-## Atlas of Drowned Towns Collection
+## Collection
 
 The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
 
