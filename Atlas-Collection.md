@@ -4,11 +4,11 @@ The Atlas of Drowned Towns collection consists of a operator curated collection 
 
 The Atlas Collection holds files, and information about:
 
-# Dams - dams built that drowned towns.
-# Towns - historical towns drowned by the creation  of Dams
-# Artifacts - files of specific information relevant to the history of these places such as photographs, news stories, personal testimony, oral interviews and other historical items.
-# Narratives - explanatory articles written by historians presenting analysis and narrative regarding the historical area.
-# Stories - stories submitted by the general community
+* Dams - dams built that drowned towns.
+* Towns - historical towns drowned by the creation  of Dams
+* Artifacts - files of specific information relevant to the history of these places such as photographs, news stories, personal testimony, oral interviews and other historical items.
+* Narratives - explanatory articles written by historians presenting analysis and narrative regarding the historical area.
+* Stories - stories submitted by the general community
 
 All of this material is managed by Atlas Curators and Operators who manage and maintain the collection.
 
