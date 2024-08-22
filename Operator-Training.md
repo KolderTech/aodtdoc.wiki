@@ -21,6 +21,8 @@ When bringing on a new Operator training them on these tasks will prepare them t
   * Zoom speed
   * Max zoom level
   * Time slider years
+* Editing a Documentation page.
+* Adding a new Documentation page.
 
 ## Atlas Web Site Actions
 
