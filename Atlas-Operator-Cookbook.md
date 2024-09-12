@@ -198,3 +198,12 @@ Set the zoomspeed tag to the value that you want.
 60 is a good value.  1 is the fastest.  760 would be very slow.
 
 Remember to hit save.
+
+### Caption Editing
+
+Any artifact can have a caption
+Captions of less than 160 characters are shown below an image.
+Captions longer than 160 characters will be shown to the right of an image.
+It is recommended that captions not be longer than 125 words in length.
+
+
