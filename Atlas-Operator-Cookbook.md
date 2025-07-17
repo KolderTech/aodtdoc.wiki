@@ -202,8 +202,9 @@ Remember to hit save.
 ### Caption Editing
 
 Any artifact can have a caption
-Captions of less than 160 characters are shown below an image.
-Captions longer than 160 characters will be shown to the right of an image.
+If the caption is less than 320 characters it will be shown beneath an image.
+If it is more than 320 characters it will be shown to the right of an image.
+320 characters is approximately 53 to 64 words.
 It is recommended that captions not be longer than 125 words in length.
 
 
