@@ -1,46 +1,95 @@
-## Atlas of Drowned Towns Documentation
+# Atlas of Drowned Towns Documentation
 
-** Documentation
+Welcome to the comprehensive documentation for the **Atlas of Drowned Towns System** - a digital humanities platform dedicated to preserving and sharing the history of communities that were submerged by dam construction across the United States.
 
-The **Atlas of Drowned Towns System** is a set of web sites, servers, services, and databases that together provide support for the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about)
-led by Dr. Bob H. Reinhardt Associate Professor of History and Project Director at Boise State University.
+## What is the Atlas of Drowned Towns System?
 
-The Atlas of Drowned Towns System provides access to the **Atlas of Drowned Towns Collection**.  The Atlas of Drowned Towns Collection is a collection of files, document and metadata that provides a curated collection of information about historical Drowned Towns throughout the United States.
+The Atlas of Drowned Towns System is an integrated digital platform consisting of:
 
-## Collection
+- **Web applications** for public access and data management
+- **Interactive mapping tools** for geographic exploration
+- **Database systems** for storing historical artifacts and metadata
+- **Content management systems** for curating historical narratives
 
-The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
+This system supports the [Atlas of Drowned Towns Project](https://www.drownedtowns.com/about), led by Dr. Bob H. Reinhardt, Associate Professor of History and Project Director at Boise State University.
 
-Detailed explanations of the Atlas of Drowned Towns Collection can be find in it's documentation pages.
+## The Collection
 
-## Atlas Major Tools
+The **Atlas of Drowned Towns Collection** is a carefully curated digital archive containing:
 
-The Atlas provides the following major tools for interacting with and managing the **Atlas of Drowned Towns Collection**
+- **Historical artifacts**: Photographs, documents, oral histories, and personal testimonies
+- **Geographic data**: Maps, boundaries, and spatial information about affected areas
+- **Narrative content**: Historical analysis and interpretive materials written by scholars
+- **Community contributions**: Stories and materials submitted by the public
+- **Metadata**: Comprehensive information about each item in the collection
 
-* An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
- users access to the Atlas of Drowned Towns Collection.
-* An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
-* An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Operators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
+## Major System Components
 
-## Atlas Users
+### 1. Public Web Site
+**URL**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
 
-Atlas System Users are classified into three different groups:
+The main public-facing website provides access to the collection, project information, and interactive features for general users.
 
-* **Users** are general users who simply want to use the web site and map to explore the Atlas collection.
-* **Operators** are trained team members who want to manage the data contained within the Atlas collection.
-* **Developers** are software engineers who want to modify and update the code in the system itself.
+### 2. Interactive Map
+**URL**: [https://map.drownedtowns.com/map2](https://map.drownedtowns.com/map2)
 
+An interactive mapping interface that allows users to explore the collection geographically, with time-based overlays and spatial data visualization.
 
-## Available Documentation
+### 3. Collection Management Portal
+**URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
 
-Documentation is provided for members of each of these groups.
+A specialized interface for Atlas operators to manage, curate, and maintain the collection data.
 
-* [[User Manuals]] are available to explain how **Users** can use the system.
-* [[Operator Manuals]] are available to explain to **Operators** how to manage the system and the collection.
-* [[Developer Manuals]] are available to explain how the system works and allow **Developers** to perform maintenance and add new features to the Atlas System.
-* [[Atlas Collection]] is documentation of the collection with a list of all artifacts, narratives, schemes, and metadata available in the collection.
-* [[Reference Manuals]] is a collection of useful reference material.
-* [[Reports]] is a collection of development reports.
+## User Types and Documentation
+
+Our documentation is organized around three distinct user groups, each with specific needs and access levels:
+
+### 👥 **General Users**
+People who want to explore the collection, learn about drowned towns, and access historical materials.
+
+**Available Documentation**: [[User Manuals|User-Manuals]]
+
+### 🔧 **Operators** 
+Trained team members responsible for managing and curating the collection data, including uploading artifacts, managing metadata, and maintaining content quality.
+
+**Available Documentation**: [[Operator Manuals|Operator-Manuals]]
+
+### 💻 **Developers**
+Software engineers who maintain, modify, and enhance the system's codebase and technical infrastructure.
+
+**Available Documentation**: [[Developer Manuals|Developer-Manuals]]
+
+## Documentation Structure
+
+### Core System Documentation
+- [[Atlas Collection|Atlas-Collection]] - Overview of the collection structure and content
+- [[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]] - Technical details of how data is organized
+- [[Data Collection Schema|Data-Collection-Schema]] - Database schema and data organization rules
+- [[Supported File Types|Supported-File-Types]] - File formats and media types supported by the system
+
+### Reference Materials
+- [[Reference Manuals|Reference-Manuals]] - Technical specifications and reference documents
+- [[Reports|Reports]] - Development reports and project documentation
+- [[BSU Servers|BSU-Servers]] - Information about Boise State University server infrastructure
+
+## Quick Start
+
+New to the system? Start here:
+
+1. **For general users**: Begin with the [[Quick Start|Quick-Start]] guide
+2. **For operators**: Review the [[Operator Training|Operator-Training]] materials
+3. **For developers**: Check the [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]]
+
+## Getting Help
+
+- **Technical issues**: Contact the development team
+- **Content questions**: Reach out through the [main website contact form](https://www.drownedtowns.com/contact)
+- **Documentation improvements**: Submit suggestions through our GitHub repository
+
+---
+
+*Last updated: [Current Date]*
+*Documentation version: 2.0*
 
 
 

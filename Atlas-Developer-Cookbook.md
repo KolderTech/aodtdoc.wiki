@@ -1,91 +1,183 @@
-## Time Series basics
+# Atlas Developer Cookbook
 
-What types of assets can have time series data:
+A comprehensive guide for developers working on the Atlas of Drowned Towns System. This cookbook provides practical instructions, code examples, and best practices for maintaining and enhancing the system.
 
-* locale
-* locale - region
-* locale - basin
-* locale - project - has no time varying data.
-* towns
+## Table of Contents
 
-## How to work with time varying data.
+1. [Time Series Data Management](#time-series-data-management)
+2. [React Development Guidelines](#react-development-guidelines)
+3. [System Architecture Notes](#system-architecture-notes)
 
-To add time varying data to a locale or a town you do these steps:
+## Time Series Data Management
 
-* create an excel spreadsheet with the needed data for a locale or a town
-* upload the spreadsheet into the Atlas - a good location is the timefiles directory.
-* Go to the locale or town you want to create time varying data for on the **Asset Page**
-* Use the **Attach** panel to attach the uploaded file to the **localedata** tag.
-* Save the asset
-* Click on the **Generate Time Series** button and wait for the data to be generated.
-* The page will reload on success.
-* click on Time Data to look at the generate time data.  You can edit time data here as well.
-* Done
+### Overview
 
+Time series data allows the Atlas system to track changes over time for various geographic entities. This feature is essential for understanding the historical evolution of towns, regions, and basins.
 
-### properly formatted excel sheet
+### Supported Asset Types
 
-A time file excel sheet consists of a header row and a series of columns.  One column for each year.
-This is an example sheet for a town
+The following asset types can have time series data:
 
-|year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
+- **Locale** - Geographic regions
+- **Locale - Region** - Sub-regional areas
+- **Locale - Basin** - River basin areas
+- **Towns** - Individual communities
 
-This is an example sheet for a locale - region, or basin - projects don't have time varying data.
+> **Note**: Project assets do not support time series data as they represent point-in-time information.
 
-|year | population | urban | rural|
-| -- | -- | -- | -- |
-|1952 | 228 | 125 | 87|
+### Adding Time Series Data
 
-You must include the header row and it needs the appropriate names.
-Names should be lower case.
+#### Step-by-Step Process
 
+1. **Prepare Data**
+   - Create an Excel spreadsheet with the required data
+   - Ensure proper column headers and data formatting
+   - Save in a supported format (.xlsx, .csv)
 
-### needed column headers by type
+2. **Upload to System**
+   - Upload the spreadsheet to the Atlas system
+   - Recommended location: `timefiles` directory
+   - Note the file location for later reference
 
-##### region
+3. **Attach to Asset**
+   - Navigate to the target asset page (locale or town)
+   - Use the **Attach** panel to link the uploaded file
+   - Set the tag to `localedata`
+   - Save the asset
 
-|year | population | urban | rural|
-| -- | -- | -- | -- |
-|1952 | 228 | 125 | 87|
+4. **Generate Time Series**
+   - Click the **Generate Time Series** button
+   - Wait for processing to complete
+   - Page will reload automatically on success
 
-##### basin
+5. **Review and Edit**
+   - Click on **Time Data** to view generated data
+   - Edit values as needed
+   - Verify data accuracy
 
-|year | population | urban | rural|
-| -- | -- | -- | -- |
-|1952 | 228 | 125 | 65 |
+#### Excel Spreadsheet Format
 
+##### Required Structure
 
-##### place
+All time series spreadsheets must include:
+- **Header row**: Column names (must be lowercase)
+- **Data rows**: One row per year
+- **Year column**: Integer values representing years
+- **Data columns**: Varying by asset type
 
-|year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|1952 | 228 | 88 | 99 | 28 | 10 | 110 | 25000.00 | 100.0 | lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
+##### Example: Town Data
 
-### Format for all types
-| Name | Type | Description |
-| --- | --- | --- |
-| year | integer | the year of the data |
-| population | integer | the population of the locale |
-| men | integer | the population of men in the locale |
-| women | integer | the population of women in the locale |
-| children | integer | the number of children in the locale | 
-| owners | integer | the number who own homes |
-| tenants | integer | the number who rent |
-| homevalue | float | the average property value in USD|
-| rent | float | the average rental price in USD | 
-| vocation | string | a comma separated list of the top five vocations |
-| birthplace | string | a comma separated list of the top five birthplaces | 
+| year | population | men | women | children | owners | tenants | homevalue | rent | vocation | birthplace |
+|------|------------|-----|-------|----------|--------|---------|-----------|------|----------|------------|
+| 1952 | 228        | 88  | 99    | 28       | 10     | 110     | 25000.00  | 100.0| lumberjack, storekeeper, housewife, farmer, clerk | OR, WA, CA, ID, TX |
 
+##### Example: Region/Basin Data
 
+| year | population | urban | rural |
+|------|------------|-------|-------|
+| 1952 | 228        | 125   | 87    |
 
-## Notes
+### Data Schema by Asset Type
 
-In react on all pages that pull from wordpress be certain to make everything dynamic and nothing static.
+#### Region Assets
+**Required columns**: `year`, `population`, `urban`, `rural`
 
-Add these variables to anything that uses fetch:
+#### Basin Assets  
+**Required columns**: `year`, `population`, `urban`, `rural`
 
-`export const dynamic = 'force-dynamic';
+#### Town Assets
+**Required columns**: `year`, `population`, `men`, `women`, `children`, `owners`, `tenants`, `homevalue`, `rent`, `vocation`, `birthplace`
+
+### Column Specifications
+
+| Column Name | Data Type | Description | Example |
+|-------------|-----------|-------------|---------|
+| year | integer | The year of the data | 1952 |
+| population | integer | Total population count | 228 |
+| men | integer | Male population count | 88 |
+| women | integer | Female population count | 99 |
+| children | integer | Number of children | 28 |
+| owners | integer | Number of homeowners | 10 |
+| tenants | integer | Number of renters | 110 |
+| homevalue | float | Average property value in USD | 25000.00 |
+| rent | float | Average rental price in USD | 100.0 |
+| vocation | string | Top five occupations (comma-separated) | lumberjack, storekeeper, housewife, farmer, clerk |
+| birthplace | string | Top five birthplaces (comma-separated) | OR, WA, CA, ID, TX |
+
+### Best Practices
+
+- **Data Quality**: Verify all numeric values are reasonable
+- **Consistency**: Use consistent formatting across all spreadsheets
+- **Documentation**: Include notes about data sources and methodology
+- **Validation**: Test with small datasets before processing large files
+
+## React Development Guidelines
+
+### Dynamic Content Requirements
+
+When working with React components that pull data from WordPress, ensure all content is dynamic and nothing is static.
+
+#### Required Variables
+
+Add these variables to any component that uses fetch operations:
+
+```javascript
+export const dynamic = 'force-dynamic';
 export const fetchCache = 'only-no-store';
-`
+```
+
+#### Implementation Example
+
+```javascript
+// Example component with dynamic content
+export const dynamic = 'force-dynamic';
+export const fetchCache = 'only-no-store';
+
+export default function DynamicComponent() {
+  // Component implementation
+}
+```
+
+### Performance Considerations
+
+- **Caching**: Use appropriate caching strategies for different data types
+- **Loading States**: Implement proper loading indicators
+- **Error Handling**: Provide user-friendly error messages
+- **Optimization**: Minimize unnecessary re-renders
+
+## System Architecture Notes
+
+### Key Components
+
+- **Frontend**: React-based web applications
+- **Backend**: WordPress CMS for content management
+- **Database**: Structured data storage with metadata
+- **File Storage**: S3-based file management system
+- **Mapping**: Interactive geographic visualization tools
+
+### Development Environment
+
+- **Version Control**: Git with GitHub
+- **Deployment**: Vercel for web applications, Heroku for map services
+- **Infrastructure**: AWS services (S3, Lambda, API Gateway)
+- **Content Management**: WordPress.com integration
+
+### Testing Guidelines
+
+- **Unit Tests**: Test individual components and functions
+- **Integration Tests**: Verify component interactions
+- **User Testing**: Validate user experience and accessibility
+- **Performance Testing**: Ensure acceptable load times
+
+---
+
+## Getting Help
+
+- **Documentation**: Check related documentation pages
+- **Code Reviews**: Submit pull requests for review
+- **Team Communication**: Reach out to the development team
+- **Issue Tracking**: Use GitHub issues for bug reports and feature requests
+
+---
+
+*This cookbook is a living document. Please contribute improvements and updates as you discover better practices.*

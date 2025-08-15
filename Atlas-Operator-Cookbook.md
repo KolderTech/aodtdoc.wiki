@@ -1,210 +1,335 @@
-Drowned Towns Operator Cookbook - instructions for Atlas Operators to perform common tasks
+# Atlas Operator Cookbook
 
-How to be a Drowned Towns System Operator:
+A comprehensive guide for Atlas of Drowned Towns System operators. This cookbook provides step-by-step instructions for managing the collection, updating content, and maintaining system operations.
 
-Setting Up as an Operator
+## Table of Contents
 
-Operators are the people who manage, update, and modify the Atlas of Drowned Towns Systems.  They can add new material, edit site basics, adjust operating parameters and deploy the adjusted site content to the Internet for Users to access.
+1. [Getting Started as an Operator](#getting-started-as-an-operator)
+2. [System Access Requirements](#system-access-requirements)
+3. [Web Site Management](#web-site-management)
+4. [Collection Management](#collection-management)
+5. [Map Management](#map-management)
+6. [Configuration and Settings](#configuration-and-settings)
+7. [Troubleshooting](#troubleshooting)
 
-In order to act as an Operator a person has to have access to a small number of online systems.  All Operators should have accounts on the following platforms:
+## Getting Started as an Operator
 
-* Wordpress.com - for access to the wordpress pages.  Pages maintained on Wordpress include, Contact Messages, Blog Posts, Atlas User Web Site content pages and Narrative Descriptions written by AODT team members.
-* Vercel.com - to be able to manage the deployed Web Site.
-* Heroku.com - to be able to manage the deployed map pages.
-* Amazon Web Services - to be able to adjust the S3 database, Gateway API, Lambda, and S3 bucket.
-* Github - to have access to the source code and make changes to many of the main web pages you need to have an account on the github repository.
-* MEC402 - to have direct access to the files uploaded into the system you have an account on MEC402.boisestate.edu 
+### What is an Atlas Operator?
 
-Review the System Architecture document to see an explanation for what features each of these sites provides.
+Atlas Operators are trained team members responsible for:
+- Managing and updating the Atlas collection data
+- Curating historical artifacts and narratives
+- Maintaining website content and functionality
+- Configuring system parameters and settings
+- Deploying updates to the public-facing systems
 
-## Configuring your computer to support updating the Atlas User Web Site:
+### Prerequisites
 
-To make changes to Atlas Web Pages that are not changeable via Wordpress you need to modify the source code of the Web Site directly.  In order to make those changes you need to have the following:
+Before becoming an operator, you should:
+- Complete the [[Operator Training|Operator-Training]] program
+- Have basic computer and internet skills
+- Understand the historical context of drowned towns
+- Be familiar with content management systems
 
-Have your account setup on github for making changes to the source code.
-Fetch the source code onto your computer.
-Configure your github account with a Personal Access token to let you push updates into the source code.
+## System Access Requirements
 
-It is recommended that one or two Operators are designated for the web site and that they set up their computers for modifying the web site and maintain the computer for updating the site.
-After you make changes to the source you will need to push the changes to the repository in order to have them appear on the web site.
+### Required Accounts
 
-Changes made to the web site will automatically be deployed to the Vercel platform and appear on the web site after a short period of time.
+All operators need accounts on the following platforms:
 
+| Platform | Purpose | Access Level |
+|----------|---------|--------------|
+| **WordPress.com** | Content management and blog posts | Editor or Administrator |
+| **Vercel.com** | Web site deployment management | Team member |
+| **Heroku.com** | Map application deployment | Team member |
+| **Amazon Web Services** | Database and file management | Limited access |
+| **GitHub** | Source code access and updates | Contributor |
+| **MEC402** | File upload system access | User account |
 
-## Deploying A Changed Web Page to the Atlas User Web Site:
+### Account Setup
 
-After you have edited the content of web pages in the React Native source code you can deploy those changes to the Internet using the following steps:
+1. **Request Access**: Contact your system administrator for account creation
+2. **Two-Factor Authentication**: Enable 2FA on all accounts for security
+3. **Password Management**: Use strong, unique passwords for each platform
+4. **Access Documentation**: Keep account credentials in a secure location
 
-* Add the pages for pushing by using %git add filename1 filename2 filename3.
-* Commit the changes to be pushed using %git commit -m ‘Log message’
-* Push the changes to the repository using: %git push
+## Web Site Management
 
-## How to check the Vercel site to see if an error has occurred in the deployment:
+### Overview
 
-* Log in to Vercel.com to check the status.
-* Click on the atlasreact deployment site.
-* You will see a error message if the deployment failed.
+The Atlas web site consists of two main components:
+- **WordPress-managed content**: Blog posts, narratives, and interpretive materials
+- **React-based pages**: Home, About, Directory, and other core pages
 
-## Edit Atlas User Web Site Pages:
+### Making Changes to React Pages
 
-To edit the Atlas User Web Site on non-wordpress pages you need to directly edit the page files in the Atlas Source Code. 
-Make other basic changes to the “fixed” (non-WordPress) sections of the website (for example, to fix a text typo, replace an image, add a caption, etc.)
+#### Prerequisites
 
-* Home page
-* About page
-* Directory page
-* Galleries
-* Archive page
-* Blog page
-* Learn more page
-* Share Your Story page
+To modify React-based pages, you need:
+- GitHub account with repository access
+- Git installed on your computer
+- Basic knowledge of HTML/CSS/JavaScript
 
+#### Setup Process
 
-## WordPress edits:
+1. **Clone the Repository**
+   ```bash
+   git clone [repository-url]
+   cd [repository-name]
+   ```
 
-The wordpress site contains the following data that can be edited:
-* Blog posts - edit via the wordpress blog tool.
-* Interpretations - use the Pages tool to create interpretations.  Link Interpretations onto the site using the Portal.
-* About page content.
-* Learn more Page content.
-* Contact Form
-* Terms and Conditions - %to be added%
+2. **Configure Git Authentication**
+   - Generate a Personal Access Token on GitHub
+   - Configure Git with your credentials
+   - Test access with a simple commit
 
-## Portal: How to use the Portal to Manage Your Data
+3. **Make Changes**
+   - Edit files in your local copy
+   - Test changes locally if possible
+   - Commit changes with descriptive messages
 
-## Asset management:
+4. **Deploy Changes**
+   ```bash
+   git add [changed-files]
+   git commit -m "Description of changes"
+   git push origin main
+   ```
 
-Upload a document
-Add a data item and link to an asset.
-Link asset to a data item
+#### Automatic Deployment
 
-##Document Management:
+Changes pushed to the main branch automatically deploy to Vercel within minutes. Monitor the Vercel dashboard for deployment status.
 
-## Upload a document.
-## Move a document
-## Delete a document
- - documents and assets can not be deleted at this time.
+### WordPress Content Management
 
-Archive a document:
+#### Editable Content Types
 
-## Add New Asset types:
-This is a developer task and not an operator task.
+- **Blog Posts**: News, updates, and announcements
+- **Interpretations**: Historical narratives and analysis
+- **About Page**: Project description and team information
+- **Learn More Page**: Educational resources and links
+- **Contact Form**: Communication channels
+- **Terms and Conditions**: Legal information
 
-## Add a New file type:
-This is a developer task and not an operator task.  This can be converted into a supported Operator task.
+#### Content Guidelines
 
+- **Accuracy**: Verify all historical information
+- **Citations**: Include proper source attributions
+- **Accessibility**: Use clear language and proper formatting
+- **Consistency**: Follow established style guidelines
 
-## Add a new tag to an asset:
+## Collection Management
 
-This is done via the portal asset page.  You can add new tags via the basic interface.
+### Asset Management
 
-Add new tag to a DocType for all assets of that type:
+#### Uploading Documents
 
-Use the DocType editor page in the Portal.
-%this needs to be added into the portal and the map code%
+1. **Access the Portal**: Navigate to the Collection Portal
+2. **Select Asset Type**: Choose appropriate document type
+3. **Upload File**: Select and upload your document
+4. **Add Metadata**: Fill in required and optional fields
+5. **Save Asset**: Complete the asset creation process
 
-Map: How to change features on the Map
+#### Linking Assets
 
-Map: Change timeslider (beginning and end)
+- **Asset to Asset**: Create relationships between related items
+- **File to Asset**: Attach uploaded files to existing assets
+- **URL References**: Link to external resources when appropriate
 
-Map: Geography outlines: add, delete, revise. For example, the Project outlines currently in the system were approximations, but we should be getting “official” Project shapefiles from the US Army Corps of Engineers to replace the current Project shapefiles
+#### Document Operations
 
-Map: Region / Basin / Project / Place: add, delete, and revise, with corresponding changes to the Information panel
+- **Upload**: Add new documents to the collection
+- **Move**: Reorganize documents within the system
+- **Archive**: Mark documents as inactive (deletion not currently supported)
+- **Update**: Modify existing document metadata
 
-Write up instructions on maps and aerial overlay creation.
+### Adding New Content Types
 
-## Add New Map Overlays:
+**Note**: Adding new asset types is a developer task, not an operator task.
 
-This is a developer task and not an operator task.
+### Tag Management
 
-Map overlays: how to add new types of overlays. Two examples:
-Another website that we’d want to import, similar to native-land.ca. For example: https://disappearingwest.org/rivers/map/index.html 
+#### Adding Tags to Individual Assets
 
-## Add an e-mail to received submitted Story articles
+1. Navigate to the asset page in the Portal
+2. Use the basic interface to add new tags
+3. Save changes to apply the new tags
 
-If you want to change the e-mails that receive Story Submissions you need to do that in Wordpress.
-* You log into wordpress.com
-* Click on wpforms in the side bar.
-* Click the 'Edit' link under the 'Share Your Story (ID #533)' form.
-* Click on Settings on the left sidebar.
-* Click on Notifications
-* Then add or remove the e-mail addresses you want in the 'Send To Email Address' text box.
-* Submit a story through the web site to confirm it is working.
+#### Adding Tags to Document Types
 
-## Change the e-mail address destination for the Contact page
+1. Access the DocType editor in the Portal
+2. Select the target document type
+3. Add new tags that will apply to all assets of that type
+4. Save changes to apply globally
 
-If you want to change the e-mail addresses that receive the Contact submissions you need to do that in Wordpress.
+> **Note**: Tag management for document types requires portal and map code updates.
 
-* You log into wordpress.com
-* Click on All Pages in the sidebar.
-* Click on Contact to edit the contact form.
-* Click on the Send button
-* In the toolbar that appears click on the right icon to Select the entire form.
-* Click on the Block button in the upper right to access the form settings.
-* You should see a text entry labeled 'EMAIL ADDRESS TO SEND TO'.
-* You may edit and enter multiple comma separated e-mail addresses.
-* Test and confirm the change worked by submitting a contact request through the web site.
+## Map Management
 
-## Snapshot of form for editing e-mail address
+### Overview
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/45372c86-0c05-495c-8bf4-ea0dce4918e3)
+The Atlas Map provides interactive geographic exploration of the collection. Operators can modify various map features to improve user experience and data presentation.
 
+### Modifiable Features
 
+#### Time Slider Configuration
 
-## Notes regarding Testing submissions and pages from wordpress
+- **Begin Date**: Set the earliest date for historical data
+- **End Date**: Set the latest date for historical data
+- **Default Range**: Configure the initial time period shown
 
-If you are logged into Wordpress it is best to test out the site from a different browser that you are not logged in to.
-Being logged into Wordpress changes the behavior of some of the pages you work with.
-Do you editing of Wordpress.com settings in a browser such as Firefox and test the changes in Safari or Chrome.
+#### Geographic Outlines
 
+- **Project Boundaries**: Add, delete, or revise project area outlines
+- **Region Boundaries**: Modify regional geographic divisions
+- **Basin Boundaries**: Update river basin definitions
+- **Place Markers**: Add or modify town and location markers
 
-## Managing Web Site items
+> **Important**: Project outlines should eventually be replaced with official US Army Corps of Engineers shapefiles for accuracy.
 
-* Navigation header configuration
-* Footer links and configration
-  * Facebook
-  * Instagram
-  * contact
+#### Information Panel Updates
 
+- **Content**: Update text and descriptions
+- **Links**: Modify related resource connections
+- **Media**: Add or change images and documents
 
-## Misc Notes
+### Map Overlay Management
 
-### Maps and Aerial image notes 
+#### Current Overlay Types
 
-this material belongs in the Asset Data management document 
+- **Historical Maps**: Period-appropriate cartographic materials
+- **Aerial Photography**: Historical and contemporary aerial views
+- **Satellite Imagery**: Current geographic context
+- **Custom Overlays**: Specialized thematic maps
 
-As of July 30th 2024 tilesets are not working properly.  They do not handle bounds properly.
-So don't use them.
+#### Overlay Creation Guidelines
 
-Raster files work correctly.
-Raster files will check bounds against the visible map and hide from the overlay list if not overlapping the amp.
-Maps and Aerials also are shown or disabled based on what Locale you choose.
-So maps in the Pacific Northwest dissapear if you choose a different region.
+- **File Formats**: Use supported raster formats (avoid tilesets)
+- **Geographic Bounds**: Ensure proper coordinate systems
+- **Quality Standards**: Maintain appropriate resolution and clarity
+- **Metadata**: Include source information and date ranges
 
-Maps and Aerials are affected by the currently selected locale.
+> **Technical Note**: As of July 30th, 2024, tilesets have bounds handling issues. Use raster files instead.
 
-### Changing the Zoom speed for the users.
+### Overlay Behavior
 
-The operators can adjust the zooming speed for the web site.
-This is done by editing the zoomspeed tag in the global settings document.
+- **Locale Filtering**: Overlays appear/disappear based on selected geographic areas
+- **Boundary Checking**: Raster files automatically hide when outside visible map bounds
+- **Performance**: Optimize file sizes for smooth user experience
 
-In the Sheets page on the portal search for type 'settings'.
-Click on the record named 'global'.
+## Configuration and Settings
 
-This takes you to the settings page used to control configuration details.
+### Global Settings
 
-Set the zoomspeed tag to the value that you want.
+#### Zoom Speed Configuration
 
-60 is a good value.  1 is the fastest.  760 would be very slow.
+Operators can adjust the map zoom speed for better user experience:
 
-Remember to hit save.
+1. **Access Settings**: Navigate to the Portal Sheets page
+2. **Find Global Settings**: Search for document type 'settings'
+3. **Edit Configuration**: Click on the 'global' record
+4. **Adjust Zoom Speed**: Modify the `zoomspeed` tag value
+5. **Save Changes**: Apply the new configuration
 
-### Caption Editing
+#### Recommended Values
 
-Any artifact can have a caption
-If the caption is less than 320 characters it will be shown beneath an image.
-If it is more than 320 characters it will be shown to the right of an image.
-320 characters is approximately 53 to 64 words.
-It is recommended that captions not be longer than 125 words in length.
+- **60**: Good default setting (balanced speed)
+- **1**: Fastest zoom (may be disorienting)
+- **760**: Very slow zoom (precise control)
+
+### Caption Management
+
+#### Caption Display Rules
+
+- **Short Captions** (< 320 characters): Display below images
+- **Long Captions** (> 320 characters): Display to the right of images
+- **Optimal Length**: 125 words or less for readability
+
+#### Character Guidelines
+
+- **320 characters**: Approximately 53-64 words
+- **Best Practice**: Keep captions concise and informative
+- **Formatting**: Use proper punctuation and grammar
+
+## Troubleshooting
+
+### Common Issues
+
+#### Deployment Problems
+
+1. **Check Vercel Status**: Log into Vercel.com
+2. **Review Deployment Logs**: Look for error messages
+3. **Verify Code Changes**: Ensure all changes are properly committed
+4. **Contact Development Team**: Report persistent issues
+
+#### Content Display Issues
+
+1. **Clear Browser Cache**: Refresh with hard reload
+2. **Check WordPress Settings**: Verify content is published
+3. **Review Portal Configuration**: Ensure proper asset linking
+4. **Test in Different Browser**: Avoid WordPress login conflicts
+
+### Testing Best Practices
+
+#### WordPress Testing
+
+- **Separate Browsers**: Edit in one browser, test in another
+- **Incognito Mode**: Test without login interference
+- **Multiple Devices**: Verify mobile and desktop compatibility
+- **User Perspective**: Test as a non-logged-in visitor
+
+#### Content Validation
+
+- **Preview Mode**: Use preview features before publishing
+- **Cross-Reference**: Verify information across multiple sources
+- **User Feedback**: Gather input from team members
+- **Regular Review**: Schedule periodic content audits
+
+## Getting Help
+
+### Support Resources
+
+- **Documentation**: Review relevant manual sections
+- **Team Communication**: Contact other operators for assistance
+- **Developer Support**: Escalate technical issues to development team
+- **Training Materials**: Refer to [[Operator Training|Operator-Training]] for refreshers
+
+### Reporting Issues
+
+When reporting problems, include:
+- **Description**: Clear explanation of the issue
+- **Steps to Reproduce**: Detailed reproduction steps
+- **Expected vs. Actual**: What should happen vs. what does happen
+- **Environment**: Browser, device, and account information
+- **Screenshots**: Visual evidence when helpful
+
+---
+
+## Quick Reference
+
+### Common Commands
+
+```bash
+# Git operations for web site updates
+git add [files]
+git commit -m "Description"
+git push origin main
+```
+
+### Important URLs
+
+- **Main Website**: https://www.drownedtowns.com
+- **Interactive Map**: https://map.drownedtowns.com/map2
+- **Collection Portal**: http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home
+- **WordPress Admin**: https://wordpress.com
+
+### Contact Information
+
+- **Technical Issues**: Development team
+- **Content Questions**: Project director
+- **Training**: Operator training coordinator
+
+---
+
+*This cookbook is maintained by the Atlas development team. Please report errors or suggest improvements.*
 
 

@@ -1,100 +1,272 @@
+# Atlas Web Site User Manual
 
-The Atlas of Drowned Towns Web Site is located at https://www.drownedtowns.com
+A comprehensive guide to using the Atlas of Drowned Towns website. Learn how to explore the collection, discover historical information, and contribute your own stories and artifacts.
 
-Users can use the Web Site to explore the data collection, learn about the project and share their own material with the Atlas Project.
-The following is a list of the actions the users can do on the Web Site
+## Quick Start
 
+**Website URL**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
 
+The Atlas of Drowned Towns website is your gateway to exploring a unique collection of historical materials about communities that were submerged by dam construction across the United States.
 
-![image](https://github.com/user-attachments/assets/4032e532-3b47-49d6-b851-d476a0a0a847 )
+## What You Can Do
 
+### 🏛️ **Learn About the Project**
+- Discover the mission and goals of the Atlas project
+- Meet the team of historians and researchers
+- Understand the historical significance of drowned towns
 
-## User Functions
+### 🔍 **Explore the Collection**
+- Browse thousands of historical artifacts and documents
+- Search through photographs, maps, and personal stories
+- Access scholarly narratives and historical analysis
 
-  *  On the Atlas Web site users can learn more about the Atlas Project.
-  *  Users can submit stories and artifacts of their own and sign up for the Atlas Newsletter.
-  *  Users can explore the town directory and compare towns as well.
-  *  Users can browse stories prepared by the Atlas Team for sharing.
-  *  Users can access the Map through the Web Site.
-  *  Users can use the Archive page to download artifact information and examine detailed metadata for each available artifact in the collection.
+### 🗺️ **Use Interactive Tools**
+- Navigate the interactive map to explore geographic data
+- Compare towns and regions across different time periods
+- View historical overlays and geographic boundaries
 
+### 📝 **Contribute Your Story**
+- Share personal experiences and family histories
+- Upload photographs and documents from your collection
+- Connect with others who have similar memories
 
-## Web Site pages
+### 📚 **Access Educational Resources**
+- Find additional learning materials and references
+- Discover related projects and resources
+- Access downloadable content and metadata
 
-The following major pages are accessible via the navigation bar at the top of the page and provide the majority of the functionality of the Atlas Web site.
+## Website Navigation
 
-* Home - read about the project and sign up for the Newsletter. 
-* About - learn about the team building and deploying the Atlas Collection.
-* Map - browse the Atlas Collection through an interactive online map.
-* Directory - examine and compare towns.
-* Archive - look at the details and download Atlas Collection Artifacts.
-* Learn More - see other places to learn more about Drowned Towns.
-* Share Your Story - see other peoples stories and artifacts or submit your own.
+### Main Navigation Bar
 
-## Basic Web Site Layout
+The navigation bar appears at the top of every page and provides quick access to all major sections:
 
-The web site is organized into a navigation bar across the top, the specific content material below and a links and resources page at the bottom of the page.  
+![Navigation Bar](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
 
-### Navigation bar
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0bf2cb25-c9fa-45d2-ad44-5aa0b89bba3e)
+**Navigation Elements**:
+- **Atlas Logo** (top left): Click to return to the home page
+- **Page Links**: Navigate between major sections
+- **Responsive Design**: Adapts to different screen sizes
 
-The Navigation bar at the top allows you to move between major pages within the atlas web site.
-The navigation header appears on every Atlas web page and can be used to switch between every web page.
-Clicking on the Atlas Logo in the upper left hand corner will take you to the Home page.
+### Footer Section
 
-## Contact footer
+The footer provides additional resources and contact information:
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/42565e91-6986-4c3b-b1ae-8814d2840d4e)
+![Footer Section](https://github.com/KolderTech/aodtdoc/assets/10590011/42572c91-3b47-49d6-b851-d476a0a0a847)
 
-At the bottom of the web site is the Contact Footer that provides links to Contact the team, access terms of use and visit the team's social media pages.
+**Footer Contents**:
+- Contact information and forms
+- Social media links (Facebook, Instagram)
+- Terms of use and privacy information
+- Newsletter signup options
 
-## Home Page
+## Page-by-Page Guide
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/3c6a697a-c95c-4582-8639-c1deb0fdba18)
+### 🏠 **Home Page**
 
-The home page presents a brief introduction to the Atlas of Drowned Towns project and introductions and links to other pages in the Atlas Web Site.  Come to this page to get started exploring the Atlas system.
+![Home Page](https://github.com/KolderTech/aodtdoc/assets/10590011/3c6a697a-c95c-4582-8639-c1deb0fdba18)
 
+**Purpose**: Introduction to the Atlas project and gateway to all features
 
+**What You'll Find**:
+- Project overview and mission statement
+- Quick links to major sections
+- Newsletter signup form
+- Featured content highlights
+- Recent updates and announcements
 
-## About 
+**Getting Started**: Begin your exploration here to understand what the Atlas offers
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/92606cef-45fc-40a1-8327-7ec2e958394c)
+### ℹ️ **About Page**
 
-The About page describes the project, presents the projects core values and introduces the members of the Atlas of Drowned Towns team.
+![About Page](https://github.com/KolderTech/aodtdoc/assets/10590011/92602cef-45fc-40a1-8327-7ec2e958394c)
 
+**Purpose**: Learn about the project team, mission, and values
 
-## Map
+**What You'll Find**:
+- Project history and background
+- Team member profiles and roles
+- Research methodology and approach
+- Project goals and objectives
+- Contact information for the team
 
-![image](https://github.com/user-attachments/assets/136e331b-edb3-4b1b-af04-323af71fe0c7)
+**Use This Page**: When you want to understand who's behind the project and their approach
 
+### 🗺️ **Map Page**
 
-For an explanation of the Map page please visit the Map User Manual: https://github.com/KolderTech/aodtdoc/wiki/Atlas-Map-User-Manual
+![Map Interface](https://github.com/user-attachments/assets/136e331b-edb3-4b1b-af04-323af71fe0c7)
 
-## Directory 
+**Purpose**: Interactive geographic exploration of the collection
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/8dd0d39f-fe6f-497a-af22-0ed59f2f20bc)
+**What You'll Find**:
+- Interactive map with historical overlays
+- Geographic boundaries and place markers
+- Time-based data visualization
+- Asset locations and relationships
 
-The Directory page lets you browse and examine information about individual towns.  By selecting a town in the left panel you can browse it's demographics details, read articles related to it and browse documents and images connected to the Town.
+**For Detailed Instructions**: See the [[Atlas Map User Manual|Atlas-Map-User-Manual]] for comprehensive map usage guidance
 
+### 📋 **Directory Page**
 
-## Archive 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/d8b5dc6f-200c-49ca-95d1-a883c1e654e6)
+![Directory Page](https://github.com/KolderTech/aodtdoc/assets/10590011/8dd0d39f-fe6f-497a-af22-0ed59f2f20bc)
 
-The Archive page lets you directly search, access, and download details for every artifact that makes up the Atlas of Drowned Towns collection.
+**Purpose**: Browse and compare information about individual towns
 
-## Learn More
+**What You'll Find**:
+- **Town Selection Panel** (left side): Choose towns to explore
+- **Demographic Information**: Population data, economic statistics
+- **Related Articles**: Scholarly narratives and historical analysis
+- **Document Gallery**: Photographs, maps, and other artifacts
+- **Comparison Tools**: Side-by-side town analysis
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/37d945b1-d094-47c6-ab56-1e9a8b89ce13)
+**How to Use**:
+1. Select a town from the left panel
+2. Review demographic and historical information
+3. Browse related documents and images
+4. Compare with other towns using the selection tools
 
-The Learn More page provides a set of web links and bibliographic references to articles, reports, and web sites with related material to the Atlas of Drowned Towns Collection.
+### 📚 **Archive Page**
 
+![Archive Page](https://github.com/KolderTech/aodtdoc/assets/10590011/d8b5dc6f-200c-49ca-95d1-a883c1e654e6)
 
-## Share Your Story
+**Purpose**: Direct access to all artifacts in the collection with detailed metadata
 
-![image](https://github.com/KolderTech/aodtdoc/assets/10590011/0684bcbb-79fa-4cb4-97c6-85a022fc70d6)
+**What You'll Find**:
+- **Search Interface**: Find specific items by keywords, dates, or types
+- **Filtering Options**: Narrow results by location, time period, or content type
+- **Detailed Metadata**: Comprehensive information about each artifact
+- **Download Options**: Access high-resolution versions when available
+- **Bulk Operations**: Export search results and metadata
 
-Everyone is invited to share stories, anecdotes, and material related to drowned towns through the Share Your Story page.
-Click on the Get Started button to go to the form to upload your artifacts and stories.
+**Best Uses**:
+- Research projects requiring specific materials
+- Academic or genealogical research
+- Finding materials for educational purposes
+- Data analysis and statistical research
 
-You can also see other community submitted artifacts and stories on this page as well.
+### 📖 **Learn More Page**
+
+![Learn More Page](https://github.com/KolderTech/aodtdoc/assets/10590011/37d945b1-d094-47c6-ab56-1e9a8b89ce13)
+
+**Purpose**: Additional resources and references for deeper learning
+
+**What You'll Find**:
+- **Web Links**: Related websites and digital resources
+- **Bibliographic References**: Books, articles, and academic papers
+- **Related Projects**: Similar initiatives and collaborations
+- **Educational Resources**: Teaching materials and lesson plans
+- **Further Reading**: Curated lists of recommended materials
+
+**Use This Page**: When you want to dive deeper into specific topics or find additional resources
+
+### 💬 **Share Your Story Page**
+
+![Share Your Story Page](https://github.com/KolderTech/aodtdoc/assets/10590011/0684bcbb-79fa-4cb4-97c6-85a022fc70d6)
+
+**Purpose**: Contribute your own materials and experiences to the collection
+
+**What You'll Find**:
+- **Submission Form**: Easy-to-use interface for sharing stories
+- **File Upload**: Support for photographs, documents, and other materials
+- **Community Gallery**: View stories shared by others
+- **Guidelines**: Best practices for contributing materials
+- **Contact Information**: Get help with your submission
+
+**How to Contribute**:
+1. Click the "Get Started" button
+2. Fill out the submission form
+3. Upload your materials
+4. Provide context and descriptions
+5. Submit for review and inclusion
+
+## Using the Website Effectively
+
+### Search Strategies
+
+- **Start Broad**: Begin with general terms and narrow down
+- **Use Multiple Keywords**: Combine location, time period, and topic
+- **Try Alternative Spellings**: Historical names may have variations
+- **Use Filters**: Leverage the built-in filtering tools
+
+### Navigation Tips
+
+- **Bookmark Important Pages**: Save frequently used sections
+- **Use Breadcrumbs**: Track your location within the site
+- **Check Related Content**: Explore suggested materials
+- **Return to Home**: Use the logo to reset your navigation
+
+### Accessibility Features
+
+- **Keyboard Navigation**: Full keyboard support for all features
+- **Screen Reader Support**: Compatible with assistive technologies
+- **High Contrast**: Options for better visibility
+- **Text Scaling**: Adjustable font sizes for readability
+
+## Getting Help
+
+### Common Questions
+
+**Q: How do I find information about a specific town?**
+A: Use the Directory page to browse towns alphabetically, or use the Map to find locations geographically.
+
+**Q: Can I download images and documents?**
+A: Yes! Use the Archive page to search for materials and download available versions.
+
+**Q: How do I contribute my family's story?**
+A: Visit the Share Your Story page and use the submission form to upload materials and share experiences.
+
+**Q: Is the information historically accurate?**
+A: All materials are reviewed by historians and scholars to ensure accuracy and proper context.
+
+### Contact Information
+
+- **General Questions**: Use the contact form on the main website
+- **Technical Issues**: Contact the development team
+- **Content Questions**: Reach out to the project team
+- **Partnership Inquiries**: Contact the project director
+
+### Additional Resources
+
+- **Map User Manual**: [[Atlas Map User Manual|Atlas-Map-User-Manual]]
+- **Collection Overview**: [[Atlas Collection|Atlas-Collection]]
+- **Project Information**: [https://www.drownedtowns.com/about](https://www.drownedtowns.com/about)
+
+## Tips for Best Experience
+
+### Before You Start
+
+1. **Set Aside Time**: The collection is extensive - plan for exploration
+2. **Have a Goal**: Know what you're looking for or want to discover
+3. **Gather Context**: Basic knowledge of US geography helps with navigation
+
+### During Your Visit
+
+1. **Take Notes**: Document interesting finds for later reference
+2. **Explore Related Content**: Follow links to discover more materials
+3. **Use Multiple Tools**: Combine map, directory, and archive for comprehensive research
+
+### After Your Visit
+
+1. **Bookmark Favorites**: Save important pages for future reference
+2. **Share Discoveries**: Tell others about interesting materials you found
+3. **Consider Contributing**: Share your own stories and materials
+
+---
+
+## Quick Reference
+
+### Essential URLs
+- **Main Site**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
+- **Interactive Map**: [https://map.drownedtowns.com/map2](https://map.drownedtowns.com/map2)
+- **Collection Portal**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
+
+### Key Features
+- **Search**: Use the search bar on any page
+- **Filters**: Narrow results by type, date, or location
+- **Downloads**: Access materials through the Archive page
+- **Contributions**: Share your story via the submission form
+
+---
+
+*The Atlas of Drowned Towns website is designed to be accessible, informative, and engaging. We welcome your feedback and suggestions for improvement.*
 

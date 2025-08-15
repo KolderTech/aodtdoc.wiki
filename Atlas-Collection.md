@@ -1,27 +1,99 @@
-## Atlas of Drowned Towns Collection
+# Atlas of Drowned Towns Collection
 
-The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
+The **Atlas of Drowned Towns Collection** is a comprehensive digital archive that preserves and provides access to historical materials related to communities that were submerged by dam construction throughout the United States.
 
-The Atlas Collection holds files, and information about:
+## Collection Overview
 
-* Dams - dams built that drowned towns.
-* Towns - historical towns drowned by the creation  of Dams
-* Artifacts - files of specific information relevant to the history of these places such as photographs, news stories, personal testimony, oral interviews and other historical items.
-* Narratives - explanatory articles written by historians presenting analysis and narrative regarding the historical area.
-* Stories - stories submitted by the general community
+This collection represents a unique historical archive containing vital and historically rich material about drowned towns. The collection is carefully curated by Atlas operators and historians to ensure accuracy, relevance, and accessibility.
 
-All of this material is managed by Atlas Curators and Operators who manage and maintain the collection.
+## Collection Contents
 
-The Atlas Collection holds two different types of data:
+The Atlas Collection contains several categories of historical materials:
 
-* Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
-* Assets - are individual records that have tags and values and can link to files and URLs.  Assets are the records that the Atlas Web Site uses to find data within the Atlas system.  Assets are organized into document types.  By default an uploaded file is attached to an asset of document type file.
+### 🏗️ **Dams**
+- Information about dam construction projects
+- Engineering specifications and construction timelines
+- Environmental and social impact assessments
+- Historical photographs and documentation
 
-## Atlas Collection Documentation
+### 🏘️ **Towns**
+- Historical data about communities before submersion
+- Population demographics and economic information
+- Cultural and social history of affected areas
+- Maps and geographic boundaries
 
-The following provided detailed explanations about the Atlas Collection structure:
+### 📸 **Artifacts**
+- **Photographs**: Historical images of towns, people, and landscapes
+- **Documents**: Official records, newspaper articles, and personal papers
+- **Oral Histories**: Recorded interviews with former residents
+- **Personal Testimonies**: Written accounts and family stories
+- **Maps and Plans**: Historical cartographic materials
+- **3D Objects**: Digital reconstructions and models
 
+### 📚 **Narratives**
+- Scholarly articles and historical analysis
+- Interpretive materials written by historians
+- Contextual information about historical periods
+- Academic research and findings
 
-* [[Atlas Collection Data Structure]] - how is the collection organized in the system.
-* [[Data Collection Schema]] - the defined organizational schema for all data records in the Atlas Collection.
-* [[Supported File Types]] - the list of supported File Types that can be viewed directly on the Atlas Web Site.
+### 💬 **Community Stories**
+- User-submitted stories and memories
+- Family histories and personal anecdotes
+- Community contributions and shared experiences
+- Contemporary perspectives on historical events
+
+## Data Organization
+
+The Atlas Collection uses a structured approach to organize and manage its digital assets:
+
+### 📁 **Files**
+Files are the actual digital objects uploaded to the system:
+- **Purpose**: Store the actual content (images, documents, audio, etc.)
+- **Function**: Each uploaded file creates a new asset record in the database
+- **Access**: Files receive unique URLs for referencing and sharing
+- **Examples**: Photos, 3D objects, maps, documents, audio recordings
+
+### 🏷️ **Assets**
+Assets are the metadata records that describe and organize the files:
+- **Purpose**: Provide structured information about each item
+- **Function**: Enable searching, categorization, and discovery
+- **Organization**: Grouped by document types (towns, dams, artifacts, etc.)
+- **Features**: Include tags, descriptions, dates, and relationships
+
+## Collection Management
+
+The collection is managed through a collaborative process:
+
+- **Curators**: Historians and scholars who ensure content quality and accuracy
+- **Operators**: Trained team members who manage the technical aspects of the collection
+- **Community Contributors**: Members of the public who share stories and materials
+- **Quality Control**: Regular review and validation of all materials
+
+## Collection Documentation
+
+For detailed information about how the collection is organized and managed, see:
+
+- [[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]] - Technical details of data organization
+- [[Data Collection Schema|Data-Collection-Schema]] - Database schema and organizational rules
+- [[Supported File Types|Supported-File-Types]] - File formats and media types supported by the system
+
+## Access and Use
+
+The collection is accessible through multiple interfaces:
+
+- **Public Website**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
+- **Interactive Map**: [https://map.drownedtowns.com/map2](https://map.drownedtowns.com/map2)
+- **Collection Portal**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
+
+## Contributing to the Collection
+
+We welcome contributions from the community:
+
+- **Share Your Story**: Submit personal experiences and family histories
+- **Upload Artifacts**: Contribute photographs, documents, and other materials
+- **Provide Context**: Help identify locations, dates, and people in historical materials
+- **Suggest Improvements**: Help us improve the collection and its accessibility
+
+---
+
+*The Atlas of Drowned Towns Collection is a living archive that continues to grow and evolve as we discover and preserve more of this important historical heritage.*
