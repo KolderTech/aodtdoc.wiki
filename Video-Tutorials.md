@@ -1,6 +1,7 @@
 The following Video Tutorials will walk you through the steps needed in order to complete the core tasks of an Atlas of Drowned Towns Operator.
 
 * Introduction to the Atlas Portal
+https://boisestate.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dd241e03-d169-4699-bce9-b316005e9b10
 * Add a new Town to the Atlas of Drowned Towns
 * Add a new Dam to the Atlas of Drowned Towns
 * How to add a Photo to the Atlas of Drowned Towns
