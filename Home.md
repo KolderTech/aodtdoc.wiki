@@ -46,7 +46,6 @@ The following is a link to the older Operator Portal that is no longer used:
 **URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
 
 
-http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#/
 
 A specialized interface for Atlas operators to manage, curate, and maintain the collection data.
 
