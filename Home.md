@@ -36,7 +36,17 @@ The main public-facing website provides access to the collection, project inform
 An interactive mapping interface that allows users to explore the collection geographically, with time-based overlays and spatial data visualization.
 
 ### 3. Collection Management Portal
+
+
+**URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#)
+
+
+The following is a link to the older Operator Portal that is no longer used:
+
 **URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
+
+
+http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#/
 
 A specialized interface for Atlas operators to manage, curate, and maintain the collection data.
 
