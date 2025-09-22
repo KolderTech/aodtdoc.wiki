@@ -6,6 +6,7 @@ The following Video Tutorials will walk you through the steps needed in order to
 * [How to add a Photo to the Atlas of Drowned Towns](https://boisestate.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=b675992a-472c-4c4f-acd0-b3160070ab05)
 * How to add a new Artifact to the Atlas of Drowned Towns.
 * How to search for an asset in the Atlas of Drowned Towns.
+* How to upload a file to use as an artifact into the Atlas of Drowned Towns System.
 * How to add, edit, delete, and manage an Artifact in the Atlas of Drowned Towns.
 * How to add in year by year details for a Town.
 * How to change the configuration of items on the Map and Web Site.
