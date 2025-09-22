@@ -1,6 +1,8 @@
 ## Quick Start Guide
 
 * [[Quick Start]] - if you just want to get started adding and managing items in the Collection go here.
+* [[Video Tutorials]] - visit this page to walk through Video Tutorials on how to use the Operator's Portal.
+
 
 ## Introduction
 
