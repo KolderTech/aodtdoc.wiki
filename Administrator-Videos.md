@@ -9,6 +9,8 @@ This page provides video tutorials for all essential Atlas Portal operations org
 ### **1. System Overview and Navigation Videos** (30 minutes)
 *Portal access, interface understanding, and system architecture*
 
+
+
 - [ ] **Log into the Atlas Portal** - [Video Link](https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782)
 - [ ] **Navigate between Portal pages** (Sheet, Asset Page, File Explorer) - [Video Link](https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782)
 - [ ] **Understand Portal interface** and page layouts - [Video Link](https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782)
