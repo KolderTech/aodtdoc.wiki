@@ -35,7 +35,7 @@ New administrators should read these documents in the following order to build a
 4. **[[Quick Start|Quick-Start]]** - Essential procedures for immediate productivity
 5. **[[Atlas Portal Manual|Atlas-Portal-Manual]]** - Portal interface and basic navigation
 6. **[[Video Tutorials|Video-Tutorials]]** - Visual guides for common tasks
-7. **[[Administrator Training|Administrator-Training]]** - Complete training overview and procedures
+7. **[[Atlas Administrator Training Curriculum|Atlas-Administrator-Training-Curriculum]]** - Structured learning blocks and comprehensive training program
 
 ### **Phase 3: Data Management (Core Skills)**
 8. **[[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]]** - Technical details of data organization
