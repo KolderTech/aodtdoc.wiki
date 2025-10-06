@@ -270,18 +270,6 @@ This introduction provides the foundation for your work as an Atlas Administrato
 
 ---
 
-## **Success Metrics**
-
-As an administrator, your success is measured by:
-
-- **Data Quality**: Accuracy and completeness of collection metadata
-- **User Experience**: Positive feedback from public users
-- **Collection Growth**: Regular addition of new, valuable materials
-- **System Reliability**: Consistent availability and performance
-- **Community Engagement**: Active participation from contributors
-
----
-
 ## **Continuous Learning**
 
 The Atlas system continues to evolve, and your role as an administrator will grow with it. Stay informed about:
