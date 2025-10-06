@@ -21,6 +21,9 @@ This document defines a structured training program that organizes all administr
 ## **Block 0: Atlas Portal Crash Course**
 *Estimated Time: 3 hours*
 
+### **Video Tutorials**
+**[[Administrator Videos|Administrator-Videos]]** - Complete video library for all Block 0 tasks organized by training groups
+
 ### **Learning Objectives**
 - Master all essential Atlas Portal operations quickly
 - Understand system architecture and data organization
