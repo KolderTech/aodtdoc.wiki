@@ -39,10 +39,10 @@ This document defines a structured training program that organizes all administr
 
 **Annotated Portal**
 
- [Portal Editor](https://mec402.boisestate.edu/aodt/portal_pages/atlas_portal_guide.html)
- [Portal Files](https://mec402.boisestate.edu/aodt/portal_pages/portal_files.html)
- [Portal Sheet](https://mec402.boisestate.edu/aodt/portal_pages/portal_sheet.html)
- [Portal Log](https://mec402.boisestate.edu/aodt/portal_pages/portal_log.html)
+ - [Portal Editor](https://mec402.boisestate.edu/aodt/portal_pages/atlas_portal_guide.html)
+ - [Portal Files](https://mec402.boisestate.edu/aodt/portal_pages/portal_files.html)
+ - [Portal Sheet](https://mec402.boisestate.edu/aodt/portal_pages/portal_sheet.html)
+ - [Portal Log](https://mec402.boisestate.edu/aodt/portal_pages/portal_log.html)
 
 2. **Search and Discovery** (30 minutes)
    - Sheet page filtering and keyword search
