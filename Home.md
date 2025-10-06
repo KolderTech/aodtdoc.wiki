@@ -97,6 +97,14 @@ New to the system? Start here:
 
 ---
 
+## Complete Documentation Index
+
+For a comprehensive index of all documentation organized by category and audience, see:
+
+**[[Complete Documentation Index|Complete-Documentation-Index]]** - Complete index of all repository documents grouped by category
+
+---
+
 *Last updated: [Current Date]*
 *Documentation version: 2.0*
 
