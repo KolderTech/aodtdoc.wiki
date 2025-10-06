@@ -59,17 +59,40 @@ This document defines a structured training program that organizes all administr
    - Bulk operations overview
 
 ### **Tasks Covered**
+
+#### **1. System Overview and Navigation Tasks** (30 minutes)
 - [ ] **Log into the Atlas Portal** using Boise State University credentials
 - [ ] **Navigate between Portal pages** (Sheet, Asset Page, File Explorer)
 - [ ] **Understand Portal interface** and page layouts
+- [ ] **Access Portal from different devices** and browsers
+- [ ] **Handle login issues** and password resets
+- [ ] **Understand system architecture** and data organization
+- [ ] **Identify key system components** (website, map, portal, database, file storage)
+- [ ] **Understand the Atlas project mission** and historical context
+- [ ] **Review administrator role** and primary responsibilities
+
+#### **2. Search and Discovery Tasks** (30 minutes)
 - [ ] **Search using Sheet page filters** by specific tag values
 - [ ] **Use Single Keyword Search** across all assets and tags
 - [ ] **Filter assets by document type** (photo, news, towns, dams, etc.)
 - [ ] **Search by geographic location** (region, project, place)
+- [ ] **Find assets by date ranges** and temporal information
+- [ ] **Locate assets by creator or source** information
+- [ ] **Search for specific file types** and formats
 - [ ] **Browse File Explorer** to locate uploaded files
 - [ ] **Navigate folder structure** in the file system
 - [ ] **Search for files by name** and extension
+- [ ] **Find files by upload date** and modification time
+- [ ] **Locate files by associated asset** information
 - [ ] **Preview files** before editing or moving
+- [ ] **Combine multiple search criteria** for precise results
+- [ ] **Use wildcard searches** for partial matches
+- [ ] **Search across different asset types** simultaneously
+- [ ] **Find assets with missing or incomplete** metadata
+- [ ] **Locate duplicate or similar** assets
+- [ ] **Search for assets requiring** quality review
+
+#### **3. File Management Tasks** (45 minutes)
 - [ ] **Upload single files** to appropriate folders
 - [ ] **Upload multiple files** simultaneously
 - [ ] **Select correct destination folder** for uploads
@@ -81,6 +104,18 @@ This document defines a structured training program that organizes all administr
 - [ ] **Preview uploaded images** to verify quality
 - [ ] **Check file formats** and compatibility
 - [ ] **Validate file sizes** and compression
+- [ ] **Handle large media files** efficiently
+- [ ] **Perform batch file operations** (if supported)
+- [ ] **Understand file archival procedures**
+- [ ] **Troubleshoot common upload errors**
+- [ ] **Manage file permissions** (if applicable)
+- [ ] **Optimize file sizes** for web display
+- [ ] **Attach uploaded files to assets**
+- [ ] **Detach files from assets**
+- [ ] **Check file metadata** (size, type, upload date)
+- [ ] **Ensure file integrity** (no corruption)
+
+#### **4. Asset Creation and Management Tasks** (60 minutes)
 - [ ] **Create new asset records** using the Add button
 - [ ] **Set appropriate document type** for each asset
 - [ ] **Add required metadata tags** for public display
@@ -123,6 +158,10 @@ This document defines a structured training program that organizes all administr
 - [ ] **Manage featured content** and highlights
 - [ ] **Set geographic associations** and relationships
 - [ ] **Configure search and discovery** options
+- [ ] **Manage asset relationships** and cross-references
+- [ ] **Understand asset lifecycle** from creation to archival
+
+#### **5. Quality Control and Validation Tasks** (30 minutes)
 - [ ] **Verify metadata accuracy** and completeness
 - [ ] **Check geographic coordinates** for accuracy
 - [ ] **Validate file attachments** and accessibility
@@ -142,6 +181,14 @@ This document defines a structured training program that organizes all administr
 - [ ] **Test file downloads** and accessibility
 - [ ] **Validate API responses** and data feeds
 - [ ] **Monitor system performance** and response times
+- [ ] **Cross-reference historical information** with reliable sources
+- [ ] **Evaluate appropriateness and quality** of all content
+- [ ] **Ensure metadata consistency** across similar assets
+- [ ] **Review for basic accessibility compliance**
+- [ ] **Apply content moderation guidelines**
+- [ ] **Integrate user feedback** into quality improvements
+
+#### **6. Data Management and Maintenance Tasks** (15 minutes)
 - [ ] **Mark assets as deleted** by changing document type
 - [ ] **Change assets to file type** for internal use only
 - [ ] **Remove public visibility** while preserving data
@@ -154,6 +201,9 @@ This document defines a structured training program that organizes all administr
 - [ ] **Manage storage space** and file organization
 - [ ] **Handle file corruption** and data recovery
 - [ ] **Maintain file integrity** and accessibility
+- [ ] **Understand data retention policies**
+- [ ] **Restore archived data** (if applicable)
+- [ ] **Troubleshoot removal issues**
 - [ ] **Perform bulk metadata updates** across multiple assets
 - [ ] **Handle mass file uploads** and organization
 - [ ] **Execute bulk document type** changes
