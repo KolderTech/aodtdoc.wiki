@@ -3,6 +3,12 @@
 * [[Quick Start]] - if you just want to get started adding and managing items in the Collection go here.
 * [[Video Tutorials]] - visit this page to walk through Video Tutorials on how to use the Administrator's Portal.
 
+## Administrator Training
+
+* [[Administrators Introduction to Atlas System|Administrators-Introduction-to-Atlas-System]] - Comprehensive introduction for new administrators covering what the Atlas is, how to use the management tools, and how the system is implemented
+* [[Administrator Training|Administrator-Training]] - Essential training tasks and procedures for new administrators
+* [[Atlas Administrator Training Curriculum|Atlas-Administrator-Training-Curriculum]] - Structured learning blocks and comprehensive training program
+* [[Atlas Portal Administrator Task List|Atlas-Portal-Administrator-Task-List]] - Complete checklist of all portal operations administrators need to master
 
 ## Introduction
 
