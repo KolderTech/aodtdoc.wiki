@@ -17,22 +17,22 @@ http://atlas-portal.s3-website-us-west-2.amazonaws.com
 
 The Atlas Portal manages three different types of data:
 
-* Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
+* Files - are uploaded files that administrators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example administrators upload photos, 3d objects, and maps as files into the system.
 * Assets - are individual records that have tags and values and can link to files and URLs.  Assets are the records that the Atlas Web Site uses to find data within the Atlas system.  Assets are organized into document types.
-* Folders - are an organizational tool for grouping files together within the system to help operators keep track of the data.
+* Folders - are an organizational tool for grouping files together within the system to help administrators keep track of the data.
 
 ## How to access the Portal:
 
-Operators access the portal via the following URL address:
+Administrators access the portal via the following URL address:
 http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
 
-Operators log in using their existing Boise State credentials.
+Administrators log in using their existing Boise State credentials.
 
 ## Atlas Portal Pages:
 
 ### The Atlas Portal has four pages for managing data:
 
-* Sheet - a spread sheet like interface that allows operators to quickly search on asset tags and find a list of assets that can be edited directly.
+* Sheet - a spread sheet like interface that allows administrators to quickly search on asset tags and find a list of assets that can be edited directly.
 * AssetPage - a page for creating individual  assets, modifying the individual properties of assets, and attaching files and URLs to the asset record.  
 * Uploader - a page for uploading files into the Portal system.  Uploading a file automatically creates an initial file asset in the system associated with that file.
 * Explorer - a file browser for organizing uploaded files, previewing the files, and editing tags for files directly.
@@ -97,7 +97,7 @@ You can change the document type of an asset record at any time through the Port
 ### How to Create a Missing document type asset.
 
 Adding a New Asset from the AssetPage will create a new Asset with document type missing.  This is a blank record that does not show up on the Web Site.
-It is expected operators will change this document type to the one they need after  creation.
+It is expected administrators will change this document type to the one they need after  creation.
 
 ### How to Create a Deleted  document type asset
 
@@ -540,7 +540,7 @@ You can see example wordpress files in the Atlas Wordpress account.
 
 You can also upload and HTML file into the system via the upload page but this method is not recommended.
 
-Operators create community assets by creating wordpress pages from Community submitted stories.
+Administrators create community assets by creating wordpress pages from Community submitted stories.
 
 |Document Type|System Name|User Visible|Required Tags|Tombstone Tags|
 |---|---|---|---|---|
@@ -576,7 +576,7 @@ Every displayable asset in the Atlas System can be associated with one or more l
 | project | The project an object can be associated with. |
 | place | The place an object can be associated with. |
 
-When adding a new Locale in the system the Operator defines the **region**, **basin**, **project**, **place** names for that new locale within the system.
+When adding a new Locale in the system the Administrator defines the **region**, **basin**, **project**, **place** names for that new locale within the system.
 
 The Shape file for the newly created locale is displayed on the map when a specific locale is display.
 
@@ -632,7 +632,7 @@ The following objects are internal records for managing atlas data but are not s
 Do not do that.
 
 **File** documents are created when an file is uploaded into the system using the File Explorer page in the portal.
-This is the initial default value for a recorded uploaded via the Explorer page.  It may be changed into another document type if an Operator wants that file to be visible via the Atlas Web Site.
+This is the initial default value for a recorded uploaded via the Explorer page.  It may be changed into another document type if an Administrator wants that file to be visible via the Atlas Web Site.
 
 # Appendix
 

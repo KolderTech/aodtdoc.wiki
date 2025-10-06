@@ -1,6 +1,6 @@
 The Atlas Collection holds two different types of data:
 
-* Files - are uploaded files that operators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example operators upload photos, 3d objects, and maps as files into the system.
+* Files - are uploaded files that administrators can put into the system for use by Assets.  An uploaded file creates a new asset within the database system.  It also provides a unique URL that can be used to reference the file object from within any asset or on the Internet.  For example administrators upload photos, 3d objects, and maps as files into the system.
 * Assets - are individual records that have tags and values and can link to files and URLs.  Assets are the records that the Atlas Web Site uses to find data within the Atlas system.  Assets are organized into document types.  By default an uploaded file is attached to an asset of document type file.
 
 

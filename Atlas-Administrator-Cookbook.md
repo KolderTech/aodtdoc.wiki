@@ -1,10 +1,10 @@
-# Atlas Operator Cookbook
+# Atlas Administrator Cookbook
 
-A comprehensive guide for Atlas of Drowned Towns System operators. This cookbook provides step-by-step instructions for managing the collection, updating content, and maintaining system operations.
+A comprehensive guide for Atlas of Drowned Towns System administrators. This cookbook provides step-by-step instructions for managing the collection, updating content, and maintaining system operations.
 
 ## Table of Contents
 
-1. [Getting Started as an Operator](#getting-started-as-an-operator)
+1. [Getting Started as an Administrator](#getting-started-as-an-administrator)
 2. [System Access Requirements](#system-access-requirements)
 3. [Web Site Management](#web-site-management)
 4. [Collection Management](#collection-management)
@@ -12,11 +12,11 @@ A comprehensive guide for Atlas of Drowned Towns System operators. This cookbook
 6. [Configuration and Settings](#configuration-and-settings)
 7. [Troubleshooting](#troubleshooting)
 
-## Getting Started as an Operator
+## Getting Started as an Administrator
 
-### What is an Atlas Operator?
+### What is an Atlas Administrator?
 
-Atlas Operators are trained team members responsible for:
+Atlas Administrators are trained team members responsible for:
 - Managing and updating the Atlas collection data
 - Curating historical artifacts and narratives
 - Maintaining website content and functionality
@@ -25,8 +25,8 @@ Atlas Operators are trained team members responsible for:
 
 ### Prerequisites
 
-Before becoming an operator, you should:
-- Complete the [[Operator Training|Operator-Training]] program
+Before becoming an administrator, you should:
+- Complete the [[Administrator Training|Administrator-Training]] program
 - Have basic computer and internet skills
 - Understand the historical context of drowned towns
 - Be familiar with content management systems
@@ -35,7 +35,7 @@ Before becoming an operator, you should:
 
 ### Required Accounts
 
-All operators need accounts on the following platforms:
+All administrators need accounts on the following platforms:
 
 | Platform | Purpose | Access Level |
 |----------|---------|--------------|
@@ -144,7 +144,7 @@ Changes pushed to the main branch automatically deploy to Vercel within minutes.
 
 ### Adding New Content Types
 
-**Note**: Adding new asset types is a developer task, not an operator task.
+**Note**: Adding new asset types is a developer task, not an administrator task.
 
 ### Tag Management
 
@@ -167,7 +167,7 @@ Changes pushed to the main branch automatically deploy to Vercel within minutes.
 
 ### Overview
 
-The Atlas Map provides interactive geographic exploration of the collection. Operators can modify various map features to improve user experience and data presentation.
+The Atlas Map provides interactive geographic exploration of the collection. Administrators can modify various map features to improve user experience and data presentation.
 
 ### Modifiable Features
 
@@ -222,7 +222,7 @@ The Atlas Map provides interactive geographic exploration of the collection. Ope
 
 #### Zoom Speed Configuration
 
-Operators can adjust the map zoom speed for better user experience:
+Administrators can adjust the map zoom speed for better user experience:
 
 1. **Access Settings**: Navigate to the Portal Sheets page
 2. **Find Global Settings**: Search for document type 'settings'
@@ -289,9 +289,9 @@ Operators can adjust the map zoom speed for better user experience:
 ### Support Resources
 
 - **Documentation**: Review relevant manual sections
-- **Team Communication**: Contact other operators for assistance
+- **Team Communication**: Contact other administrators for assistance
 - **Developer Support**: Escalate technical issues to development team
-- **Training Materials**: Refer to [[Operator Training|Operator-Training]] for refreshers
+- **Training Materials**: Refer to [[Administrator Training|Administrator-Training]] for refreshers
 
 ### Reporting Issues
 
@@ -326,7 +326,7 @@ git push origin main
 
 - **Technical Issues**: Development team
 - **Content Questions**: Project director
-- **Training**: Operator training coordinator
+- **Training**: Administrator training coordinator
 
 ---
 

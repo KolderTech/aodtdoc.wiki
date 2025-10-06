@@ -7,7 +7,7 @@ The Atlas of Drowned Towns System provides access to the **Atlas of Drowned Town
 
 ## Atlas of Drowned Towns Collection
 
-The Atlas of Drowned Towns collection consists of a operator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
+The Atlas of Drowned Towns collection consists of a administrator curated collection of files and meta data that together forms a unique historical archive of vital and historically rich material about drowned towns throughout the United States.
 
 Detailed explanations of the Atlas of Drowned Towns Collection can be find in it's documentation pages.
 

@@ -1,8 +1,8 @@
-# Operator's Introduction to the Atlas Of Drowned Towns System
+# Administrator's Introduction to the Atlas Of Drowned Towns System
 
 ## Welcome to the Atlas of Drowned Towns
 
-Welcome to your role as an **Atlas Operator**! This manual provides a comprehensive introduction to the Atlas of Drowned Towns system, your responsibilities as an operator, and how to effectively manage this important digital humanities project.
+Welcome to your role as an **Atlas Administrator**! This manual provides a comprehensive introduction to the Atlas of Drowned Towns system, your responsibilities as an administrator, and how to effectively manage this important digital humanities project.
 
 ---
 
@@ -41,7 +41,7 @@ The Atlas of Drowned Towns system is a complex, multi-component digital platform
 - **Collection Management Portal** ([http://atlas-portal.s3-website-us-west-2.amazonaws.com](http://atlas-portal.s3-website-us-west-2.amazonaws.com))
   - Hosted on AWS S3
   - **Your primary workspace** for managing collection data
-  - Operator interface for data curation and management
+  - Administrator interface for data curation and management
 
 #### **Backend Infrastructure**
 - **AWS MySQL Database**
@@ -141,9 +141,9 @@ Each asset contains structured metadata:
 
 ---
 
-## **Your Role as an Operator**
+## **Your Role as an Administrator**
 
-As an Atlas Operator, you are responsible for the day-to-day management and curation of the collection. Your work directly impacts how the public experiences and learns from this historical archive.
+As an Atlas Administrator, you are responsible for the day-to-day management and curation of the collection. Your work directly impacts how the public experiences and learns from this historical archive.
 
 ### **Primary Responsibilities**
 
@@ -208,7 +208,7 @@ The Portal has three main pages:
 - **File Explorer**: File upload and organization interface
 
 ### **3. Understand the Workflow**
-Typical operator workflow:
+Typical administrator workflow:
 1. **Receive** new materials or community submissions
 2. **Upload files** to appropriate folders
 3. **Create asset records** with proper document types
@@ -226,7 +226,7 @@ Typical operator workflow:
 
 ## **Next Steps: Detailed Documentation**
 
-This introduction provides the foundation for your work as an Atlas Operator. For detailed procedures and specific tasks, refer to these additional manuals:
+This introduction provides the foundation for your work as an Atlas Administrator. For detailed procedures and specific tasks, refer to these additional manuals:
 
 ### **Essential Reading**
 1. **Atlas Portal Manual** - Detailed Portal interface guide
@@ -235,7 +235,7 @@ This introduction provides the foundation for your work as an Atlas Operator. Fo
 4. **Data Collection Schema** - Metadata standards and requirements
 
 ### **Advanced Topics**
-1. **Atlas Operator Cookbook** - Complete procedures and workflows
+1. **Atlas Administrator Cookbook** - Complete procedures and workflows
 2. **Atlas Portal Data Management Cookbook** - Specific data management tasks
 3. **Supported File Types** - File format specifications and requirements
 4. **Content Quality Standards** - Guidelines for maintaining collection quality
@@ -253,7 +253,7 @@ This introduction provides the foundation for your work as an Atlas Operator. Fo
 ### **Team Resources**
 - **Project Director**: Dr. Bob H. Reinhardt
 - **Development Team**: Technical support and system maintenance
-- **Fellow Operators**: Peer support and knowledge sharing
+- **Fellow Administrators**: Peer support and knowledge sharing
 - **Community Contributors**: Source of new materials and feedback
 
 ### **Documentation Resources**
@@ -272,7 +272,7 @@ This introduction provides the foundation for your work as an Atlas Operator. Fo
 
 ## **Success Metrics**
 
-As an operator, your success is measured by:
+As an administrator, your success is measured by:
 
 - **Data Quality**: Accuracy and completeness of collection metadata
 - **User Experience**: Positive feedback from public users
@@ -284,7 +284,7 @@ As an operator, your success is measured by:
 
 ## **Continuous Learning**
 
-The Atlas system continues to evolve, and your role as an operator will grow with it. Stay informed about:
+The Atlas system continues to evolve, and your role as an administrator will grow with it. Stay informed about:
 
 - **System Updates**: New features and improvements
 - **Best Practices**: Evolving standards for digital humanities projects

@@ -3,9 +3,9 @@ It is a shortcut for quickly adding and managing assets and files within the Atl
 It does not explain the organization or operation of the system.
 It simply provides a quick shortcut to adding and managing data in the Atlas Data Collection.
 
-For full Operator Documentation go to [[Operator Manuals]]
+For full Administrator Documentation go to [[Administrator Manuals]]
 
-Operators use the [Atlas Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
+Administrators use the [Atlas Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
 Please refer to the [[Atlas Portal Manual]] for more instruction.
 
 ## Finding Data

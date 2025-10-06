@@ -42,22 +42,22 @@ The project utilizes accounts on a few different systems.  The following online 
 Login and credentials for these sites will be provided under secure cover.
 It would be unsafe to include them in this document in plaintext.
 
-## What is an Operator?
+## What is an Administrator?
 
-An operator is a person who is a member of the Drowned Towns team at Boise State.  They add and manage data and assets into the Atlas System.  They create new Narratives, edit Community Stories, and prepare Community artifact content for presentation on the Atlas Web site.  They use the Atlas Portal to manage data, the Wordpress web site to review forms and create new content and prepare narratives. They also edit the content of web pages to make adjustments in language and text when necessary.  Operators are not considered web developers.  Some operators also manage the Drowned Towns mailing list through mailchimp.
+An administrator is a person who is a member of the Drowned Towns team at Boise State.  They add and manage data and assets into the Atlas System.  They create new Narratives, edit Community Stories, and prepare Community artifact content for presentation on the Atlas Web site.  They use the Atlas Portal to manage data, the Wordpress web site to review forms and create new content and prepare narratives. They also edit the content of web pages to make adjustments in language and text when necessary.  Administrators are not considered web developers.  Some administrators also manage the Drowned Towns mailing list through mailchimp.
 
 ## What is a User?
 
-A user is simply someone who uses the Atlas web site.  Users do not use the web portal.  They browse data on the web site, download data, and submit stories and potential artifacts through the Share Your Story page.  Users may also join the Drown Town mailing list through the home page link on the web site.  User’s are not Operators or Developers.
+A user is simply someone who uses the Atlas web site.  Users do not use the web portal.  They browse data on the web site, download data, and submit stories and potential artifacts through the Share Your Story page.  Users may also join the Drown Town mailing list through the home page link on the web site.  User's are not Administrators or Developers.
 
 ## What is a Developer?
 
-A developer is someone who modifies the code of the Atlas system.  They are able to edit web code, the web portal, and create wordpress templates and other content.  They manage web site deployments, github check in and checkout.  They may also add entirely new features to the Atlas System.  It is not expected that members of the Drowned Towns team would have the core technical expertise to be Developers.  OIT and Research Computing staff at Boise State would have the necessary skill sets.  Although it is unlikely any single developer would have training in all components that comprise the Atlas system.  Developers are expected to have all the skills of Operators and Users and should comfortably be able to use the Portal and Web site.
+A developer is someone who modifies the code of the Atlas system.  They are able to edit web code, the web portal, and create wordpress templates and other content.  They manage web site deployments, github check in and checkout.  They may also add entirely new features to the Atlas System.  It is not expected that members of the Drowned Towns team would have the core technical expertise to be Developers.  OIT and Research Computing staff at Boise State would have the necessary skill sets.  Although it is unlikely any single developer would have training in all components that comprise the Atlas system.  Developers are expected to have all the skills of Administrators and Users and should comfortably be able to use the Portal and Web site.
 
 ## What is an Asset?
 
 The central data component of the atlas of drowned towns system is an Asset.  It is used to manage the data and information that the user can access on the Atlas of Drowned Towns Web Site. 
-Operators manage the information accessible on the web site by managing digital Assets within the Atlas Web Portal.
+Administrators manage the information accessible on the web site by managing digital Assets within the Atlas Web Portal.
 For an Asset to be properly shown on the web site it needs to have a longitude and latitude value entered into the portal.  Not having such information will result in the asset being displayed at longitude:0,latittude:0.
 For more explanation and instructions on Assets and the Portal system please read the Atlas of Drowned Towns Portal User Manual at: [Portal User Instruction](https://docs.google.com/document/d/1RssmgCOS2VoAjt8GKdNgH3AZhpVzy0mNus353BSNNjE/edit?usp=sharing)
 
@@ -87,7 +87,7 @@ The Atlas Wordpress site is used to create Narrative and community story content
 
 ## What is a ‘Locale’ in the system?
 
-A locale is a place on the map that represents somewhere that other assets can be associated with.  Locale’s are grouped into four different categories: regions, basins, projects, and places.  Locale assets can have kml and shape files associated with them and these geometry files will be selected on the web site when a locale is selected through the map navbar.  Operator’s associate Assets with locales to organize the display of data on the web site and aid User’s in exploring historical town data.
+A locale is a place on the map that represents somewhere that other assets can be associated with.  Locale's are grouped into four different categories: regions, basins, projects, and places.  Locale assets can have kml and shape files associated with them and these geometry files will be selected on the web site when a locale is selected through the map navbar.  Administrator's associate Assets with locales to organize the display of data on the web site and aid User's in exploring historical town data.
 
 ## How do I manage Locale’s and Locale data?
 
@@ -101,9 +101,9 @@ Locales without geography files are still present on the web site but no geograp
 
 Cut and paste the web link associated with the data item into a web browser toolbar.   You can download any piece of content within the system by using the URL for that item.
 
-## Common Operator Tasks
+## Common Administrator Tasks
 
-This section explains how operators can perform regular website and portal tasks.
+This section explains how administrators can perform regular website and portal tasks.
 
 ## What web pages use wordpress links?
 
@@ -133,7 +133,7 @@ This section explains how operators can perform regular website and portal tasks
 
 ## How to make typo and text fixes on the non-wordpress site?
 
-* Changes to items on the non wordpress site require direct editing of the pages in the github repo.  Training will be held to show Operator’s how to do this.
+* Changes to items on the non wordpress site require direct editing of the pages in the github repo.  Training will be held to show Administrator's how to do this.
 * Basic changes to text and inserting static images is easily trainable for students to do but the web site is more complicated now and advanced changes require more training.
 * The following actions are achievable by Drowned Town staff:
 * Edit typos, alter and rearrange text, insert images, add captions.
@@ -142,17 +142,17 @@ This section explains how operators can perform regular website and portal tasks
 ## How to Push New Version of the Website to the Internet
 Changes in github to web site pages are automatically pushed to the main drownedtowns web site as soon as changes are committed.  The system uses Github’s Continuous Integration feature to do this.
 
-## Howto Operator Portal Features
+## Howto Administrator Portal Features
 
 Portal: Add, delete, move, archive, revise, etc. assets
 
-## Howto Operator Map features
+## Howto Administrator Map features
 
-## The following are actions Operators can take for the Map
+## The following are actions Administrators can take for the Map
 
 ## How to add,delete and revise geography outlines?
 
-Operators need only replace the shapefile referenced in the Locale asset to replace it.
+Administrators need only replace the shapefile referenced in the Locale asset to replace it.
 New shapefiles or KML files may be uploaded into the system and Locale points to the new file by selecting the new file in the Add File button in the portal.  The old file can remain in the system and be reused if desired.
 
 ## How to add new Region, Basin, Project, or Place?
@@ -178,12 +178,12 @@ It should now appear on the map.
 
 ## Advanced Operational Items
 
-The following items are not changeable by the Operators at this time.  They would need to be done by Developers.  However, explanation is given for how the code can be modified in order for these to become operator items.
+The following items are not changeable by the Administrators at this time.  They would need to be done by Developers.  However, explanation is given for how the code can be modified in order for these to become administrator items.
 
 ## How to add a new asset type?
 
 This requires changing code in the portal, AWS Lambdas, and the web site code.  This must be done by a developer at this time.
-However this can be moved into a common settings file stored in the database that an Operator could make modifications to.
+However this can be moved into a common settings file stored in the database that an Administrator could make modifications to.
 
 ## How to add a new file type?
 
@@ -196,7 +196,7 @@ Adding all existing file types recognized by the browser is a matter of moving t
 
 Simply use the portal to add the tag to the asset.
 The tombstone code can be modified to display all tags associated with an asset.
-Then Operators can add all the tags they want through the portal.
+Then Administrators can add all the tags they want through the portal.
 
 ## How to add new doctypes and new required tags
 
@@ -205,7 +205,7 @@ After that a modification to the asset code, 2 days of code, would make it so an
 
 ## How to change timeslider?
 The values for the endpoints would need to be moved into a common settings file.
-Then operators could just change the settings file.
+Then administrators could just change the settings file.
 
 
 ## How to add more map overlays?
@@ -215,7 +215,7 @@ If the endpoints for Map overlays.
 
 Another website that we’d want to import, similar to native-land.ca. For example: https://disappearingwest.org/rivers/map/index.html 
 
-The settings for these can be defined in a configuration file that is accessible via operators.
+The settings for these can be defined in a configuration file that is accessible via administrators.
 
 The following might require a tile server to integrate.
 Time-sensitive georectified/located data, similar to the aerial photographs and historical maps. For instance, species range and distribution from USGS: https://www.usgs.gov/programs/gap-analysis-project/science/species-data-overview 

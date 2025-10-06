@@ -32,14 +32,14 @@ The Atlas System consists of a collection of various servers that provide the fu
 <dt> AWS Python Lambdas</dt> for full dynamic data access.
 <dd>The Atlas data collection access is implemented using AWS Lambdas</dd>
 <dt> AWS S3</dt> for hosting the Atlas Web Portal
-<dd>The Atlas Operator's portal is made available via an AWS S3 bucket</dd>
+<dd>The Atlas Administrator's portal is made available via an AWS S3 bucket</dd>
 <dt> Wordpress.com</dt>
 <dd> Atlas forms, narratives and stories are managed through Wordpress.</dd>
 </dl>
 
 ### Atlas System needed maintenance accounts
 
-At least one Operator and all developers will need accounts on the following services:
+At least one Administrator and all developers will need accounts on the following services:
 
 * AWS
 * MEC402

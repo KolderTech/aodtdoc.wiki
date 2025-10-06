@@ -7,7 +7,7 @@ Welcome to the comprehensive documentation for the **Atlas of Drowned Towns Syst
 **New to the system?** Choose your path:
 
 - **👥 General Users**: Start with the [[Quick Start|Quick-Start]] guide
-- **🔧 Operators**: Review the [[Operator Training|Operator-Training]] materials  
+- **🔧 Administrators**: Review the [[Administrator Training|Administrator-Training]] materials  
 - **💻 Developers**: Check the [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]]
 
 ## 📚 Documentation Overview
@@ -18,8 +18,8 @@ Welcome to the comprehensive documentation for the **Atlas of Drowned Towns Syst
 |----------|---------|----------|
 | [[Home|Home]] | System overview and navigation | All users |
 | [[Atlas Collection|Atlas-Collection]] | Collection structure and content | All users |
-| [[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]] | Technical data organization | Developers, Operators |
-| [[Data Collection Schema|Data-Collection-Schema]] | Database schema and rules | Developers, Operators |
+| [[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]] | Technical data organization | Developers, Administrators |
+| [[Data Collection Schema|Data-Collection-Schema]] | Database schema and rules | Developers, Administrators |
 | [[Supported File Types|Supported-File-Types]] | Supported file formats | All users |
 
 ### User Manuals
@@ -28,15 +28,15 @@ Welcome to the comprehensive documentation for the **Atlas of Drowned Towns Syst
 |--------|-------------|--------------|
 | [[Atlas Web Site User Manual|Atlas-Web-Site-User-Manual]] | Website usage guide | General public |
 | [[Atlas Map User Manual|Atlas-Map-User-Manual]] | Interactive map guide | General public |
-| [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]] | Data management guide | Operators |
+| [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]] | Data management guide | Administrators |
 
-### Operator Resources
+### Administrator Resources
 
 | Resource | Description | Skill Level |
 |----------|-------------|-------------|
-| [[Atlas Operator Cookbook|Atlas-Operator-Cookbook]] | Complete operator guide | Trained operators |
-| [[Operator Training|Operator-Training]] | Training materials | New operators |
-| [[Atlas HowTo Add Data|Atlas-HowTo-Add-Data]] | Data addition procedures | Operators |
+| [[Atlas Administrator Cookbook|Atlas-Administrator-Cookbook]] | Complete administrator guide | Trained administrators |
+| [[Administrator Training|Administrator-Training]] | Training materials | New administrators |
+| [[Atlas HowTo Add Data|Atlas-HowTo-Add-Data]] | Data addition procedures | Administrators |
 
 ### Developer Resources
 
@@ -76,7 +76,7 @@ The Atlas of Drowned Towns System is an integrated digital platform that provide
    - Historical overlay management
 
 3. **Collection Portal** ([http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home))
-   - Administrative interface for operators
+   - Administrative interface for administrators
    - Data management and curation tools
    - Collection maintenance and updates
 
@@ -107,10 +107,10 @@ The system organizes historical materials into:
 - **Access**: Public website and interactive map
 - **Documentation**: [[User Manuals|User-Manuals]]
 
-### Operators
+### Administrators
 - **Purpose**: Manage and curate the collection data
 - **Access**: Collection portal and administrative tools
-- **Documentation**: [[Operator Manuals|Operator-Manuals]]
+- **Documentation**: [[Administrator Manuals|Administrator-Manuals]]
 
 ### Developers
 - **Purpose**: Maintain and enhance the system codebase
@@ -131,7 +131,7 @@ The system organizes historical materials into:
 - **Deployment Problems**: Check Vercel dashboard for web deployments
 - **Content Issues**: Verify WordPress settings and portal configuration
 - **Technical Problems**: Review relevant documentation sections
-- **Training Needs**: Contact the operator training coordinator
+- **Training Needs**: Contact the administrator training coordinator
 
 ## 📈 Contributing to Documentation
 

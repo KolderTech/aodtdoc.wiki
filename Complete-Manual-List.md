@@ -6,7 +6,7 @@ This document provides a comprehensive summarizing list of all manuals needed to
 
 The Atlas of Drowned Towns system requires documentation across four main user audiences:
 - **👥 General Users** - Public users exploring the collection
-- **🔧 Operators** - Team members managing collection data
+- **🔧 Administrators** - Team members managing collection data
 - **💻 Developers** - Software engineers maintaining the system
 - **🏛️ Researchers** - Scholars and academics using the system for research
 
@@ -30,20 +30,20 @@ The Atlas of Drowned Towns system requires documentation across four main user a
 
 ---
 
-## 🔧 **OPERATOR MANUALS**
+## 🔧 **ADMINISTRATOR MANUALS**
 
-### **Operator Introduction and Overview** ✅ **COMPLETED**
-- **Operator's Introduction to the Atlas Of Drowned Towns System** - Comprehensive introduction for new operators covering what the Atlas is, how to use the management tools, and how the system is implemented
+### **Administrator Introduction and Overview** ✅ **COMPLETED**
+- **Administrator's Introduction to the Atlas Of Drowned Towns System** - Comprehensive introduction for new administrators covering what the Atlas is, how to use the management tools, and how the system is implemented
 
-### **Core Operator Documentation** ❌ **NEEDED**
-- **Atlas Operator Cookbook** - Complete operator procedures and workflows
+### **Core Administrator Documentation** ❌ **NEEDED**
+- **Atlas Administrator Cookbook** - Complete administrator procedures and workflows
 - **Atlas Portal Manual** - Portal interface and functionality guide
 - **Atlas Portal Data Management Cookbook** - Specific data management procedures
 - **Atlas HowTo Add Data** - Step-by-step data addition procedures
-- **Operator Training** - Training materials for new operators
-- **Atlas Operator Training Curriculum** - Structured learning blocks and training program for comprehensive operator education
-- **Quick Start** - Quick reference for common operator tasks
-- **Atlas Portal Operator Task List** - Comprehensive checklist of all portal operations operators need to master
+- **Administrator Training** - Training materials for new administrators
+- **Atlas Administrator Training Curriculum** - Structured learning blocks and training program for comprehensive administrator education
+- **Quick Start** - Quick reference for common administrator tasks
+- **Atlas Portal Administrator Task List** - Comprehensive checklist of all portal operations administrators need to master
 
 ### **Data Management** ❌ **NEEDED**
 - **Atlas Collection Data Structure** - How collection data is organized
@@ -56,10 +56,10 @@ The Atlas of Drowned Towns system requires documentation across four main user a
 - **BSU Servers** - Boise State University server information
 - **Atlas HOWTO document** - General how-to procedures
 
-### **Missing Critical Operator Manuals** ❌ **NEEDED**
+### **Missing Critical Administrator Manuals** ❌ **NEEDED**
 - **Content Quality Standards Manual** - Guidelines for maintaining collection quality
 - **Backup and Recovery Procedures** - Data protection and restoration
-- **User Account Management** - Managing operator and contributor accounts
+- **User Account Management** - Managing administrator and contributor accounts
 - **Content Moderation Guidelines** - Reviewing and approving user submissions
 - **Performance Monitoring Guide** - System health and performance tracking
 - **Security Procedures** - Access control and data protection protocols
@@ -166,7 +166,7 @@ The Atlas of Drowned Towns system requires documentation across four main user a
 | Category | Completed | Needed | Total |
 |----------|-----------|--------|-------|
 | **General Users** | 0 | 9 | 9 |
-| **Operators** | 1 | 19 | 20 |
+| **Administrators** | 1 | 19 | 20 |
 | **Developers** | 0 | 18 | 18 |
 | **Researchers** | 0 | 8 | 8 |
 | **Reference** | 0 | 10 | 10 |
@@ -177,7 +177,7 @@ The Atlas of Drowned Towns system requires documentation across four main user a
 ## 🎯 **RECOMMENDED IMPLEMENTATION PRIORITY**
 
 ### **Phase 1: Critical Security and Operations** (Immediate)
-1. **Operator's Introduction to the Atlas Of Drowned Towns System** - Essential foundation for all operators
+1. **Administrator's Introduction to the Atlas Of Drowned Towns System** - Essential foundation for all administrators
 2. Security Procedures Manual
 3. Backup and Disaster Recovery
 4. User Account Management

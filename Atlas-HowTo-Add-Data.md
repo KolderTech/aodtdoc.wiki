@@ -1,4 +1,4 @@
-This document explains how operators can create new assets and upload new data into the Atlas of Drowned Towns system.
+This document explains how administrators can create new assets and upload new data into the Atlas of Drowned Towns system.
 Before reading this document it is recommended that you read the [[Atlas Collection Data Structure]] manual.
 After reading that please proceed with this manual.
 

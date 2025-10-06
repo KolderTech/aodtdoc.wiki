@@ -1,4 +1,4 @@
-The following Video Tutorials will walk you through the steps needed in order to complete the core tasks of an Atlas of Drowned Towns Operator.
+The following Video Tutorials will walk you through the steps needed in order to complete the core tasks of an Atlas of Drowned Towns Administrator.
 
 * [Introduction to the Atlas Portal](https://boisestate.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dd241e03-d169-4699-bce9-b316005e9b10)
 * [Add a new Town to the Atlas of Drowned Towns](https://boisestate.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=370a3862-672b-404a-b927-b31600671a65)

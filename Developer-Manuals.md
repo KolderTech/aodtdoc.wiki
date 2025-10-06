@@ -18,9 +18,9 @@ The instructions to software developers explaining the Atlas System Architecture
 ### Manual pages in alpha stage
 
 
-* [[Atlas Portal Manual]] how to manage the data collection through the Operator Portal
+* [[Atlas Portal Manual]] how to manage the data collection through the Administrator Portal
 * [[Atlas Wordpress Manual]] - instructions on how to create content and manage data in the Wordpress site.
-* [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the operator.
+* [[Atlas Web and Map Configuration]] - web site and map configuration instructions for the administrator.
 * Vercel system management
 * Heroku system management.
 * Dynamic forced fetch for all fetch calls.

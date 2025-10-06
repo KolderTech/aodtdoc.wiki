@@ -1,6 +1,6 @@
-# Atlas Portal Operator Task List
+# Atlas Portal Administrator Task List
 
-This document provides a comprehensive list of all tasks that Atlas operators need to know how to perform using the Atlas Portal. This serves as a complete reference for operator training and daily operations.
+This document provides a comprehensive list of all tasks that Atlas administrators need to know how to perform using the Atlas Portal. This serves as a complete reference for administrator training and daily operations.
 
 ## Portal Access and Navigation
 
@@ -234,7 +234,7 @@ This document provides a comprehensive list of all tasks that Atlas operators ne
 ### **Knowledge Management**
 - [ ] **Stay current with system updates** and new features
 - [ ] **Learn new procedures** and best practices
-- [ ] **Share knowledge** with other operators
+- [ ] **Share knowledge** with other administrators
 - [ ] **Document new processes** and workflows
 - [ ] **Contribute to training materials** and guides
 - [ ] **Participate in system** improvement discussions
@@ -244,14 +244,14 @@ This document provides a comprehensive list of all tasks that Atlas operators ne
 - [ ] **Suggest system enhancements** and new features
 - [ ] **Participate in user testing** and feedback
 - [ ] **Contribute to quality standards** development
-- [ ] **Help develop training programs** for new operators
+- [ ] **Help develop training programs** for new administrators
 - [ ] **Support project goals** and objectives
 
 ---
 
 ## Task Completion Tracking
 
-Use this checklist to track operator training progress and ensure all essential skills are mastered:
+Use this checklist to track administrator training progress and ensure all essential skills are mastered:
 
 ### **Beginner Level** (Essential for basic operations)
 - Portal access and navigation
@@ -267,7 +267,7 @@ Use this checklist to track operator training progress and ensure all essential 
 - Content review and approval
 - Troubleshooting common issues
 
-### **Advanced Level** (For experienced operators)
+### **Advanced Level** (For experienced administrators)
 - Bulk operations and data management
 - System administration tasks
 - Advanced troubleshooting
@@ -276,4 +276,4 @@ Use this checklist to track operator training progress and ensure all essential 
 
 ---
 
-*This task list serves as a comprehensive guide for Atlas Portal operator training and daily operations. Regular review and updates ensure operators maintain proficiency with all required skills.*
+*This task list serves as a comprehensive guide for Atlas Portal administrator training and daily operations. Regular review and updates ensure administrators maintain proficiency with all required skills.*

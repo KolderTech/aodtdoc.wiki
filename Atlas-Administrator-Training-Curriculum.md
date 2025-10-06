@@ -1,6 +1,6 @@
-# Atlas Operator Training Curriculum
+# Atlas Administrator Training Curriculum
 
-This document defines a structured training program that organizes all operator tasks into logical learning blocks. Each block builds upon previous knowledge and provides hands-on practice with the Atlas Portal system.
+This document defines a structured training program that organizes all administrator tasks into logical learning blocks. Each block builds upon previous knowledge and provides hands-on practice with the Atlas Portal system.
 
 ## Training Overview
 
@@ -143,7 +143,7 @@ This document defines a structured training program that organizes all operator 
 - [ ] **Manage system documentation** and procedures
 - [ ] **Stay current with system updates** and new features
 - [ ] **Learn new procedures** and best practices
-- [ ] **Share knowledge** with other operators
+- [ ] **Share knowledge** with other administrators
 - [ ] **Document new processes** and workflows
 - [ ] **Contribute to training materials** and guides
 - [ ] **Participate in system** improvement discussions
@@ -151,7 +151,7 @@ This document defines a structured training program that organizes all operator 
 - [ ] **Suggest system enhancements** and new features
 - [ ] **Participate in user testing** and feedback
 - [ ] **Contribute to quality standards** development
-- [ ] **Help develop training programs** for new operators
+- [ ] **Help develop training programs** for new administrators
 - [ ] **Support project goals** and objectives
 
 ### **Learning Activities**
@@ -206,7 +206,7 @@ This document defines a structured training program that organizes all operator 
 ### **Learning Activities**
 1. **System Introduction** (1 hour)
    - Review Atlas project mission and history
-   - Understand operator role and responsibilities
+   - Understand administrator role and responsibilities
    - Overview of system architecture and components
 
 2. **Portal Navigation** (2 hours)
@@ -582,7 +582,7 @@ This document defines a structured training program that organizes all operator 
 - [ ] **Manage system documentation** and procedures
 - [ ] **Stay current with system updates** and new features
 - [ ] **Learn new procedures** and best practices
-- [ ] **Share knowledge** with other operators
+- [ ] **Share knowledge** with other administrators
 - [ ] **Document new processes** and workflows
 - [ ] **Contribute to training materials** and guides
 - [ ] **Participate in system** improvement discussions
@@ -590,7 +590,7 @@ This document defines a structured training program that organizes all operator 
 - [ ] **Suggest system enhancements** and new features
 - [ ] **Participate in user testing** and feedback
 - [ ] **Contribute to quality standards** development
-- [ ] **Help develop training programs** for new operators
+- [ ] **Help develop training programs** for new administrators
 - [ ] **Support project goals** and objectives
 
 ### **Learning Activities**
@@ -634,20 +634,20 @@ This document defines a structured training program that organizes all operator 
 - **Monday-Friday, 8 hours/day**
 - **Complete all blocks** in sequence
 - **Immediate application** to real work
-- **Suitable for** experienced operators or urgent needs
+- **Suitable for** experienced administrators or urgent needs
 
 ### **Part-Time Training (2-3 weeks)**
 - **2-3 hours/day, 3-4 days/week**
 - **Flexible scheduling** around other duties
 - **More time for practice** and reflection
-- **Suitable for** new operators or busy schedules
+- **Suitable for** new administrators or busy schedules
 
 ### **Extended Training (4-6 weeks)**
 - **1-2 hours/day, 2-3 days/week**
 - **Maximum flexibility** and practice time
 - **Gradual skill development**
-- **Suitable for** part-time operators or complex learning needs
+- **Suitable for** part-time administrators or complex learning needs
 
 ---
 
-*This training curriculum ensures comprehensive operator preparation and maintains high standards for Atlas Portal operations. Regular updates and improvements keep the training current with system changes and best practices.*
+*This training curriculum ensures comprehensive administrator preparation and maintains high standards for Atlas Portal operations. Regular updates and improvements keep the training current with system changes and best practices.*

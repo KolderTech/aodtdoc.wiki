@@ -41,13 +41,13 @@ An interactive mapping interface that allows users to explore the collection geo
 **URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#)
 
 
-The following is a link to the older Operator Portal that is no longer used:
+The following is a link to the older Administrator Portal that is no longer used:
 
 **URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
 
 
 
-A specialized interface for Atlas operators to manage, curate, and maintain the collection data.
+A specialized interface for Atlas administrators to manage, curate, and maintain the collection data.
 
 ## User Types and Documentation
 
@@ -58,10 +58,10 @@ People who want to explore the collection, learn about drowned towns, and access
 
 **Available Documentation**: [[User Manuals|User-Manuals]]
 
-### 🔧 **Operators** 
+### 🔧 **Administrators** 
 Trained team members responsible for managing and curating the collection data, including uploading artifacts, managing metadata, and maintaining content quality.
 
-**Available Documentation**: [[Operator Manuals|Operator-Manuals]]
+**Available Documentation**: [[Administrator Manuals|Administrator-Manuals]]
 
 ### 💻 **Developers**
 Software engineers who maintain, modify, and enhance the system's codebase and technical infrastructure.
@@ -86,7 +86,7 @@ Software engineers who maintain, modify, and enhance the system's codebase and t
 New to the system? Start here:
 
 1. **For general users**: Begin with the [[Quick Start|Quick-Start]] guide
-2. **For operators**: Review the [[Operator Training|Operator-Training]] materials
+2. **For administrators**: Review the [[Administrator Training|Administrator-Training]] materials
 3. **For developers**: Check the [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]]
 
 ## Getting Help

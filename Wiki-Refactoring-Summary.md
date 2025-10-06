@@ -19,8 +19,8 @@ This document summarizes the major improvements made during the comprehensive re
   - Better code examples and best practices
   - Clearer React development guidelines
 
-### 3. **Improved Operator Documentation**
-- **Refactored Atlas-Operator-Cookbook.md**:
+### 3. **Improved Administrator Documentation**
+- **Refactored Atlas-Administrator-Cookbook.md**:
   - Logical organization with clear sections
   - Step-by-step procedures with better formatting
   - Comprehensive troubleshooting guide
@@ -69,7 +69,7 @@ This document summarizes the major improvements made during the comprehensive re
 ### **Core Documentation**
 - `Atlas-Collection.md` - Collection overview and structure
 - `Atlas-Developer-Cookbook.md` - Development guide
-- `Atlas-Operator-Cookbook.md` - Operations guide
+- `Atlas-Administrator-Cookbook.md` - Operations guide
 - `Atlas-Web-Site-User-Manual.md` - User interface guide
 
 ### **Navigation Features**
@@ -92,7 +92,7 @@ This document summarizes the major improvements made during the comprehensive re
 - `Home.md` - System introduction and navigation
 - `Atlas-Collection.md` - Collection overview and structure
 - `Atlas-Developer-Cookbook.md` - Development guide
-- `Atlas-Operator-Cookbook.md` - Operations guide
+- `Atlas-Administrator-Cookbook.md` - Operations guide
 - `Atlas-Web-Site-User-Manual.md` - User interface guide
 
 ### **Newly Created**
@@ -109,8 +109,8 @@ This document summarizes the major improvements made during the comprehensive re
 - `Atlas-Supported-File-Types.md`
 - `BSU-Servers.md`
 - `Developer-Manuals.md`
-- `Operator-Manuals.md`
-- `Operator-Training.md`
+- `Administrator-Manuals.md`
+- `Administrator-Training.md`
 - `Quick-Start.md`
 - `Reference-Manuals.md`
 - `Reports.md`
@@ -146,7 +146,7 @@ This document summarizes the major improvements made during the comprehensive re
 - Better access to educational resources
 - Improved contribution processes
 
-### **Operators**
+### **Administrators**
 - Clearer procedures for data management
 - Better troubleshooting resources
 - Improved training materials

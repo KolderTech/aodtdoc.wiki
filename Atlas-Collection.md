@@ -4,7 +4,7 @@ The **Atlas of Drowned Towns Collection** is a comprehensive digital archive tha
 
 ## Collection Overview
 
-This collection represents a unique historical archive containing vital and historically rich material about drowned towns. The collection is carefully curated by Atlas operators and historians to ensure accuracy, relevance, and accessibility.
+This collection represents a unique historical archive containing vital and historically rich material about drowned towns. The collection is carefully curated by Atlas administrators and historians to ensure accuracy, relevance, and accessibility.
 
 ## Collection Contents
 
@@ -65,7 +65,7 @@ Assets are the metadata records that describe and organize the files:
 The collection is managed through a collaborative process:
 
 - **Curators**: Historians and scholars who ensure content quality and accuracy
-- **Operators**: Trained team members who manage the technical aspects of the collection
+- **Administrators**: Trained team members who manage the technical aspects of the collection
 - **Community Contributors**: Members of the public who share stories and materials
 - **Quality Control**: Regular review and validation of all materials
 

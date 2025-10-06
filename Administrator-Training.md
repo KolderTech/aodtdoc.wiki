@@ -1,5 +1,5 @@
-The following is a list of the tasks that any operator should be able to accomplish within the Atlas System.
-When bringing on a new Operator training them on these tasks will prepare them to manage and administer the system.
+The following is a list of the tasks that any administrator should be able to accomplish within the Atlas System.
+When bringing on a new Administrator training them on these tasks will prepare them to manage and administer the system.
 
 ## Atlas Collection Management
 
@@ -53,7 +53,7 @@ When bringing on a new Operator training them on these tasks will prepare them t
 * Restarting Heroku
 
 
-## Highly Advanced Operator Tasks
+## Highly Advanced Administrator Tasks
 
 * Moving domain names
 * Pushing new code to the system.

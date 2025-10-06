@@ -22,9 +22,9 @@ A comprehensive navigation guide for the Atlas of Drowned Towns documentation sy
 - [[Atlas Map User Manual|Atlas-Map-User-Manual]] - Interactive map guide
 - [[Atlas-Web-Site-User-Manual|Atlas-Web-Site-User-Manual]] - Website features and navigation
 
-#### Operators
-- [[Atlas Operator Cookbook|Atlas-Operator-Cookbook]] - Complete operator guide
-- [[Operator Training|Operator-Training]] - Training materials for new operators
+#### Administrators
+- [[Atlas Administrator Cookbook|Atlas-Administrator-Cookbook]] - Complete administrator guide
+- [[Administrator Training|Administrator-Training]] - Training materials for new administrators
 - [[Atlas HowTo Add Data|Atlas-HowTo-Add-Data]] - Data addition procedures
 - [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]] - Portal usage guide
 
@@ -57,10 +57,10 @@ A comprehensive navigation guide for the Atlas of Drowned Towns documentation sy
 4. Use [[Atlas Web Site User Manual|Atlas-Web-Site-User-Manual]] for website features
 5. Explore [[Atlas Map User Manual|Atlas-Map-User-Manual]] for map usage
 
-### **New Operator**
+### **New Administrator**
 1. Begin with [[README|README]] for system understanding
-2. Complete [[Operator Training|Operator-Training]] program
-3. Study [[Atlas Operator Cookbook|Atlas-Operator-Cookbook]] for procedures
+2. Complete [[Administrator Training|Administrator-Training]] program
+3. Study [[Atlas Administrator Cookbook|Atlas-Administrator-Cookbook]] for procedures
 4. Practice with [[Atlas HowTo Add Data|Atlas-HowTo-Add-Data]] guides
 5. Master [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]]
 
@@ -79,7 +79,7 @@ A comprehensive navigation guide for the Atlas of Drowned Towns documentation sy
 - Collection exploration tools
 - Community contribution guides
 
-### **🔧 Operators**
+### **🔧 Administrators**
 - Data management procedures
 - Collection curation guidelines
 - Portal usage instructions
@@ -103,11 +103,11 @@ A comprehensive navigation guide for the Atlas of Drowned Towns documentation sy
 - **Maps**: [[Atlas Map User Manual|Atlas-Map-User-Manual]], [[Atlas-Map-User-Manual|Atlas-Map-User-Manual]]
 - **Data**: [[Atlas Collection|Atlas-Collection]], [[Data Collection Schema|Data-Collection-Schema]]
 - **Development**: [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]], [[Developer Manuals|Developer-Manuals]]
-- **Operations**: [[Atlas Operator Cookbook|Atlas-Operator-Cookbook]], [[Operator Training|Operator-Training]]
+- **Operations**: [[Atlas Administrator Cookbook|Atlas-Administrator-Cookbook]], [[Administrator Training|Administrator-Training]]
 
 ### **By Function**
 - **Learning**: [[Quick Start|Quick-Start]], [[Atlas Web Site User Manual|Atlas-Web-Site-User-Manual]]
-- **Managing**: [[Atlas Operator Cookbook|Atlas-Operator-Cookbook]], [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]]
+- **Managing**: [[Atlas Administrator Cookbook|Atlas-Administrator-Cookbook]], [[Atlas Portal Data Management Cookbook|Atlas-Portal-Data-Management-Cookbook]]
 - **Building**: [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]], [[Atlas Collection Data Structure|Atlas-Collection-Data-Structure]]
 - **Reference**: [[Supported File Types|Supported-File-Types]], [[Data Collection Schema|Data-Collection-Schema]]
 
@@ -136,7 +136,7 @@ A comprehensive navigation guide for the Atlas of Drowned Towns documentation sy
 ### **Need Help?**
 - **General Questions**: [[Home|Home]] → Contact section
 - **Technical Issues**: [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]] → Getting Help
-- **Training**: [[Operator Training|Operator-Training]]
+- **Training**: [[Administrator Training|Administrator-Training]]
 
 ### **Want to Contribute?**
 - **Content**: [[Atlas HowTo Add Data|Atlas-HowTo-Add-Data]]
