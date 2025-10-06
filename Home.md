@@ -41,34 +41,36 @@ An interactive mapping interface that allows users to explore the collection geo
 **URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/#)
 
 
-The following is a link to the older Administrator Portal that is no longer used:
-
-**URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
-
-
-
 A specialized interface for Atlas administrators to manage, curate, and maintain the collection data.
 
 ## User Types and Documentation
 
 Our documentation is organized around three distinct user groups, each with specific needs and access levels:
 
-### 👥 **General Users**
-People who want to explore the collection, learn about drowned towns, and access historical materials.
-
-**Available Documentation**: [[User Manuals|User-Manuals]]
-
 ### 🔧 **Administrators** 
 Trained team members responsible for managing and curating the collection data, including uploading artifacts, managing metadata, and maintaining content quality.
 
 **Available Documentation**: [[Administrator Manuals|Administrator-Manuals]]
+
+### 👥 **General Users**
+People who want to explore the collection, learn about drowned towns, and access historical materials.
+
+**Available Documentation**: [[User Manuals|User-Manuals]]
 
 ### 💻 **Developers**
 Software engineers who maintain, modify, and enhance the system's codebase and technical infrastructure.
 
 **Available Documentation**: [[Developer Manuals|Developer-Manuals]]
 
-## Documentation Structure
+## Quick Start
+
+New to the system? Start here:
+
+1. **For general users**: Begin with the [[Quick Start|Quick-Start]] guide
+2. **For administrators**: Review the [[Administrator Training|Administrator-Training]] materials
+3. **For developers**: Check the [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]]
+
+## System Documentation
 
 ### Core System Documentation
 - [[Atlas Collection|Atlas-Collection]] - Overview of the collection structure and content
@@ -80,14 +82,6 @@ Software engineers who maintain, modify, and enhance the system's codebase and t
 - [[Reference Manuals|Reference-Manuals]] - Technical specifications and reference documents
 - [[Reports|Reports]] - Development reports and project documentation
 - [[BSU Servers|BSU-Servers]] - Information about Boise State University server infrastructure
-
-## Quick Start
-
-New to the system? Start here:
-
-1. **For general users**: Begin with the [[Quick Start|Quick-Start]] guide
-2. **For administrators**: Review the [[Administrator Training|Administrator-Training]] materials
-3. **For developers**: Check the [[Atlas Developer Cookbook|Atlas-Developer-Cookbook]]
 
 ## Getting Help
 
