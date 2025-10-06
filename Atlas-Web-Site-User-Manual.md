@@ -258,7 +258,7 @@ A: All materials are reviewed by historians and scholars to ensure accuracy and 
 ### Essential URLs
 - **Main Site**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
 - **Interactive Map**: [https://map.drownedtowns.com/map2](https://map.drownedtowns.com/map2)
-- **Collection Portal**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
+- **Collection Portal**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
 
 ### Key Features
 - **Search**: Use the search bar on any page

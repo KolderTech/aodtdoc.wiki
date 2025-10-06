@@ -43,7 +43,7 @@ An interactive mapping interface that allows users to explore the collection geo
 
 The following is a link to the older Administrator Portal that is no longer used:
 
-**URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
+**URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home)
 
 
 

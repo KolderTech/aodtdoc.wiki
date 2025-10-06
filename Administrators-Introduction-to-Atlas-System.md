@@ -38,7 +38,7 @@ The Atlas of Drowned Towns system is a complex, multi-component digital platform
   - Geographic exploration of the collection
   - Time-based overlays and spatial data visualization
 
-- **Collection Management Portal** ([http://atlas-portal.s3-website-us-west-2.amazonaws.com](http://atlas-portal.s3-website-us-west-2.amazonaws.com))
+- **Collection Management Portal** ([http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com))
   - Hosted on AWS S3
   - **Your primary workspace** for managing collection data
   - Administrator interface for data curation and management
@@ -196,7 +196,7 @@ As an Atlas Administrator, you are responsible for the day-to-day management and
 ## **Getting Started: Your First Steps**
 
 ### **1. Access the System**
-- **Portal URL**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com](http://atlas-portal.s3-website-us-west-2.amazonaws.com)
+- **Portal URL**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com)
 - **Login**: Use your Boise State University credentials
 - **Initial Setup**: Contact system administrator for account configuration
 

@@ -5,7 +5,7 @@ It simply provides a quick shortcut to adding and managing data in the Atlas Dat
 
 For full Administrator Documentation go to [[Administrator Manuals]]
 
-Administrators use the [Atlas Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
+Administrators use the [Atlas Portal](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/auth) to manage the Atlas Data Collection.
 Please refer to the [[Atlas Portal Manual]] for more instruction.
 
 ## Finding Data

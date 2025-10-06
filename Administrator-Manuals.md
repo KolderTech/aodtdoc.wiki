@@ -39,7 +39,7 @@ The Atlas provides the following major tools for interacting with and managing t
 * An [Atlas  Web Site](https://www.drownedtowns.com) for the general public that gives
  users access to the Atlas of Drowned Towns Collection.
 * An [Atlas Map](https://map.drownedtowns.com/map2) that allows users to explore and discover the **Atlas of Drowned Towns Collection** using an interactive map.
-* An [Atlas Collection Portal](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Administrators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
+* An [Atlas Collection Portal](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home) that allows **Atlas Administrators** to manage the data that makes up the **Atlas of Drowned Towns Collection**.
 
 
 ### Backend Components

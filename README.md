@@ -75,7 +75,7 @@ The Atlas of Drowned Towns System is an integrated digital platform that provide
    - Time-based data visualization
    - Historical overlay management
 
-3. **Collection Portal** ([http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home))
+3. **Collection Portal** ([http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home))
    - Administrative interface for administrators
    - Data management and curation tools
    - Collection maintenance and updates

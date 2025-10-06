@@ -137,7 +137,7 @@ This document provides a comprehensive index of all documentation in the Atlas o
 ### **System Access**
 - **Main Website**: [https://www.drownedtowns.com](https://www.drownedtowns.com)
 - **Interactive Map**: [https://map.drownedtowns.com/map2](https://map.drownedtowns.com/map2)
-- **Collection Portal**: [http://atlas-portal.s3-website-us-west-2.amazonaws.com](http://atlas-portal.s3-website-us-west-2.amazonaws.com)
+- **Collection Portal**: [http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com](http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com)
 
 ### **Project Information**
 - **Project Website**: [https://www.drownedtowns.com/about](https://www.drownedtowns.com/about)

@@ -11,7 +11,7 @@ Shortcuts to major sections:
 
 ## Access The Portal At:
 
-http://atlas-portal.s3-website-us-west-2.amazonaws.com
+http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com
 
 ## How does the portal organize data?
 
@@ -24,7 +24,7 @@ The Atlas Portal manages three different types of data:
 ## How to access the Portal:
 
 Administrators access the portal via the following URL address:
-http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
+http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
 
 Administrators log in using their existing Boise State credentials.
 

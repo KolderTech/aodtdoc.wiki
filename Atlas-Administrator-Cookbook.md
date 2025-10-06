@@ -319,7 +319,7 @@ git push origin main
 
 - **Main Website**: https://www.drownedtowns.com
 - **Interactive Map**: https://map.drownedtowns.com/map2
-- **Collection Portal**: http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home
+- **Collection Portal**: http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/home
 - **WordPress Admin**: https://wordpress.com
 
 ### Contact Information

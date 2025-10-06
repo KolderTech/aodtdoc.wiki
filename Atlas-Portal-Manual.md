@@ -5,7 +5,7 @@ The Atlas Portal is used to add, edit, and arrange the data that appears on the 
 ## How to Access:
 
 Administrators access the portal via the following URL address:
-http://atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
+http://dev-atlas-portal.s3-website-us-west-2.amazonaws.com/pages/sheet
 
 Administrators log in using their existing Boise State credentials.
 
