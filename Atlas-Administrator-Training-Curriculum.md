@@ -27,6 +27,37 @@ This document defines a structured training program that organizes all administr
 - Develop proficiency with file management and asset creation
 - Learn quality control and data management procedures
 
+### **Learning Activities**
+1. **System Overview and Navigation** (30 minutes)
+   - Portal access and login procedures
+   - Interface overview and page navigation
+   - Understanding system architecture and data organization
+
+2. **Search and Discovery** (30 minutes)
+   - Sheet page filtering and keyword search
+   - File Explorer navigation and file location
+   - Advanced search techniques and strategies
+
+3. **File Management** (45 minutes)
+   - File upload procedures and best practices
+   - File organization and folder management
+   - File validation and quality control
+
+4. **Asset Creation and Management** (60 minutes)
+   - Creating assets for all document types
+   - Metadata entry and geographic configuration
+   - Asset editing and updates
+
+5. **Quality Control and Validation** (30 minutes)
+   - Metadata accuracy and completeness
+   - Content review and approval procedures
+   - System validation and testing
+
+6. **Data Management and Maintenance** (15 minutes)
+   - Data removal and archival procedures
+   - File cleanup and organization
+   - Bulk operations overview
+
 ### **Tasks Covered**
 - [ ] **Log into the Atlas Portal** using Boise State University credentials
 - [ ] **Navigate between Portal pages** (Sheet, Asset Page, File Explorer)
@@ -153,37 +184,6 @@ This document defines a structured training program that organizes all administr
 - [ ] **Contribute to quality standards** development
 - [ ] **Help develop training programs** for new administrators
 - [ ] **Support project goals** and objectives
-
-### **Learning Activities**
-1. **System Overview and Navigation** (30 minutes)
-   - Portal access and login procedures
-   - Interface overview and page navigation
-   - Understanding system architecture and data organization
-
-2. **Search and Discovery** (30 minutes)
-   - Sheet page filtering and keyword search
-   - File Explorer navigation and file location
-   - Advanced search techniques and strategies
-
-3. **File Management** (45 minutes)
-   - File upload procedures and best practices
-   - File organization and folder management
-   - File validation and quality control
-
-4. **Asset Creation and Management** (60 minutes)
-   - Creating assets for all document types
-   - Metadata entry and geographic configuration
-   - Asset editing and updates
-
-5. **Quality Control and Validation** (30 minutes)
-   - Metadata accuracy and completeness
-   - Content review and approval procedures
-   - System validation and testing
-
-6. **Data Management and Maintenance** (15 minutes)
-   - Data removal and archival procedures
-   - File cleanup and organization
-   - Bulk operations overview
 
 ---
 
