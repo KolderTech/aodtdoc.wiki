@@ -37,7 +37,6 @@ This document defines a structured training program that organizes all administr
    - Interface overview and page navigation
    - Understanding system architecture and data organization
 
-<iframe src="https://scribehow.com/embed/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc0hiTVUQ6g?as=video" width="100%" height="800" allow="fullscreen" style="aspect-ratio: 16 / 12; border: 0; min-height: 480px"></iframe>
 
 
 2. **Search and Discovery** (30 minutes)
