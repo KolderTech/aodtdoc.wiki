@@ -9,189 +9,189 @@ This page provides video tutorials for all essential Atlas Portal operations org
 ### **1. System Overview and Navigation Videos** (30 minutes)
 *Portal access, interface understanding, and system architecture*
 
-- [ ] **Log into the Atlas Portal** - [ScribeHow Video Link]
-- [ ] **Navigate between Portal pages** (Sheet, Asset Page, File Explorer) - [ScribeHow Video Link]
-- [ ] **Understand Portal interface** and page layouts - [ScribeHow Video Link]
-- [ ] **Access Portal from different devices** and browsers - [ScribeHow Video Link]
-- [ ] **Handle login issues** and password resets - [ScribeHow Video Link]
-- [ ] **Understand system architecture** and data organization - [ScribeHow Video Link]
-- [ ] **Identify key system components** (website, map, portal, database, file storage) - [ScribeHow Video Link]
-- [ ] **Understand the Atlas project mission** and historical context - [ScribeHow Video Link]
-- [ ] **Review administrator role** and primary responsibilities - [ScribeHow Video Link]
+- [ ] **Log into the Atlas Portal** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Navigate between Portal pages** (Sheet, Asset Page, File Explorer) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand Portal interface** and page layouts - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Access Portal from different devices** and browsers - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle login issues** and password resets - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand system architecture** and data organization - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Identify key system components** (website, map, portal, database, file storage) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand the Atlas project mission** and historical context - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review administrator role** and primary responsibilities - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ### **2. Search and Discovery Videos** (30 minutes)
 *Finding assets and files using various search methods*
 
-- [ ] **Search using Sheet page filters** by specific tag values - [ScribeHow Video Link]
-- [ ] **Use Single Keyword Search** across all assets and tags - [ScribeHow Video Link]
-- [ ] **Filter assets by document type** (photo, news, towns, dams, etc.) - [ScribeHow Video Link]
-- [ ] **Search by geographic location** (region, project, place) - [ScribeHow Video Link]
-- [ ] **Find assets by date ranges** and temporal information - [ScribeHow Video Link]
-- [ ] **Locate assets by creator or source** information - [ScribeHow Video Link]
-- [ ] **Search for specific file types** and formats - [ScribeHow Video Link]
-- [ ] **Browse File Explorer** to locate uploaded files - [ScribeHow Video Link]
-- [ ] **Navigate folder structure** in the file system - [ScribeHow Video Link]
-- [ ] **Search for files by name** and extension - [ScribeHow Video Link]
-- [ ] **Find files by upload date** and modification time - [ScribeHow Video Link]
-- [ ] **Locate files by associated asset** information - [ScribeHow Video Link]
-- [ ] **Preview files** before editing or moving - [ScribeHow Video Link]
-- [ ] **Combine multiple search criteria** for precise results - [ScribeHow Video Link]
-- [ ] **Use wildcard searches** for partial matches - [ScribeHow Video Link]
-- [ ] **Search across different asset types** simultaneously - [ScribeHow Video Link]
-- [ ] **Find assets with missing or incomplete** metadata - [ScribeHow Video Link]
-- [ ] **Locate duplicate or similar** assets - [ScribeHow Video Link]
-- [ ] **Search for assets requiring** quality review - [ScribeHow Video Link]
+- [ ] **Search using Sheet page filters** by specific tag values - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Use Single Keyword Search** across all assets and tags - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Filter assets by document type** (photo, news, towns, dams, etc.) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Search by geographic location** (region, project, place) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Find assets by date ranges** and temporal information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Locate assets by creator or source** information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Search for specific file types** and formats - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Browse File Explorer** to locate uploaded files - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Navigate folder structure** in the file system - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Search for files by name** and extension - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Find files by upload date** and modification time - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Locate files by associated asset** information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Preview files** before editing or moving - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Combine multiple search criteria** for precise results - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Use wildcard searches** for partial matches - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Search across different asset types** simultaneously - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Find assets with missing or incomplete** metadata - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Locate duplicate or similar** assets - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Search for assets requiring** quality review - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ### **3. File Management Videos** (45 minutes)
 *Uploading, organizing, and managing digital files*
 
-- [ ] **Upload single files** to appropriate folders - [ScribeHow Video Link]
-- [ ] **Upload multiple files** simultaneously - [ScribeHow Video Link]
-- [ ] **Select correct destination folder** for uploads - [ScribeHow Video Link]
-- [ ] **Handle different file formats** (images, documents, audio, video) - [ScribeHow Video Link]
-- [ ] **Verify successful uploads** and file integrity - [ScribeHow Video Link]
-- [ ] **Create new folders** for organizing files - [ScribeHow Video Link]
-- [ ] **Move files between folders** for better organization - [ScribeHow Video Link]
-- [ ] **Rename files** for consistent naming conventions - [ScribeHow Video Link]
-- [ ] **Preview uploaded images** to verify quality - [ScribeHow Video Link]
-- [ ] **Check file formats** and compatibility - [ScribeHow Video Link]
-- [ ] **Validate file sizes** and compression - [ScribeHow Video Link]
-- [ ] **Handle large media files** efficiently - [ScribeHow Video Link]
-- [ ] **Perform batch file operations** (if supported) - [ScribeHow Video Link]
-- [ ] **Understand file archival procedures** - [ScribeHow Video Link]
-- [ ] **Troubleshoot common upload errors** - [ScribeHow Video Link]
-- [ ] **Manage file permissions** (if applicable) - [ScribeHow Video Link]
-- [ ] **Optimize file sizes** for web display - [ScribeHow Video Link]
-- [ ] **Attach uploaded files to assets** - [ScribeHow Video Link]
-- [ ] **Detach files from assets** - [ScribeHow Video Link]
-- [ ] **Check file metadata** (size, type, upload date) - [ScribeHow Video Link]
-- [ ] **Ensure file integrity** (no corruption) - [ScribeHow Video Link]
+- [ ] **Upload single files** to appropriate folders - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Upload multiple files** simultaneously - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Select correct destination folder** for uploads - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle different file formats** (images, documents, audio, video) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Verify successful uploads** and file integrity - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create new folders** for organizing files - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Move files between folders** for better organization - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Rename files** for consistent naming conventions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Preview uploaded images** to verify quality - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check file formats** and compatibility - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Validate file sizes** and compression - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle large media files** efficiently - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Perform batch file operations** (if supported) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand file archival procedures** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Troubleshoot common upload errors** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage file permissions** (if applicable) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Optimize file sizes** for web display - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Attach uploaded files to assets** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Detach files from assets** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check file metadata** (size, type, upload date) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Ensure file integrity** (no corruption) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ### **4. Asset Creation and Management Videos** (60 minutes)
 *Creating and managing asset records with proper metadata*
 
-- [ ] **Create new asset records** using the Add button - [ScribeHow Video Link]
-- [ ] **Set appropriate document type** for each asset - [ScribeHow Video Link]
-- [ ] **Add required metadata tags** for public display - [ScribeHow Video Link]
-- [ ] **Configure geographic information** (coordinates, regions) - [ScribeHow Video Link]
-- [ ] **Set visibility controls** for website and map display - [ScribeHow Video Link]
-- [ ] **Attach files to assets** using the Attached Files Panel - [ScribeHow Video Link]
-- [ ] **Save asset changes** and verify successful creation - [ScribeHow Video Link]
-- [ ] **Create Dam assets** with engineering and construction data - [ScribeHow Video Link]
-- [ ] **Create Town assets** with historical and demographic information - [ScribeHow Video Link]
-- [ ] **Create Locale assets** for regions, basins, and projects - [ScribeHow Video Link]
-- [ ] **Create Photo assets** with caption and photographer information - [ScribeHow Video Link]
-- [ ] **Create News assets** with newspaper and publication details - [ScribeHow Video Link]
-- [ ] **Create Oral assets** with interview and narrator information - [ScribeHow Video Link]
-- [ ] **Create Official assets** with government document details - [ScribeHow Video Link]
-- [ ] **Create Personal assets** with family and community information - [ScribeHow Video Link]
-- [ ] **Create Birdseye assets** with aerial photography details - [ScribeHow Video Link]
-- [ ] **Create Narrative assets** linking to external content - [ScribeHow Video Link]
-- [ ] **Create Community assets** for user-submitted stories - [ScribeHow Video Link]
-- [ ] **Edit existing asset metadata** and tag values - [ScribeHow Video Link]
-- [ ] **Update geographic coordinates** and location information - [ScribeHow Video Link]
-- [ ] **Modify document types** when needed - [ScribeHow Video Link]
-- [ ] **Add or remove attached files** from assets - [ScribeHow Video Link]
-- [ ] **Update descriptive information** and captions - [ScribeHow Video Link]
-- [ ] **Correct historical information** and dates - [ScribeHow Video Link]
-- [ ] **Add source attribution** and provenance information - [ScribeHow Video Link]
-- [ ] **Set atlasname** unique identifier for each asset - [ScribeHow Video Link]
-- [ ] **Configure longitude and latitude** coordinates - [ScribeHow Video Link]
-- [ ] **Assign region, project, and place** geographic tags - [ScribeHow Video Link]
-- [ ] **Set URI links** for file attachments - [ScribeHow Video Link]
-- [ ] **Verify required tag completeness** before saving - [ScribeHow Video Link]
-- [ ] **Add name and title** information for display - [ScribeHow Video Link]
-- [ ] **Set year and date** information accurately - [ScribeHow Video Link]
-- [ ] **Add source attribution** and provenance - [ScribeHow Video Link]
-- [ ] **Mark approximate data** when exact information unavailable - [ScribeHow Video Link]
-- [ ] **Include creator and photographer** information - [ScribeHow Video Link]
-- [ ] **Add descriptive captions** and contextual information - [ScribeHow Video Link]
-- [ ] **Configure map visibility** settings - [ScribeHow Video Link]
-- [ ] **Set archive display** options - [ScribeHow Video Link]
-- [ ] **Control public access** and permissions - [ScribeHow Video Link]
-- [ ] **Manage featured content** and highlights - [ScribeHow Video Link]
-- [ ] **Set geographic associations** and relationships - [ScribeHow Video Link]
-- [ ] **Configure search and discovery** options - [ScribeHow Video Link]
-- [ ] **Manage asset relationships** and cross-references - [ScribeHow Video Link]
-- [ ] **Understand asset lifecycle** from creation to archival - [ScribeHow Video Link]
+- [ ] **Create new asset records** using the Add button - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set appropriate document type** for each asset - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add required metadata tags** for public display - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Configure geographic information** (coordinates, regions) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set visibility controls** for website and map display - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Attach files to assets** using the Attached Files Panel - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Save asset changes** and verify successful creation - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Dam assets** with engineering and construction data - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Town assets** with historical and demographic information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Locale assets** for regions, basins, and projects - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Photo assets** with caption and photographer information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create News assets** with newspaper and publication details - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Oral assets** with interview and narrator information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Official assets** with government document details - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Personal assets** with family and community information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Birdseye assets** with aerial photography details - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Narrative assets** linking to external content - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Create Community assets** for user-submitted stories - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Edit existing asset metadata** and tag values - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Update geographic coordinates** and location information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Modify document types** when needed - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add or remove attached files** from assets - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Update descriptive information** and captions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Correct historical information** and dates - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add source attribution** and provenance information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set atlasname** unique identifier for each asset - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Configure longitude and latitude** coordinates - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Assign region, project, and place** geographic tags - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set URI links** for file attachments - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Verify required tag completeness** before saving - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add name and title** information for display - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set year and date** information accurately - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add source attribution** and provenance - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Mark approximate data** when exact information unavailable - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Include creator and photographer** information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Add descriptive captions** and contextual information - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Configure map visibility** settings - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set archive display** options - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Control public access** and permissions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage featured content** and highlights - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Set geographic associations** and relationships - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Configure search and discovery** options - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage asset relationships** and cross-references - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand asset lifecycle** from creation to archival - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ### **5. Quality Control and Validation Videos** (30 minutes)
 *Ensuring data accuracy, completeness, and quality standards*
 
-- [ ] **Verify metadata accuracy** and completeness - [ScribeHow Video Link]
-- [ ] **Check geographic coordinates** for accuracy - [ScribeHow Video Link]
-- [ ] **Validate file attachments** and accessibility - [ScribeHow Video Link]
-- [ ] **Review historical information** for accuracy - [ScribeHow Video Link]
-- [ ] **Check source attribution** and citations - [ScribeHow Video Link]
-- [ ] **Verify document type** appropriateness - [ScribeHow Video Link]
-- [ ] **Review public visibility** settings - [ScribeHow Video Link]
-- [ ] **Review community submissions** for appropriateness - [ScribeHow Video Link]
-- [ ] **Check content quality** and historical accuracy - [ScribeHow Video Link]
-- [ ] **Verify copyright compliance** and permissions - [ScribeHow Video Link]
-- [ ] **Review sensitive information** and privacy concerns - [ScribeHow Video Link]
-- [ ] **Check for duplicate content** and redundancy - [ScribeHow Video Link]
-- [ ] **Validate external links** and references - [ScribeHow Video Link]
-- [ ] **Test asset display** on public website - [ScribeHow Video Link]
-- [ ] **Verify map integration** and geographic display - [ScribeHow Video Link]
-- [ ] **Check search functionality** and discoverability - [ScribeHow Video Link]
-- [ ] **Test file downloads** and accessibility - [ScribeHow Video Link]
-- [ ] **Validate API responses** and data feeds - [ScribeHow Video Link]
-- [ ] **Monitor system performance** and response times - [ScribeHow Video Link]
-- [ ] **Cross-reference historical information** with reliable sources - [ScribeHow Video Link]
-- [ ] **Evaluate appropriateness and quality** of all content - [ScribeHow Video Link]
-- [ ] **Ensure metadata consistency** across similar assets - [ScribeHow Video Link]
-- [ ] **Review for basic accessibility compliance** - [ScribeHow Video Link]
-- [ ] **Apply content moderation guidelines** - [ScribeHow Video Link]
-- [ ] **Integrate user feedback** into quality improvements - [ScribeHow Video Link]
+- [ ] **Verify metadata accuracy** and completeness - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check geographic coordinates** for accuracy - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Validate file attachments** and accessibility - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review historical information** for accuracy - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check source attribution** and citations - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Verify document type** appropriateness - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review public visibility** settings - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review community submissions** for appropriateness - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check content quality** and historical accuracy - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Verify copyright compliance** and permissions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review sensitive information** and privacy concerns - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check for duplicate content** and redundancy - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Validate external links** and references - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Test asset display** on public website - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Verify map integration** and geographic display - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Check search functionality** and discoverability - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Test file downloads** and accessibility - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Validate API responses** and data feeds - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Monitor system performance** and response times - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Cross-reference historical information** with reliable sources - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Evaluate appropriateness and quality** of all content - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Ensure metadata consistency** across similar assets - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Review for basic accessibility compliance** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Apply content moderation guidelines** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Integrate user feedback** into quality improvements - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ### **6. Data Management and Maintenance Videos** (15 minutes)
 *Data removal, archival, and advanced system operations*
 
-- [ ] **Mark assets as deleted** by changing document type - [ScribeHow Video Link]
-- [ ] **Change assets to file type** for internal use only - [ScribeHow Video Link]
-- [ ] **Remove public visibility** while preserving data - [ScribeHow Video Link]
-- [ ] **Handle sensitive content** removal requests - [ScribeHow Video Link]
-- [ ] **Archive historical versions** before changes - [ScribeHow Video Link]
-- [ ] **Document removal reasons** and decisions - [ScribeHow Video Link]
-- [ ] **Remove unused files** from the system - [ScribeHow Video Link]
-- [ ] **Archive old versions** of updated files - [ScribeHow Video Link]
-- [ ] **Clean up duplicate files** and redundant data - [ScribeHow Video Link]
-- [ ] **Manage storage space** and file organization - [ScribeHow Video Link]
-- [ ] **Handle file corruption** and data recovery - [ScribeHow Video Link]
-- [ ] **Maintain file integrity** and accessibility - [ScribeHow Video Link]
-- [ ] **Understand data retention policies** - [ScribeHow Video Link]
-- [ ] **Restore archived data** (if applicable) - [ScribeHow Video Link]
-- [ ] **Troubleshoot removal issues** - [ScribeHow Video Link]
-- [ ] **Perform bulk metadata updates** across multiple assets - [ScribeHow Video Link]
-- [ ] **Handle mass file uploads** and organization - [ScribeHow Video Link]
-- [ ] **Execute bulk document type** changes - [ScribeHow Video Link]
-- [ ] **Manage large-scale data** migrations - [ScribeHow Video Link]
-- [ ] **Perform system-wide** configuration changes - [ScribeHow Video Link]
-- [ ] **Handle batch processing** operations - [ScribeHow Video Link]
-- [ ] **Import external data** from other systems - [ScribeHow Video Link]
-- [ ] **Export data** for backup and analysis - [ScribeHow Video Link]
-- [ ] **Synchronize data** between different components - [ScribeHow Video Link]
-- [ ] **Handle API integrations** and data feeds - [ScribeHow Video Link]
-- [ ] **Manage cross-references** and relationships - [ScribeHow Video Link]
-- [ ] **Coordinate with external** content management systems - [ScribeHow Video Link]
-- [ ] **Monitor system performance** and usage - [ScribeHow Video Link]
-- [ ] **Manage user accounts** and permissions - [ScribeHow Video Link]
-- [ ] **Configure system settings** and preferences - [ScribeHow Video Link]
-- [ ] **Handle security updates** and maintenance - [ScribeHow Video Link]
-- [ ] **Coordinate with development team** on improvements - [ScribeHow Video Link]
-- [ ] **Manage system documentation** and procedures - [ScribeHow Video Link]
-- [ ] **Stay current with system updates** and new features - [ScribeHow Video Link]
-- [ ] **Learn new procedures** and best practices - [ScribeHow Video Link]
-- [ ] **Share knowledge** with other administrators - [ScribeHow Video Link]
-- [ ] **Document new processes** and workflows - [ScribeHow Video Link]
-- [ ] **Contribute to training materials** and guides - [ScribeHow Video Link]
-- [ ] **Participate in system** improvement discussions - [ScribeHow Video Link]
-- [ ] **Identify workflow improvements** and efficiencies - [ScribeHow Video Link]
-- [ ] **Suggest system enhancements** and new features - [ScribeHow Video Link]
-- [ ] **Participate in user testing** and feedback - [ScribeHow Video Link]
-- [ ] **Contribute to quality standards** development - [ScribeHow Video Link]
-- [ ] **Help develop training programs** for new administrators - [ScribeHow Video Link]
-- [ ] **Support project goals** and objectives - [ScribeHow Video Link]
+- [ ] **Mark assets as deleted** by changing document type - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Change assets to file type** for internal use only - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Remove public visibility** while preserving data - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle sensitive content** removal requests - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Archive historical versions** before changes - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Document removal reasons** and decisions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Remove unused files** from the system - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Archive old versions** of updated files - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Clean up duplicate files** and redundant data - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage storage space** and file organization - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle file corruption** and data recovery - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Maintain file integrity** and accessibility - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Understand data retention policies** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Restore archived data** (if applicable) - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Troubleshoot removal issues** - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Perform bulk metadata updates** across multiple assets - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle mass file uploads** and organization - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Execute bulk document type** changes - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage large-scale data** migrations - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Perform system-wide** configuration changes - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle batch processing** operations - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Import external data** from other systems - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Export data** for backup and analysis - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Synchronize data** between different components - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle API integrations** and data feeds - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage cross-references** and relationships - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Coordinate with external** content management systems - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Monitor system performance** and usage - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage user accounts** and permissions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Configure system settings** and preferences - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Handle security updates** and maintenance - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Coordinate with development team** on improvements - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Manage system documentation** and procedures - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Stay current with system updates** and new features - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Learn new procedures** and best practices - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Share knowledge** with other administrators - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Document new processes** and workflows - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Contribute to training materials** and guides - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Participate in system** improvement discussions - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Identify workflow improvements** and efficiencies - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Suggest system enhancements** and new features - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Participate in user testing** and feedback - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Contribute to quality standards** development - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Help develop training programs** for new administrators - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
+- [ ] **Support project goals** and objectives - https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782
 
 ---
 
@@ -206,7 +206,7 @@ This page provides video tutorials for all essential Atlas Portal operations org
 ### **Video Organization**
 - **Grouping**: Videos organized by the 6 training groups above
 - **Naming**: Use task names as video titles for easy identification
-- **Links**: Replace "[ScribeHow Video Link]" with actual video URLs when created
+- **Links**: Replace "https://scribehow.com/viewer/Manipulate_Atlas_Web_Portal__TWU-lx_ASsyxc1hiTVUQ6g?add_to_team_with_invite=True&sharer_domain=koldertech.com&sharer_id=5eac4bd3-63e6-48ff-8a17-c4921b455782" with actual video URLs when created
 - **Updates**: Maintain this page as new videos are added
 
 ### **Usage Instructions**
